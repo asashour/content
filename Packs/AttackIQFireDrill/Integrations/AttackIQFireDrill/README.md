@@ -1,6 +1,6 @@
 Use the AttackIQ integration to simulate a platform that provides validations for security controls, responses, and remediation exercises.
 
-This integration was integrated and tested with AttackIQ FireDrill v2.15.96.
+This integration was integrated and tested with AttackIQ FireDrill v2.15.96.
 
 ## Use Cases
 
@@ -584,10 +584,10 @@ Returns the test results of an assessment.
 
 | **Assessment Name** | **Scenario Name** | **Hostname** | **Asset IP** | **Job State** | **Modified** | **Outcome** |
 | --- | --- | --- | --- | --- | --- | --- |
-| Arseny's ransomware project | Download Mischa Ransomware | ec2amaz-g4iu5no | 172.31.39.254 |   | 2019-09-16T08:41:37.542585Z |   |
-| Arseny's ransomware project | Download AutoLocky Ransomware | ec2amaz-g4iu5no | 172.31.39.254 |   | 2019-09-16T08:41:32.646222Z |   |
-| Arseny's ransomware project | Download Mobef Ransomware | ec2amaz-g4iu5no | 172.31.39.254 |   | 2019-09-16T08:41:23.089756Z |   |
-| Arseny's ransomware project | Download BadBlock Ransomeware | ec2amaz-g4iu5no | 172.31.39.254 |   | 2019-09-16T08:41:18.225112Z |   |
+| Arseny's ransomware project | Download Mischa Ransomware | ec2amaz-g4iu5no | 172.31.39.254 |   | 2019-09-16T08:41:37.542585Z |   |
+| Arseny's ransomware project | Download AutoLocky Ransomware | ec2amaz-g4iu5no | 172.31.39.254 |   | 2019-09-16T08:41:32.646222Z |   |
+| Arseny's ransomware project | Download Mobef Ransomware | ec2amaz-g4iu5no | 172.31.39.254 |   | 2019-09-16T08:41:23.089756Z |   |
+| Arseny's ransomware project | Download BadBlock Ransomeware | ec2amaz-g4iu5no | 172.31.39.254 |   | 2019-09-16T08:41:18.225112Z |   |
 
 ### List all assessment templates
 

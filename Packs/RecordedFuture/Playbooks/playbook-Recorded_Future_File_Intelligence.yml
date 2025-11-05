@@ -723,7 +723,7 @@ outputs:
   description: Recorded Future Related Operations ID
   type: string
 - contextPath: RecordedFuture.File.relatedEntities.RelatedOperations.name
-  description: Recorded Future Related Operations Name
+  description: Recorded Future Related Operations Name
   type: string
 - contextPath: RecordedFuture.File.relatedEntities.RelatedOperations.type
   description: Recorded Future Related Operations Type

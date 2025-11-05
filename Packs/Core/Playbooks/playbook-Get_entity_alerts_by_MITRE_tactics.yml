@@ -198,7 +198,7 @@ tasks:
               prefix: {}
               suffix:
                 value:
-                  simple: 'mitreattcktactic:"TA0043 - Reconnaissance" or '
+                  simple: 'mitreattcktactic:"TA0043 - Reconnaissance" or '
     reputationcalc: 1
     separatecontext: false
     continueonerrortype: ""

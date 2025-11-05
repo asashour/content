@@ -12494,7 +12494,7 @@ Get a list of session_ids.
 | offset | Starting index of overall result set from which to return ids. | Optional |
 | limit | Number of ids to return. | Optional |
 | sort | Sort by spec. Ex: 'date_created\|asc'. | Optional |
-| filter_ | Optional filter criteria in the form of an FQL query. For more information about FQL queries, see our [FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). “user_id” can accept a special value ‘@me’ which will restrict results to records with current user’s ID. | Optional |
+| filter_ | Optional filter criteria in the form of an FQL query. For more information about FQL queries, see our [FQL documentation in Falcon](https://falcon.crowdstrike.com/support/documentation/45/falcon-query-language-feature-guide). “user_id” can accept a special value ‘@me’ which will restrict results to records with current user’s ID. | Optional |
 
 #### Context Output
 

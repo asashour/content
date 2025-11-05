@@ -10,17 +10,17 @@
 <li>Add, remove, or view user group members.</li>
 </ul>
 <h2>Prerequisites</h2>
-<p>Go to <a href="https://developer.okta.com/docs/api/getting_started/getting_a_token" target="_self" rel="nofollow">Okta documentation</a> to create an API token to use on Cortex XSOAR. </p>
+<p>Go to <a href="https://developer.okta.com/docs/api/getting_started/getting_a_token" target="_self" rel="nofollow">Okta documentation</a> to create an API token to use on Cortex XSOAR. </p>
 <h2>Configure Okta on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Okta.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: A textual name for the integration instance</li>
 <li>
-<strong>okta URL</strong> (https://&lt;domain.okta.com&gt;)</li>
+<strong>okta URL</strong> (https://&lt;domain.okta.com&gt;)</li>
 <li><strong>API Token</strong></li>
 <li>
 <strong>Trust any certificate </strong>(not secure)</li>
@@ -29,11 +29,11 @@
 </li>
 </ol>
 <ol start="4">
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_94040463051533631362437">Unlock a user: okta-unlock-user</a></li>
 <li><a href="#h_5955856451351533631369089">Deactivate a user: okta-deactivate-user</a></li>
@@ -81,7 +81,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -111,7 +111,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -142,13 +142,13 @@
 </tr>
 </tbody>
 </table>
-<p> Context Output</p>
+<p> Context Output</p>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
 <pre>  !okta-activate-user username=test@this.com</pre>
-<h5>War Room  Output</h5>
+<h5>War Room  Output</h5>
 <p><a href="../../doc_files/43458391-cbbeda8a-94d2-11e8-99cd-7913ec999799.png" target="_blank" rel="noopener"><img src="../../doc_files/43458391-cbbeda8a-94d2-11e8-99cd-7913ec999799.png" alt="image"></a></p>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_500186996231535524634082">4. Suspend a user</h3>
 <hr>
 <p>Suspends a user. This operation can only be performed on users with an ACTIVE status. The user's status changes to SUSPENDED when the process is complete.</p>
@@ -171,7 +171,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -200,7 +200,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -234,7 +234,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -277,7 +277,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!okta-get-user-factors userId=00ugo6k55kHeoJMYC0h7</pre>
 <h5>Context Example</h5>
@@ -341,7 +341,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -364,7 +364,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!okta-verify-push-factor factorId=opfi25ztilatndHD80h7 userId=00ugo6k55kHeoJMYC0h7</pre>
 <h5>Context Example</h5>
@@ -409,7 +409,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -438,7 +438,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 742px;" border="2" cellpadding="6">
 <thead>
@@ -506,7 +506,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !okta-get-groups username=test@this.com
 </pre>
@@ -548,7 +548,7 @@
 <p><a href="../../doc_files/43457688-4e6ba010-94d0-11e8-9697-89a0edda4ba3.png" target="_blank" rel="noopener"><img src="../../doc_files/43457688-4e6ba010-94d0-11e8-9697-89a0edda4ba3.png" alt="image"></a></p>
 <h3 id="h_7055088315201533631402532">10. Create a user without a recovery question</h3>
 <hr>
-<p>Creates a user without a recovery question-and-answer requirement. </p>
+<p>Creates a user without a recovery question-and-answer requirement. </p>
 <h5>Base Command</h5>
 <p><code>okta-set-password</code></p>
 <h5>Input</h5>
@@ -573,7 +573,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -613,7 +613,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -651,7 +651,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !okta-search term=test@this.com
 </pre>
@@ -688,7 +688,7 @@
 <tbody>
 <tr>
 <td style="width: 132px;">username</td>
-<td style="width: 518px;">Username in which to return information. Usernames must not  contain a forward slash ('/').</td>
+<td style="width: 518px;">Username in which to return information. Usernames must not  contain a forward slash ('/').</td>
 <td style="width: 58px;">Optional</td>
 </tr>
 <tr>
@@ -703,7 +703,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -741,7 +741,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !okta-get-user username=test@this.com verbose=true</pre>
 <h5>Context Example</h5>
@@ -797,22 +797,22 @@
 </tr>
 <tr>
 <td style="width: 139px;">secondEmail</td>
-<td style="width: 511px;">Secondary email address of the user.  Usually for account recovery.</td>
+<td style="width: 511px;">Secondary email address of the user.  Usually for account recovery.</td>
 <td style="width: 58px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 139px;">middleName</td>
-<td style="width: 511px;">Middle name(s) of the user. </td>
+<td style="width: 511px;">Middle name(s) of the user. </td>
 <td style="width: 58px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 139px;">honorificPrefix</td>
-<td style="width: 511px;">Honorific prefix(es) of the user, or title in most Western languages. </td>
+<td style="width: 511px;">Honorific prefix(es) of the user, or title in most Western languages. </td>
 <td style="width: 58px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 139px;">honorificSuffix</td>
-<td style="width: 511px;">Honorific suffix(es) of the user. </td>
+<td style="width: 511px;">Honorific suffix(es) of the user. </td>
 <td style="width: 58px;">Optional</td>
 </tr>
 <tr>
@@ -834,7 +834,7 @@
 <tr>
 <td style="width: 139px;">profileUrl</td>
 <td style="width: 511px;">
-<p>URL of user online profile. For example, a web page.</p>
+<p>URL of user online profile. For example, a web page.</p>
 </td>
 <td style="width: 58px;">Optional</td>
 </tr>
@@ -897,7 +897,7 @@
 </tr>
 <tr>
 <td style="width: 139px;">userType</td>
-<td style="width: 511px;">Identify the organization's relationship with the user such as <em>Employee</em> or <em>Contractor.</em>
+<td style="width: 511px;">Identify the organization's relationship with the user such as <em>Employee</em> or <em>Contractor.</em>
 </td>
 <td style="width: 58px;">Optional</td>
 </tr>
@@ -984,7 +984,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1022,7 +1022,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !okta-create-user email=test@that.com firstName=test lastName=that login=test@that.com
 </pre>
@@ -1044,7 +1044,7 @@
 <p><a href="../../doc_files/43460466-632e38c4-94d9-11e8-9f2a-2187b3076b18.png" target="_blank" rel="noopener"><img src="../../doc_files/43460466-632e38c4-94d9-11e8-9f2a-2187b3076b18.png" alt="image"></a></p>
 <h3 id="h_45461698610211533631484056">14. Update user details</h3>
 <hr>
-<p>Updates account details for a specified user. The only required parameter is <em>username.</em></p>
+<p>Updates account details for a specified user. The only required parameter is <em>username.</em></p>
 <h5>Base Command</h5>
 <p><code>okta-update-user</code></p>
 <h5>Input</h5>
@@ -1174,7 +1174,7 @@
 </tr>
 <tr>
 <td style="width: 142px;">userType</td>
-<td style="width: 505px;">Used to identify the organization to user relationship such as <em>E</em><em>mployee</em> or <em>Contractor.</em>
+<td style="width: 505px;">Used to identify the organization to user relationship such as <em>E</em><em>mployee</em> or <em>Contractor.</em>
 </td>
 <td style="width: 61px;">Optional</td>
 </tr>
@@ -1250,7 +1250,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1307,7 +1307,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 744px;" border="2" cellpadding="6">
 <thead>
@@ -1379,7 +1379,7 @@
 <tr>
 <td style="width: 312px;">Okta.Logs.Events.client.geographicalContext.country</td>
 <td style="width: 109px;">string</td>
-<td style="width: 287px;">Full name of the country encompassing the area containing the <em>geolocation</em> coordinates. For example,  France, Uganda.</td>
+<td style="width: 287px;">Full name of the country encompassing the area containing the <em>geolocation</em> coordinates. For example,  France, Uganda.</td>
 </tr>
 <tr>
 <td style="width: 312px;">Okta.Logs.Events.displayMessage</td>
@@ -1499,7 +1499,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !okta-get-failed-logins limit=1 since=2018-07-30T16:22:18Z
 </pre>
@@ -1619,7 +1619,7 @@
 <tr>
 <td style="width: 242px;">since</td>
 <td style="width: 418px;">
-<p>The start date of the search range in the Internet Date/Time </p>
+<p>The start date of the search range in the Internet Date/Time </p>
 </td>
 <td style="width: 588px;">
 <p>Format profile:ISO 8601.</p>
@@ -1629,7 +1629,7 @@
 </tr>
 <tr>
 <td style="width: 242px;">until</td>
-<td style="width: 418px;">The end date of the search range in the Internet Date/Time </td>
+<td style="width: 418px;">The end date of the search range in the Internet Date/Time </td>
 <td style="width: 588px;">
 <p>Format profile:ISO 8601.</p>
 <p>For example: 2017-05-03T16:22:18Z.</p>
@@ -1650,7 +1650,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 742px;" border="2" cellpadding="6">
 <thead>
@@ -1842,7 +1842,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!okta-get-group-assignments limit=1 since=2018-07-30T16:22:18Z</pre>
 <h5>Context Example</h5>
@@ -1976,7 +1976,7 @@
 <tr>
 <td style="width: 233px;">since</td>
 <td style="width: 417px;">
-<p>The start date of the search range in the Internet Date/Time </p>
+<p>The start date of the search range in the Internet Date/Time </p>
 </td>
 <td style="width: 582px;">
 <p>Format profile: ISO 8601</p>
@@ -1986,7 +1986,7 @@
 </tr>
 <tr>
 <td style="width: 233px;">until</td>
-<td style="width: 417px;">The end date of the search range in the Internet Date/Time </td>
+<td style="width: 417px;">The end date of the search range in the Internet Date/Time </td>
 <td style="width: 582px;">
 <p>Format profile: ISO 8601</p>
 <p>For example: 2017-05-03T16:22:18Z.</p>
@@ -2007,7 +2007,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2199,7 +2199,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!okta-get-application-assignments limit=1 since=2018-07-31T08:22:18Z</code></p>
 <h5>Context Example</h5>
@@ -2338,7 +2338,7 @@
 <tr>
 <td style="width: 228px;">since</td>
 <td style="width: 422px;">
-<p>The start date of the search range in the Internet Date/Time </p>
+<p>The start date of the search range in the Internet Date/Time </p>
 </td>
 <td style="width: 582px;">
 <p>Format profile: ISO 8601</p>
@@ -2348,7 +2348,7 @@
 </tr>
 <tr>
 <td style="width: 228px;">until</td>
-<td style="width: 422px;">The end date of the search range in the Internet Date/Time </td>
+<td style="width: 422px;">The end date of the search range in the Internet Date/Time </td>
 <td style="width: 582px;">
 <p>Format profile: ISO 8601</p>
 <p>For example: 2017-05-03T16:22:18Z.</p>
@@ -2369,7 +2369,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2561,7 +2561,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!okta-get-application-authentication limit=1</code></p>
 <h5>Context Example</h5>
@@ -2717,7 +2717,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -2761,7 +2761,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -2789,17 +2789,17 @@
 <td style="width: 256px;">filter</td>
 <td style="width: 438px;">
 <p>Useful for performing structured queries where constraints on <a href="https://developer.okta.com/docs/reference/api/system-log/#logevent-object"><em>LogEvent</em></a> attribute values can be explicitly targeted.</p>
-<p>For more information about filtering, visit <a href="https://developer.okta.com/docs/api/getting_started/design_principles#filtering" rel="nofollow">Okta Support on Filtering</a></p>
+<p>For more information about filtering, visit <a href="https://developer.okta.com/docs/api/getting_started/design_principles#filtering" rel="nofollow">Okta Support on Filtering</a></p>
 </td>
 <td style="width: 624px;">
 <p>These Okta parameters are supported on Cortex XSOAR:</p>
 <ul>
 <li>
-<strong><em>eventType</em></strong> - Events that have a specific action (<em>eventType eq </em>on Okta)</li>
+<strong><em>eventType</em></strong> - Events that have a specific action (<em>eventType eq </em>on Okta)</li>
 <li>
-<em><strong>id</strong></em> - Events published with a specific target ID (<em>eventType target.id eq </em>on Okta)</li>
+<em><strong>id</strong></em> - Events published with a specific target ID (<em>eventType target.id eq </em>on Okta)</li>
 <li>
-<strong><em>id</em></strong> - Events published with a specific actor ID (<em>actor.id eq </em>on Okta)</li>
+<strong><em>id</em></strong> - Events published with a specific actor ID (<em>actor.id eq </em>on Okta)</li>
 </ul>
 </td>
 <td style="width: 56px;">Optional</td>
@@ -2821,7 +2821,7 @@
 </tr>
 <tr>
 <td style="width: 256px;">since</td>
-<td style="width: 438px;">The start date of the search range in the Internet Date/Time  </td>
+<td style="width: 438px;">The start date of the search range in the Internet Date/Time  </td>
 <td style="width: 624px;">
 <p>Format profile: ISO 8601</p>
 <p>For example: 2017-05-03T16:22:18Z</p>
@@ -2830,7 +2830,7 @@
 </tr>
 <tr>
 <td style="width: 256px;">until</td>
-<td style="width: 438px;">The end date of the search range in the Internet Date/Time </td>
+<td style="width: 438px;">The end date of the search range in the Internet Date/Time </td>
 <td style="width: 624px;">
 <p>Format profile: ISO 8601</p>
 <p>For example: 2017-05-03T16:22:18Z</p>
@@ -2851,7 +2851,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3043,7 +3043,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!okta-get-logs filter="eventType eq \"user.session.start\"" until=2018-07-30T16:22:18Z</code></p>
 <h5>Context Example</h5>
@@ -3178,7 +3178,7 @@
 <li>
 <em><strong>id eq </strong>"00g1emaKYZTWRYYRRTSK"</em> - Group with a specified ID</li>
 </ul>
-<p>For more information about filtering, visit <a href="https://developer.okta.com/docs/api/getting_started/design_principles#filtering" rel="nofollow">Okta Support on Filtering</a></p>
+<p>For more information about filtering, visit <a href="https://developer.okta.com/docs/api/getting_started/design_principles#filtering" rel="nofollow">Okta Support on Filtering</a></p>
 </td>
 <td style="width: 38px;">Optional</td>
 </tr>
@@ -3189,7 +3189,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3249,7 +3249,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !okta-list-groups query=test1
 </pre>
@@ -3310,7 +3310,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3348,7 +3348,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!okta-get-group-members groupName=test1</pre>
 <h5>Context Example</h5>
@@ -3457,7 +3457,7 @@
 <td><strong>Possible Causes</strong></td>
 </tr>
 <tr>
-<td>401<em> Unauthorized</em>
+<td>401<em> Unauthorized</em>
 </td>
 <td>
 <p>Wrong API URL or wrong API token</p>
@@ -3469,7 +3469,7 @@
 <td>The user or the search term does not exsist</td>
 </tr>
 <tr>
-<td>400 <em>Bad request</em>
+<td>400 <em>Bad request</em>
 </td>
 <td>Request arguments are not provided correctly (for example, the date might be in the wrong format)</td>
 </tr>

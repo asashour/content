@@ -6,15 +6,15 @@ This integration is now deprecated. Please use the <b>Devo v2</b> integration in
 <hr>
 <p>Use the Devo integration to query data in Devo.</p>
 <p>This integration was integrated and tested with API v2 version of Devo.</p>
-<p> </p>
+<p> </p>
 <h2>Configure Devo on Cortex XSOAR</h2>
 <hr>
 <p>To use the Devo integration, a user with the administrator role is required.</p>
-<p>You can access the API key and API secret in the Devo UI under <strong>Administration</strong> &gt; <strong>Credentials</strong>.</p>
+<p>You can access the API key and API secret in the Devo UI under <strong>Administration</strong> &gt; <strong>Credentials</strong>.</p>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Devo.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -25,17 +25,17 @@ This integration is now deprecated. Please use the <b>Devo v2</b> integration in
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_65353040761539088083740">Perform a query in Devo: devo-query</a></li>
 </ol>
 <h3 id="h_65353040761539088083740">1. Perform a query in Devo</h3>
 <hr>
-<p>Perform a query. For more information about querying in Devo, see the <a href="https://docs.devo.com/confluence/docs/data-search/linq" rel="nofollow">Devo documentation</a>.</p>
+<p>Perform a query. For more information about querying in Devo, see the <a href="https://docs.devo.com/confluence/docs/data-search/linq" rel="nofollow">Devo documentation</a>.</p>
 <h5>Base Command</h5>
 <pre><code>devo-query</code></pre>
 <h5>Input</h5>
@@ -60,7 +60,7 @@ This integration is now deprecated. Please use the <b>Devo v2</b> integration in
 </tr>
 <tr>
 <td style="width: 148.667px;">from</td>
-<td style="width: 487.333px;">The start date as a UTC timestamp in the format: 2012-03-01T10:00:00Z.</td>
+<td style="width: 487.333px;">The start date as a UTC timestamp in the format: 2012-03-01T10:00:00Z.</td>
 <td style="width: 71px;">Required</td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@ This integration is now deprecated. Please use the <b>Devo v2</b> integration in
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -101,7 +101,7 @@ This integration is now deprecated. Please use the <b>Devo v2</b> integration in
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!devo-query from=2018-10-07T08:00:00Z to=2018-10-07T08:30:00Z limit=5 query="from demo.ecommerce.data select eventdate, referralUri, userAgent where method=\"GET\""</code></pre>
 <h5>Context Example</h5>
@@ -144,15 +144,15 @@ This integration is now deprecated. Please use the <b>Devo v2</b> integration in
 </pre>
 <h5>Human Readable Output</h5>
 <p><a href="../../doc_files/46580548-ac6e8d00-ca2f-11e8-81d7-7b90c48c2fbc.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/46580548-ac6e8d00-ca2f-11e8-81d7-7b90c48c2fbc.png" alt="image" width="751" height="118"></a></p>
-<p> </p>
+<p> </p>
 <h2>Additional Information</h2>
 <hr>
 <p>Follow these steps to get the query ID</p>
 <ol>
 <li>Access your Devo environment.</li>
-<li>Navigate to the <strong>gear icon</strong> &gt; <strong>Query Info</strong> &gt; <strong>Get Id</strong>.</li>
+<li>Navigate to the <strong>gear icon</strong> &gt; <strong>Query Info</strong> &gt; <strong>Get Id</strong>.</li>
 </ol>
 <p><img src="../../doc_files/47137984-cbd3a880-d2c0-11e8-9d1c-082313f15d1a.png" alt="image" width="748" height="699"></p>
 <h2>Troubleshooting</h2>
 <hr>
-<p>If you receive HTTP Error <code>401 (Unauthorized</code>), the API key or API secret might be incorrect.</p>
+<p>If you receive HTTP Error <code>401 (Unauthorized</code>), the API key or API secret might be incorrect.</p>

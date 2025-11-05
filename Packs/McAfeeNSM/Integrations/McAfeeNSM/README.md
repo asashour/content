@@ -3,13 +3,13 @@
 <hr>
 <p>Use the McAfee NSM integration in Cortex XSOAR to retrieve information about sensors, domains, policies, alerts, and attacks in McAfee NSM.</p>
 <p>This integration was integrated and tested with McAfee v9.1.</p>
-<p> </p>
+<p> </p>
 <h2>Configure McAfee NSM on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for McAfee NSM.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -19,11 +19,11 @@
 <li><strong>Trust any certificate (not secure)</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_76556011641539684830822">Get a list of sensors for a domain: nsm-get-sensors</a></li>
 <li><a href="#h_104113752811539684881373">Get all domains: nsm-get-domains</a></li>
@@ -56,7 +56,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -84,7 +84,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!nsm-get-sensors domainID=0</code></pre>
 <h5>Context Example</h5>
@@ -125,7 +125,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -148,7 +148,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!nsm-get-domains domain=0</code></pre>
 <h5>Context Example</h5>
@@ -210,7 +210,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -288,7 +288,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!nsm-get-alerts state=ANY</code></pre>
 <h3 id="h_3735024832301539684975869">4. Update alert information</h3>
@@ -348,7 +348,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -426,7 +426,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!nsm-update-alerts start_time="10/10/2018 08:00" state=Acknowledged</code></pre>
 <h3 id="h_6552226993021539685015589">5. Get details for a single alert</h3>
@@ -456,7 +456,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -534,7 +534,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!nsm-get-alert-details alert_id=0</code></pre>
 <h3 id="h_153153903731539685194486">6. Get IPS policies in a domain</h3>
@@ -559,7 +559,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -597,7 +597,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!nsm-get-ips-policies domain_id=0</code></pre>
 <h5>Context Example</h5>
@@ -674,7 +674,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -737,7 +737,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!nsm-get-ips-policy-details policy_id=0</code></pre>
 <h5>Human Readable Output</h5>
@@ -764,7 +764,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -802,7 +802,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!nsm-get-attacks attack_id="0x00000100"</code></pre>
 <h5>Context Example</h5>
@@ -822,4 +822,4 @@
 <p><a href="../../doc_files/46801086-4bfa8b00-cd62-11e8-90f6-f292a615d366.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/46801086-4bfa8b00-cd62-11e8-90f6-f292a615d366.png" alt="image" width="751" height="226"></a></p>
 <h2>Troubleshooting</h2>
 <hr>
-<p>If you receive an <code>401 Unauthorized</code> error, the user credentials may be incorrect.</p>
+<p>If you receive an <code>401 Unauthorized</code> error, the user credentials may be incorrect.</p>

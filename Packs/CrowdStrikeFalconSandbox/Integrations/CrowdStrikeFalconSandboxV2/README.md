@@ -31,7 +31,7 @@ Obtain an API key by:
 
 ## Supported File Types
 
-- PE (.exe, .scr, .pif, .dll, .com, .cpl, and so on)
+- PE (.exe, .scr, .pif, .dll, .com, .cpl, and so on)
 - Microsoft Word (.doc, .docx, .ppt, .pps, .pptx, .ppsx, .xls, .xlsx, .rtf, .pub)
 - PDF
 - APK
@@ -45,7 +45,7 @@ Obtain an API key by:
 - Visual Basic (*.vbs,*.vbe)
 - Shockwave Flash (.swf)
 - Perl (.pl)
-- PowerShell (.ps1, .psd1, .psm1)
+- PowerShell (.ps1, .psd1, .psm1)
 - Scalable Vector Graphics (.svg)
 - Python scripts (.py)
 - Perl scripts (.pl)

@@ -26,7 +26,7 @@
 <li>Do not validate server certificate (not secure)</li>
 <li>Use system proxy settings</li>
 <li>
-<strong>File Threshold (LOW, MEDIUM, HIGH)</strong>:<strong> </strong>minimum TruSTAR priority level to consider the file malicious</li>
+<strong>File Threshold (LOW, MEDIUM, HIGH)</strong>:<strong> </strong>minimum TruSTAR priority level to consider the file malicious</li>
 <li>
 <strong>URL Threshold (LOW, MEDIUM, HIGH)</strong>:minimum TruSTAR priority level to consider the URL malicious</li>
 <li>
@@ -94,7 +94,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 147px; width: 663px;">
 <thead>
@@ -142,7 +142,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre> [
     {
@@ -179,7 +179,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 86px; width: 750px;">
 <thead>
@@ -227,7 +227,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>Formatted JSON Data
 [  
@@ -274,7 +274,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 86px; width: 750px;">
 <thead>
@@ -322,7 +322,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>[  
    {  
@@ -384,7 +384,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 86px; width: 750px;">
 <thead>
@@ -408,7 +408,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>{  
    "id":"ddda0c95-0b87-44b3-b38c-591f387f1be7",
@@ -473,7 +473,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 86px; width: 750px;">
 <thead>
@@ -499,7 +499,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>{  
    "id":"ddda0c95-0b87-44b3-b38c-591f387f1be7",
@@ -532,7 +532,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 119px; width: 750px;">
 <thead>
@@ -556,7 +556,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>{  
    "created":"2018-04-04 08:09:05",
@@ -595,7 +595,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Raw output</h5>
@@ -661,7 +661,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 119px; width: 750px;">
 <thead>
@@ -685,7 +685,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>[  
    {  
@@ -746,7 +746,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Raw Output</h5>
@@ -791,7 +791,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Raw Output</h5>
@@ -829,7 +829,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Raw output:</h5>
@@ -861,7 +861,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Raw Output</h5>
@@ -886,7 +886,7 @@
    }
 ]
 </pre>
-<p> </p>
+<p> </p>
 <h3 id="h_7683610241291545286755881">14. Check the reputation of a file</h3>
 <hr>
 <p>Checks the reputation of a file in TruSTAR.</p>
@@ -914,7 +914,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -982,7 +982,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!file file=84c82835a5d21bbcf75a61706d8ab549 threshold=LOW</code></p>
 <h5>Context Example</h5>
@@ -1037,7 +1037,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -1100,7 +1100,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!ip ip=8.8.8.8 threshold=LOW</code></p>
 <h5>Context Example</h5>
@@ -1156,7 +1156,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -1219,7 +1219,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!url url=www.google.com threshold=LOW</code></p>
 <h5>Context Example</h5>
@@ -1275,7 +1275,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -1338,7 +1338,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!domain domain=www.google.com threshold=LOW</code></p>
 <h5>Context Example</h5>

@@ -3,9 +3,9 @@
 <p>This integration was integrated and tested with ThreatConnect Python SDK v2.</p>
 <h2>Configure ThreatConnect on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for ThreatConnect1.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -20,7 +20,7 @@
 <li><strong>Indicator Reputation Freshness (in days)</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook.<br> After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -101,7 +101,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -194,7 +194,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!ip ip=7.77.7.7</pre>
 <h5>Context Example</h5>
@@ -238,7 +238,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -331,7 +331,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!url url=https://a.co.il</pre>
 <h5>Context Example</h5>
@@ -375,7 +375,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -493,7 +493,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><img src="https://raw.githubusercontent.com/demisto/content/ca13780e216a39751600dcb1e386d12f52fc8f25/docs/images/Integrations/ThreatConnect_50275319-bd804500-0447-11e9-927f-3e272f74bb60.png" alt="50275319-bd804500-0447-11e9-927f-3e272f74bb60.png"></p>
 <h5>Human Readable Output</h5>
@@ -503,7 +503,7 @@
 <p>Retrieves all owners for the current account.</p>
 <h5>Base Command</h5>
 <p><code>tc-owners</code></p>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -531,8 +531,8 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
-<p> </p>
+<h5> </h5>
+<p> </p>
 <h3>5. Retrieve a list of all indicators</h3>
 <hr>
 <p>Retrieves a list of all indicators.</p>
@@ -560,7 +560,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -728,7 +728,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-indicators limit=5</pre>
 <h5>Context Example</h5>
@@ -757,7 +757,7 @@
 <td style="width: 323.882px;">indicator</td>
 <td style="width: 79.118px;">
 <div>
-<div><span>The indicator to tag. For example, for an IP indicator, "8.8.8.8".</span></div>
+<div><span>The indicator to tag. For example, for an IP indicator, "8.8.8.8".</span></div>
 </div>
 </td>
 <td style="width: 302px;">Required</td>
@@ -768,16 +768,16 @@
 <div>
 <div>
 <div>
-<div><span>A list of indicators filtered by the owner.</span></div>
+<div><span>A list of indicators filtered by the owner.</span></div>
 </div>
 </div>
 </div>
 </td>
-<td style="width: 302px;"> Required</td>
+<td style="width: 302px;"> Required</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -795,7 +795,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-get-tags</pre>
 <h5>Human Readable Output</h5>
@@ -832,7 +832,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-tag-indicator indicator=7.77.7.7 tag=NewTagName</pre>
 <h5>Human Readable Output</h5>
@@ -869,7 +869,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1037,7 +1037,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-get-indicator indicator=7.77.7.7</pre>
 <h5>Human Readable Output</h5>
@@ -1069,7 +1069,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1237,7 +1237,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-get-indicators-by-tag tag=NewTagName</pre>
 <h5>Human Readable Output</h5>
@@ -1279,7 +1279,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1427,7 +1427,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-add-indicator indicator="9.9.4.4" rating="2" confidence="87"</pre>
 <h5>Human Readable Output</h5>
@@ -1479,7 +1479,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1522,10 +1522,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-create-incident incidentName="NewIncident" description="NewIncident" severity="Critical" category="Intrusion" company=Demisto tag=demisto</pre>
-<p> </p>
+<p> </p>
 <h3 id="h_4e0b7529-7cab-47fb-809a-ffaaa5800be5">12. Fetch incidents from ThreatConnect</h3>
 <hr>
 <p>Fetches incidents from ThreatConnect.</p>
@@ -1558,7 +1558,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1586,11 +1586,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-fetch-incidents incidentId=64862</pre>
 <p><!-- remove the following comments to manually add an image: --></p>
-<p> </p>
+<p> </p>
 <h3 id="h_eb3696f0-25b9-44a8-9cc5-fe565f9a2b2e">13. Associate an indicator with an existing incident</h3>
 <hr>
 <p>Associates an indicator with an existing incident. The indicator must exist before running this command. To add an indicator, run the tc-add-indicator command.</p>
@@ -1628,7 +1628,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1776,7 +1776,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-incident-associate-indicator indicator=46.148.22.18 incidentId=64862 indicatorType=ADDRESSES</pre>
 <h5>Human Readable Output</h5>
@@ -1817,7 +1817,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1915,7 +1915,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!domain domain=com-mapsfinder.info</pre>
 <h5>Human Readable Output</h5>
@@ -1948,7 +1948,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2116,7 +2116,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-get-incident-associate-indicators incidentId=64862</pre>
 <h3 id="h_c9985831-99c5-4891-897f-f09b474bc6bd">16. Update the indicator in ThreatConnect</h3>
@@ -2196,7 +2196,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2344,7 +2344,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_1a688e98-9b79-4ff6-9f7c-b1bccbf89bda">17. Remove a tag from a specified indicator</h3>
 <hr>
 <p>Removes a tag from a specified indicator.</p>
@@ -2372,7 +2372,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2520,7 +2520,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_7c90955d-4d35-4735-81fc-5ea32675153f">18. Delete an indicator from ThreatConnect</h3>
 <hr>
 <p>Deletes an indicator from ThreatConnect.</p>
@@ -2543,7 +2543,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <h3 id="h_f9c279e5-4370-4569-afa9-003c206aecd1">19. Create a group based on the Campaign type</h3>
 <hr>
@@ -2592,7 +2592,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2635,8 +2635,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5> </h5>
+<p> </p>
+<h5> </h5>
 <h3 id="h_8b47bb5b-0493-4b1b-95a4-d4d0470cf7d6">20. Create a group based on the Event type</h3>
 <hr>
 <p>Creates a group based on the "Event" type.</p>
@@ -2684,7 +2684,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2727,8 +2727,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5> </h5>
+<p> </p>
+<h5> </h5>
 <h3 id="h_ccc84238-6dc6-41b5-857d-da1acba22018">21. Create a group based on the Threats type</h3>
 <hr>
 <p>Creates a group based on the "Threats" type.</p>
@@ -2751,7 +2751,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2774,8 +2774,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5> </h5>
+<p> </p>
+<h5> </h5>
 <h3 id="h_2df64364-579d-4818-87fd-6b6f390b7ef8">22. Delete a group</h3>
 <hr>
 <p>Deletes a group.</p>
@@ -2803,7 +2803,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_6b003c50-591f-4eca-877a-2ac84cc7b168">23. Add an attribute to a specified group</h3>
 <hr>
 <p>Adds an attribute to a specified group.</p>
@@ -2841,7 +2841,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2879,7 +2879,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-add-group-attribute attribute_type="EXTERNAL ID" attribute_value=123456789 group_id=4406377 group_type=events</pre>
 <h3 id="h_169e4b19-afb5-4cb6-964a-91bd81b4d0d5">24. Return a list of events</h3>
@@ -2887,7 +2887,7 @@
 <p>Returns a list of events.</p>
 <h5>Base Command</h5>
 <p><code>tc-get-events</code></p>
-<h5><span style="font-size: 15px;"> </span></h5>
+<h5><span style="font-size: 15px;"> </span></h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2925,7 +2925,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-get-events</pre>
 <h3 id="h_71af8759-08b2-4944-8e9b-4f6e95496e45">25. Return all groups</h3>
@@ -2950,7 +2950,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2993,7 +2993,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-get-groups group_type=events</pre>
 <h3 id="h_641be290-4112-41cd-a1dd-618c6edcf974">26. Add a security label to a group</h3>
@@ -3028,7 +3028,7 @@
 </tr>
 </tbody>
 </table>
-<p>  </p>
+<p>  </p>
 <h5>Command Example</h5>
 <pre>!tc-add-group-security-label group_id=4406377 group_type=events security_label_name=TLP:GREEN</pre>
 <h3 id="h_2824aa8e-94c3-4491-9be9-989afc0c57d6">27. Adds tags to a specified group</h3>
@@ -3063,8 +3063,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-add-group-tag group_id=4378343 group_type=events tag_name=phishing</pre>
 <h3 id="h_07fd4c7b-a093-42a9-a8f0-54049edfd572">28. Returns all indicator types</h3>
@@ -3084,7 +3084,7 @@
 <td style="width: 491px;">group_id</td>
 <td style="width: 10px;">
 <div>
-<div><span>The ID of the group to which to add the tag. To get the ID, run the tc-get-groups command.</span></div>
+<div><span>The ID of the group to which to add the tag. To get the ID, run the tc-get-groups command.</span></div>
 </div>
 </td>
 <td style="width: 473px;">Required</td>
@@ -3093,9 +3093,9 @@
 <td style="width: 491px;">group_type</td>
 <td style="width: 10px;">
 <div>
-<div><span>The type of the group to which to add the tag.</span></div>
-<div><span>Can be "adversaries", "campaigns", "documents", "emails", "events", "incidents",</span></div>
-<div><span>"intrusionSets", "reports", "signatures", or "threats".</span></div>
+<div><span>The type of the group to which to add the tag.</span></div>
+<div><span>Can be "adversaries", "campaigns", "documents", "emails", "events", "incidents",</span></div>
+<div><span>"intrusionSets", "reports", "signatures", or "threats".</span></div>
 </div>
 </td>
 <td style="width: 473px;">Required</td>
@@ -3107,7 +3107,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3155,7 +3155,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-get-indicator-types</pre>
 <h3 id="h_ee65b495-4e67-4a92-9218-76ce69e1c273">29. Associates an indicator with a group</h3>
@@ -3195,7 +3195,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3228,7 +3228,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-group-associate-indicator group_id=4406377 group_type=events indicator_type=emailAddresses indicator=a@a.co.il</pre>
 <h3 id="h_93b38c5f-321e-42e4-9297-998875571b68">30. Create a document group</h3>
@@ -3283,7 +3283,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3326,7 +3326,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tc-create-document-group file_name="sample.pdf" name="sample.pdf" EntryID="13094@b2672a50-1db8-4424-8dcc-2136f4548ce4"</pre>
 <h3 id="h_a9460cff-1c67-4516-a849-3b79fca39d97">31. Retrieve a single group</h3>
@@ -3356,7 +3356,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3404,7 +3404,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!tc-get-group group_id=4579650 group_type=events</code></p>
 <h5>Context Example</h5>
@@ -3447,7 +3447,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_194dd92c-4b86-4f93-b518-d4791dceda62">32. Retrieve the attribute of a group</h3>
 <hr>
 <p>Retrieves the attribute of a group.</p>
@@ -3475,7 +3475,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3518,7 +3518,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!tc-get-group-attributes group_id=4579650 group_type=events</code></p>
 <h5>Context Example</h5>
@@ -3611,7 +3611,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_1ea1f849-40aa-4ad5-ad6f-b5a719b0ea4a">33. Retrieve the security labels of a group</h3>
 <hr>
 <p>Retrieves the security labels of a group.</p>
@@ -3639,7 +3639,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 744px;" border="2" cellpadding="6">
 <thead>
@@ -3667,7 +3667,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!tc-get-group-security-labels group_id=4579650 group_type=events</code></p>
 <h5>Context Example</h5>
@@ -3700,7 +3700,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_3e053624-ac89-4759-ace2-67f90f75cf0a">34. Retrieves the tags of a group</h3>
 <hr>
 <p>Retrieves the tags of a group.</p>
@@ -3728,7 +3728,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3746,7 +3746,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!tc-get-group-tags group_id=4579650 group_type=events</code></p>
 <h5>Context Example</h5>
@@ -3773,7 +3773,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_ea226a75-dcb3-4b7c-a2cc-6c4772492481">35. Downloads the contents of a document</h3>
 <hr>
 <p>Downloads the contents of a document.</p>
@@ -3796,7 +3796,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3859,7 +3859,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!tc-download-document document_id=1234567</code></p>
 <h3 id="h_fb44bbee-2172-4579-b056-805c45288080">36. Returns indicators associated with a group</h3>
@@ -3889,7 +3889,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3947,7 +3947,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!tc-get-group-indicators group_id=4579650 group_type=events</code></p>
 <h5>Context Example</h5>
@@ -4001,7 +4001,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_035ca80f-4cb4-4adf-b50d-86f9f67c427b">37. Returns indicators associated with a specific group</h3>
 <hr>
 <p>Returns indicators associated with a specified group.</p>
@@ -4029,7 +4029,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -4067,7 +4067,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!tc-get-associated-groups group_id=4579650 group_type=events</code></p>
 <h5>Context Example</h5>
@@ -4105,7 +4105,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_20deac42-acae-425b-bdce-b611b0469a79">38. Associates one group with another group</h3>
 <hr>
 <p>Associates one group with another group.</p>
@@ -4143,7 +4143,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -4176,7 +4176,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!tc-associate-group-to-group associated_group_id=3594873 associated_group_type=campaigns group_id=4410738 group_type=events</code></p>
 <h5>Context Example</h5>

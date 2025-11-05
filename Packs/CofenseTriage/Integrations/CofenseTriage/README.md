@@ -2,13 +2,13 @@
 <p>Deprecated. Use the Cofense Triage v2 integration instead.</p>
 <h2>Configure Cofense Triage on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for Cofense Triage.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g.,<span> </span><a href="https://192.168.0.1/" rel="nofollow">https://192.168.0.1</a>)</strong></li>
+<li><strong>Server URL (e.g.,<span> </span><a href="https://192.168.0.1/" rel="nofollow">https://192.168.0.1</a>)</strong></li>
 <li><strong>User</strong></li>
 <li><strong>API Token</strong></li>
 <li><strong>Fetch incidents</strong></li>
@@ -22,7 +22,7 @@
 <li><strong>Use system proxy</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -89,7 +89,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -187,7 +187,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>cofense-search-reports max_matches=30 created_at="60 days" reported_at="60 days" reporter=5328</pre>
 <h5>Context Example</h5>
@@ -254,7 +254,7 @@
 <td style="width: 45px;">13232</td>
 <td style="width: 59px;">5</td>
 <td style="width: 71px;">Processed</td>
-<td style="width: 154px;">Good day<br> <br> <br> Please arrange to provide the best offer for below attached Purchase Order<br> The requirement for our green field project in Berghofen,Dortmund.<br> Kindly get back to us<br> <br> <br> <br> <br> 1) Proforma invoice with bank details<br> <br> 2) Delivery date<span> </span><br> <br> 3) FOB/CIF Port<br> <br> <br> <br> <br> <br> Regards,<br> <br> kahn Gotze<br> Sales &amp; Services Assistant</td>
+<td style="width: 154px;">Good day<br> <br> <br> Please arrange to provide the best offer for below attached Purchase Order<br> The requirement for our green field project in Berghofen,Dortmund.<br> Kindly get back to us<br> <br> <br> <br> <br> 1) Proforma invoice with bank details<br> <br> 2) Delivery date<span> </span><br> <br> 3) FOB/CIF Port<br> <br> <br> <br> <br> <br> Regards,<br> <br> kahn Gotze<br> Sales &amp; Services Assistant</td>
 <td style="width: 60px;">NEW ORDER</td>
 <td style="width: 134px;">2019-05-17T11:37:52.000Z</td>
 <td style="width: 70px;">5328</td>
@@ -262,7 +262,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_f9f3b2c2-2432-48d5-adb5-8b6313bd8232">2. Get an attachment</h3>
 <hr>
 <p>Retrieves an attachment by the attachment ID number.</p>
@@ -285,7 +285,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -333,7 +333,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>cofense-get-attachment attachment_id=8195</pre>
 <h5>Context Example</h5>
@@ -365,7 +365,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -388,7 +388,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>cofense-get-reporter reporter_id=5328</pre>
 <h5>Context Example</h5>
@@ -400,7 +400,7 @@
 }
 </pre>
 <h5>Human Readable Output</h5>
-<p>Reporter:<span> </span><a href="mailto:vishnuetp16@gmail.com">vishnuetp16@gmail.com</a></p>
+<p>Reporter:<span> </span><a href="mailto:vishnuetp16@gmail.com">vishnuetp16@gmail.com</a></p>
 <h3 id="h_dfc3649c-7e94-4d21-b1b2-629b5832ef9f">4. Get a report</h3>
 <hr>
 <p>Retrieves a report by the report ID.</p>
@@ -423,7 +423,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -521,7 +521,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>cofense-get-report-by-id report_id=5760</pre>
 <h5>Context Example</h5>

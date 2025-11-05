@@ -5,7 +5,7 @@
 <h2>Use cases</h2>
 <hr>
 <ul>
-<li>Get information about events, policies, devices, and processes on Carbon Black.</li>
+<li>Get information about events, policies, devices, and processes on Carbon Black.</li>
 <li>Update events, policies, devices, and processes on Carbon Black.</li>
 <li>Delete rules from policies.</li>
 <li>Create new policies.</li>
@@ -13,10 +13,10 @@
 <h2>Configure VMware Carbon Black Endpoint Standard on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings </strong>&gt; <strong>Integrations </strong>&gt; <strong>Servers &amp; Services.</strong>
+<li>Navigate to <strong>Settings </strong>&gt; <strong>Integrations </strong>&gt; <strong>Servers &amp; Services.</strong>
 </li>
 <li>Search for VMware Carbon Black Endpoint Standard.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -28,35 +28,35 @@
 <li><strong>Fetch incidents</strong></li>
 <li><strong>Incident type</strong></li>
 <li>
-<strong>SIEM key:</strong> Use to fetch incidents.</li>
+<strong>SIEM key:</strong> Use to fetch incidents.</li>
 <li>
-<strong>SIEM Connector ID:</strong> Use to fetch incidents.</li>
+<strong>SIEM Connector ID:</strong> Use to fetch incidents.</li>
 <li>
-<strong>Do not validate server certificate</strong> (not secure)</li>
+<strong>Do not validate server certificate</strong> (not secure)</li>
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
 <ol>
-<li><a href="#h_84519080251529924378905">Get the status of multiple devices: cbd-get-devices-status</a></li>
-<li><a href="#h_595640721761529924385541">Get the status of a specified device: cbd-get-device-status</a></li>
-<li><a href="#h_7324529601461529924395118">Change the security policy assigned to a device: cbd-change-device-status</a></li>
-<li><a href="#h_7333034142151529924404230">Get multiple events: cbd-find-events</a></li>
-<li><a href="#h_9672007832831529924411931">Get a specified event: cbd-find-event</a></li>
-<li><a href="#h_7036892073501529924420376">Get multiple processes: cbd-find-processes</a></li>
-<li><a href="#h_4112923114161529924434289">Get alert details: cbd-get-alert-details</a></li>
-<li><a href="#h_1829682194811529924442623">Get all policy details: cbd-get-policies</a></li>
-<li><a href="#h_8669376925451529924450795">Get the details of a specified policy: cbd-get-policy</a></li>
-<li><a href="#h_1295394126081529924459791">Create a policy: cbd-create-policy</a></li>
-<li><a href="#h_3776007306701529924469385">Update a policy: cbd-update-policy</a></li>
-<li><a href="#h_4748523067311529924479097">Delete a policy: cbd-delete-policy</a></li>
-<li><a href="#h_9448239097911529924489528">Add a rule to a policy: cbd-add-rule-to-policy</a></li>
-<li><a href="#h_6282196488501529924499356">Delete a rule from a policy: cbd-delete-rule-from-policy</a></li>
-<li><a href="#h_9510068399081529924508893">Update a rule in a policy: cbd-update-rule-in-policy</a></li>
-<li><a href="#h_936553829651529924519312">Set a policy: cbd-set-policy</a></li>
+<li><a href="#h_84519080251529924378905">Get the status of multiple devices: cbd-get-devices-status</a></li>
+<li><a href="#h_595640721761529924385541">Get the status of a specified device: cbd-get-device-status</a></li>
+<li><a href="#h_7324529601461529924395118">Change the security policy assigned to a device: cbd-change-device-status</a></li>
+<li><a href="#h_7333034142151529924404230">Get multiple events: cbd-find-events</a></li>
+<li><a href="#h_9672007832831529924411931">Get a specified event: cbd-find-event</a></li>
+<li><a href="#h_7036892073501529924420376">Get multiple processes: cbd-find-processes</a></li>
+<li><a href="#h_4112923114161529924434289">Get alert details: cbd-get-alert-details</a></li>
+<li><a href="#h_1829682194811529924442623">Get all policy details: cbd-get-policies</a></li>
+<li><a href="#h_8669376925451529924450795">Get the details of a specified policy: cbd-get-policy</a></li>
+<li><a href="#h_1295394126081529924459791">Create a policy: cbd-create-policy</a></li>
+<li><a href="#h_3776007306701529924469385">Update a policy: cbd-update-policy</a></li>
+<li><a href="#h_4748523067311529924479097">Delete a policy: cbd-delete-policy</a></li>
+<li><a href="#h_9448239097911529924489528">Add a rule to a policy: cbd-add-rule-to-policy</a></li>
+<li><a href="#h_6282196488501529924499356">Delete a rule from a policy: cbd-delete-rule-from-policy</a></li>
+<li><a href="#h_9510068399081529924508893">Update a rule in a policy: cbd-update-rule-in-policy</a></li>
+<li><a href="#h_936553829651529924519312">Set a policy: cbd-set-policy</a></li>
 </ol>
 <h3 id="h_84519080251529924378905">Get the status of multiple devices</h3>
 <hr>
@@ -124,13 +124,13 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 182px;" border="2" width="750" cellpadding="6">
 <tbody>
 <tr>
-<td style="width: 551px;"><strong> Path</strong></td>
-<td style="width: 209px;"> <strong>Description</strong>
+<td style="width: 551px;"><strong> Path</strong></td>
+<td style="width: 209px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-get-devices-status rows="1"</code></p>
 <h5>Context Example</h5>
@@ -284,7 +284,7 @@ SensorVersion:3.0.2.8
 <tbody>
 <tr>
 <td style="width: 206px;">AvStatus</td>
-<td style="width: 179px;"> </td>
+<td style="width: 179px;"> </td>
 </tr>
 <tr>
 <td style="width: 206px;">DeviceId</td>
@@ -360,7 +360,7 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_595640721761529924385541">Get the status of a specified device</h3>
 <hr>
 <p>Retrieves the status of a specified device.</p>
@@ -381,13 +381,13 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 182px;" border="2" width="750" cellpadding="6">
 <tbody>
 <tr>
-<td style="width: 551px;"><strong> Path</strong></td>
-<td style="width: 209px;"> <strong>Description</strong>
+<td style="width: 551px;"><strong> Path</strong></td>
+<td style="width: 209px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr>
@@ -504,7 +504,7 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-get-device-status deviceId="844355"</code></p>
 <h5>Context Example</h5>
@@ -547,13 +547,13 @@ SensorVersion:3.0.2.8
 <thead>
 <tr>
 <th style="width: 202px;">ActivationCodeExpiryTime</th>
-<th style="width: 183px;"> </th>
+<th style="width: 183px;"> </th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="width: 202px;">AvStatus</td>
-<td style="width: 183px;"> </td>
+<td style="width: 183px;"> </td>
 </tr>
 <tr>
 <td style="width: 202px;">DeviceId</td>
@@ -629,7 +629,7 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_7324529601461529924395118">Change the security policy assigned to a device</h3>
 <hr>
 <p>Changes the security policy assigned to a specified device.</p>
@@ -662,7 +662,7 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -786,7 +786,7 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!cbd-change-device-status deviceId="844355" policyName="default"</code></p>
 <h5>Context Example</h5>
@@ -828,7 +828,7 @@ SensorVersion:3.0.2.8
 <thead>
 <tr>
 <th style="width: 151px;">AvStatus</th>
-<th style="width: 1001px;"> </th>
+<th style="width: 1001px;"> </th>
 </tr>
 </thead>
 <tbody>
@@ -910,7 +910,7 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_7333034142151529924404230">Get multiple events</h3>
 <hr>
 <p>Returns multiple event details, as specified by further input.</p>
@@ -987,13 +987,13 @@ SensorVersion:3.0.2.8
 </td>
 <td style="width: 542px;">
 <p>Default is one day.</p>
-<p>Events might not be available after 30 days due to retention policies. </p>
+<p>Events might not be available after 30 days due to retention policies. </p>
 </td>
 </tr>
 <tr>
 <td style="width: 161px;">start</td>
 <td style="width: 542px;">Shows result from this row and after</td>
-<td style="width: 542px;"> -</td>
+<td style="width: 542px;"> -</td>
 </tr>
 <tr>
 <td style="width: 161px;">rows</td>
@@ -1002,13 +1002,13 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 182px;" border="2" width="750" cellpadding="6">
 <tbody>
 <tr>
-<td style="width: 551px;"><strong> Path</strong></td>
-<td style="width: 209px;"> <strong>Description</strong>
+<td style="width: 551px;"><strong> Path</strong></td>
+<td style="width: 209px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr>
@@ -1189,7 +1189,7 @@ SensorVersion:3.0.2.8
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-find-events rows=1</code>&lt;/p?</p>
 <h5>Context Example</h5>
@@ -1292,7 +1292,7 @@ CommandLine:null
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceLocation City</td>
-<td style="width: 276px;"> </td>
+<td style="width: 276px;"> </td>
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceLocation CountryCode</td>
@@ -1312,7 +1312,7 @@ CommandLine:null
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceLocation Region</td>
-<td style="width: 276px;"> </td>
+<td style="width: 276px;"> </td>
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceName</td>
@@ -1352,7 +1352,7 @@ CommandLine:null
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_9672007832831529924411931">Get a specified event</h3>
 <hr>
 <p>Returns a the details of a specified event.</p>
@@ -1371,13 +1371,13 @@ CommandLine:null
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 751px;" border="2" cellpadding="6">
 <tbody>
 <tr>
-<td style="width: 441px;"><strong> Path</strong></td>
-<td style="width: 366px;"> <strong>Description</strong>
+<td style="width: 441px;"><strong> Path</strong></td>
+<td style="width: 366px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr>
@@ -1605,12 +1605,12 @@ CommandLine:null
 <td style="width: 366px;">Target private PID</td>
 </tr>
 <tr>
-<td style="width: 441px;"> CarbonBlackDefense.GetAlertDetails.EventInfo.ThreatIndicators</td>
+<td style="width: 441px;"> CarbonBlackDefense.GetAlertDetails.EventInfo.ThreatIndicators</td>
 <td style="width: 366px;">Threat indicators</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-find-event eventId="4ad25ae99a4911e88515b3c49ffeda59"</code></p>
 <h5>Context Example</h5>
@@ -1699,7 +1699,7 @@ Sha256Hash:null
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceHostName</td>
-<td style="width: 135px;"> </td>
+<td style="width: 135px;"> </td>
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceId</td>
@@ -1719,7 +1719,7 @@ Sha256Hash:null
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceLocation City</td>
-<td style="width: 135px;"> </td>
+<td style="width: 135px;"> </td>
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceLocation CountryCode</td>
@@ -1747,11 +1747,11 @@ Sha256Hash:null
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceLocation PostalCode</td>
-<td style="width: 135px;"> </td>
+<td style="width: 135px;"> </td>
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceLocation Region</td>
-<td style="width: 135px;"> </td>
+<td style="width: 135px;"> </td>
 </tr>
 <tr>
 <td style="width: 303px;">DeviceDetails DeviceName</td>
@@ -1771,7 +1771,7 @@ Sha256Hash:null
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_7036892073501529924420376">Get multiple processes</h3>
 <hr>
 <p>Returns the details of multiple process, as specified by further input.</p>
@@ -1793,7 +1793,7 @@ Sha256Hash:null
 <tr>
 <td style="width: 161px;">ownerName</td>
 <td style="width: 542px;">Case insensitive owner name.</td>
-<td style="width: 542px;">Case <strong>in</strong>sensitive.</td>
+<td style="width: 542px;">Case <strong>in</strong>sensitive.</td>
 </tr>
 <tr>
 <td style="width: 161px;">ownerNameExact</td>
@@ -1807,7 +1807,7 @@ Sha256Hash:null
 <tr>
 <td style="width: 161px;">ipAddress</td>
 <td style="width: 542px;">External or internal IP address</td>
-<td style="width: 542px;"> -</td>
+<td style="width: 542px;"> -</td>
 </tr>
 <tr>
 <td style="width: 161px;">searchWindow</td>
@@ -1816,28 +1816,28 @@ Sha256Hash:null
 </td>
 <td style="width: 542px;">
 <p>Default is one day.</p>
-<p>Events may not be available after 30 days due to retention policies. </p>
+<p>Events may not be available after 30 days due to retention policies. </p>
 </td>
 </tr>
 <tr>
 <td style="width: 161px;">start</td>
 <td style="width: 542px;">Shows result from this row and after</td>
-<td style="width: 542px;"> -</td>
+<td style="width: 542px;"> -</td>
 </tr>
 <tr>
 <td style="width: 161px;">rows</td>
 <td style="width: 542px;">Maximum number of rows of result</td>
-<td style="width: 542px;"> This parameter can be limited on the Cb Defense server side.</td>
+<td style="width: 542px;"> This parameter can be limited on the Cb Defense server side.</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 182px; width: 750px;" border="6" cellpadding="2">
 <tbody>
 <tr>
-<td style="width: 409px;"><strong> Path</strong></td>
-<td style="width: 193px;"> <strong>Description</strong>
+<td style="width: 409px;"><strong> Path</strong></td>
+<td style="width: 193px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr>
@@ -1870,7 +1870,7 @@ Sha256Hash:null
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-find-processes ipAddress="67.143.208.113" rows=2</code></p>
 <h5>Context Example</h5>
@@ -1924,7 +1924,7 @@ TotalResults:2
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_4112923114161529924434289">Get alert details</h3>
 <hr>
 <p>Returns the details of a specified alert.</p>
@@ -1943,13 +1943,13 @@ TotalResults:2
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 182px; width: 750px;" border="2" cellpadding="6">
 <tbody>
 <tr>
-<td style="width: 437px;"><strong> Path</strong></td>
-<td style="width: 229px;"> <strong>Description</strong>
+<td style="width: 437px;"><strong> Path</strong></td>
+<td style="width: 229px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr>
@@ -2102,7 +2102,7 @@ TotalResults:2
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-get-alert-details alertId=HWOXYQ6P</code></p>
 <h5>Context Example</h5>
@@ -2165,7 +2165,7 @@ ParentID:10808
 ParentName:alert_generator.bat
 Path:C:\Windows\System32\regsvr32.exe
 </pre>
-<p> </p>
+<p> </p>
 <h3 id="h_1829682194811529924442623">Get all policy details.</h3>
 <hr>
 <p>Returns the details of all policies. the details</p>
@@ -2177,8 +2177,8 @@ Path:C:\Windows\System32\regsvr32.exe
 <table style="height: 182px; width: 750px;" border="2" cellpadding="6">
 <tbody>
 <tr>
-<td style="width: 437px;"><strong> Path</strong></td>
-<td style="width: 229px;"> <strong>Description</strong>
+<td style="width: 437px;"><strong> Path</strong></td>
+<td style="width: 229px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr>
@@ -2203,7 +2203,7 @@ Path:C:\Windows\System32\regsvr32.exe
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-get-policies</code></p>
 <h5>Context Example</h5>
@@ -2334,7 +2334,7 @@ value:false
 PriorityLevel:MEDIUM
 SystemPolicy:true
 </pre>
-<p> </p>
+<p> </p>
 <h3 id="h_8669376925451529924450795">Get the details of a specified policy</h3>
 <hr>
 <p>Returns the details of a specified policy.</p>
@@ -2353,13 +2353,13 @@ SystemPolicy:true
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 182px; width: 750px;" border="2" cellpadding="6">
 <tbody>
 <tr>
-<td style="width: 437px;"><strong> Path</strong></td>
-<td style="width: 229px;"> <strong>Description</strong>
+<td style="width: 437px;"><strong> Path</strong></td>
+<td style="width: 229px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr>
@@ -2384,7 +2384,7 @@ SystemPolicy:true
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-get-policy policyId=6525</code></p>
 <h5>Context Example</h5>
@@ -2541,7 +2541,7 @@ SystemPolicy:true
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_1295394126081529924459791">Create a policy</h3>
 <hr>
 <p>Creates a policy, as prescribed by further input.</p>
@@ -2572,21 +2572,21 @@ SystemPolicy:true
 <p>JSON object containing the policy details.</p>
 <p>Make sure a valid policy object is passed:</p>
 <ol>
-<li>Use the <code>get-policy</code> command to retrieve a similar policy object.</li>
-<li>Use the <code style="font-size: 14px;">set-policy</code> command to re-set some of the policy's fields.</li>
+<li>Use the <code>get-policy</code> command to retrieve a similar policy object.</li>
+<li>Use the <code style="font-size: 14px;">set-policy</code> command to re-set some of the policy's fields.</li>
 <li>Use the modified object.</li>
 </ol>
 </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 75px; width: 750px;" border="2" cellpadding="6">
 <tbody>
 <tr style="height: 19.6719px;">
-<td style="width: 376px; height: 19.6719px;"><strong> Path</strong></td>
-<td style="width: 172px; height: 19.6719px;"> <strong>Description</strong>
+<td style="width: 376px; height: 19.6719px;"><strong> Path</strong></td>
+<td style="width: 172px; height: 19.6719px;"> <strong>Description</strong>
 </td>
 </tr>
 <tr style="height: 18px;">
@@ -2595,7 +2595,7 @@ SystemPolicy:true
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cbd-create-policy priorityLevel=LOW name=YARDENTEST3 description=yardentesttest3 policy={ "policyInfo": { "description": "test policy for documentation", "name": "documentation test", "policy": { "avSettings": { "apc": { "enabled": false, "maxExeDelay": 45, "maxFileSize": 4, "riskLevel": 4 }, "features": [ { "enabled": false, "name": "SIGNATURE_UPDATE" }, { "enabled": true, "name": "ONACCESS_SCAN" }, { "enabled": true, "name": "ONDEMAND_SCAN" } ], "onAccessScan": { "profile": "NORMAL" }, "onDemandScan": { "profile": "NORMAL", "scanCdDvd": "AUTOSCAN", "scanUsb": "AUTOSCAN", "schedule": { "days": null, "rangeHours": 0, "recoveryScanIfMissed": true, "startHour": 0 } }, "signatureUpdate": { "schedule": { "fullIntervalHours": 0, "initialRandomDelayHours": 4, "intervalHours": 2 } }, "updateServers": { "servers": [ { "flags": 0, "regId": null, "server": [ "http://updates.cdc.carbonblack.io/update" ] } ], "serversForOffSiteDevices": [ "http://updates.cdc.carbonblack.io/update" ] } }, "directoryActionRules": [ { "actions": { "FILE_UPLOAD": false, "PROTECTION": false }, "path": "C:\\FXCM\\**" }, { "actions": { "FILE_UPLOAD": true, "PROTECTION": false }, "path": "sadf" }, { "actions": { "FILE_UPLOAD": true, "PROTECTION": false }, "path": "/Users/**" } ], "id": -1, "rules": [ { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 1, "operation": "RUN", "required": true }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "COMPANY_BLACK_LIST" }, "id": 2, "operation": "RUN", "required": true }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 3, "operation": "NETWORK", "required": false }, { "action": "TERMINATE", "application": { "type": "REPUTATION", "value": "ADAPTIVE_WHITE_LIST" }, "id": 5, "operation": "RANSOM", "required": false }, { "action": "IGNORE", "application": { "type": "NAME_PATH", "value": "**\\devenv.exe" }, "id": 4, "operation": "RANSOM", "required": false }, { "action": "DENY", "application": { "type": "NAME_PATH", "value": "%SystemDrive%\\Windows\\System32\\notepad2.exe" }, "id": 10, "operation": "RUN", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 11, "operation": "RANSOM", "required": true }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 13, "operation": "MEMORY_SCRAPE", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 14, "operation": "CODE_INJECTION", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 15, "operation": "RUN_INMEMORY_CODE", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 17, "operation": "POL_INVOKE_NOT_TRUSTED", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 18, "operation": "INVOKE_CMD_INTERPRETER", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "KNOWN_MALWARE" }, "id": 20, "operation": "INVOKE_SCRIPT", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "RESOLVING" }, "id": 22, "operation": "RUN", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "PUP" }, "id": 23, "operation": "RUN", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "SUSPECT_MALWARE" }, "id": 24, "operation": "RUN", "required": false }, { "action": "DENY", "application": { "type": "REPUTATION", "value": "ADAPTIVE_WHITE_LIST" }, "id": 25, "operation": "NETWORK", "required": false }, { "action": "ALLOW", "application": { "type": "NAME_PATH", "value": "c:\\test\\**" }, "id": 26, "operation": "INVOKE_SCRIPT", "required": false } ], "sensorSettings": [ { "name": "SHOW_UI", "value": "true" }, { "name": "BACKGROUND_SCAN", "value": "true" }, { "name": "POLICY_ACTION_OVERRIDE", "value": "true" }, { "name": "QUARANTINE_DEVICE_MESSAGE", "value": "Your device has been quarantined by your computer administrator." }, { "name": "LOGGING_LEVEL", "value": "false" }, { "name": "ALLOW_UNINSTALL", "value": "true" }, { "name": "QUARANTINE_DEVICE", "value": "false" }, { "name": "RATE_LIMIT", "value": "0" }, { "name": "CONNECTION_LIMIT", "value": "0" }, { "name": "QUEUE_SIZE", "value": "100" }, { "name": "LEARNING_MODE", "value": "0" }, { "name": "SCAN_NETWORK_DRIVE", "value": "true" }, { "name": "BYPASS_AFTER_LOGIN_MINS", "value": "0" }, { "name": "BYPASS_AFTER_RESTART_MINS", "value": "0" }, { "name": "SCAN_EXECUTE_ON_NETWORK_DRIVE", "value": "true" }, { "name": "DELAY_EXECUTE", "value": "true" }, { "name": "PRESERVE_SYSTEM_MEMORY_SCAN", "value": "false" }, { "name": "HASH_MD5", "value": "false" }, { "name": "SCAN_LARGE_FILE_READ", "value": "false" }, { "name": "SHOW_FULL_UI", "value": "true" }, { "name": "HELP_MESSAGE", "value": "CarbonBlack" }, { "name": "SECURITY_CENTER_OPT", "value": "true" }, { "name": "CB_LIVE_RESPONSE", "value": "true" }, { "name": "UNINSTALL_CODE", "value": "false" } ] }, "priorityLevel": "LOW", "version": 2 } }</code></p>
 <h5>Context Example</h5>
@@ -2612,7 +2612,7 @@ PolicyId:21356
 </tr>
 </thead>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_3776007306701529924469385">Update a policy</h3>
 <hr>
 <p>Updates an existing policy.</p>
@@ -2649,8 +2649,8 @@ PolicyId:21356
 <p>JSON object containing the policy details.</p>
 <p>Make sure a valid policy object is passed:</p>
 <ol>
-<li>Use the <code>get-policy</code> command to retrieve a similar policy object.</li>
-<li>Use the <code style="font-size: 14px;">set-policy</code> command to re-set some of the policy's fields.</li>
+<li>Use the <code>get-policy</code> command to retrieve a similar policy object.</li>
+<li>Use the <code style="font-size: 14px;">set-policy</code> command to re-set some of the policy's fields.</li>
 <li>Use the modified object.</li>
 </ol>
 </td>
@@ -2664,7 +2664,7 @@ PolicyId:21356
 <p><code>!cbd-update-policy id=21355 priorityLevel=LOW description="woot" name="boot" policy={"knownBadHashAutoDeleteDelayMs":null,"directoryActionRules":[],"rules":[],"id":-1,"sensorSettings":[{"name":"ALLOW_UNINSTALL","value":"true"},{"name":"ALLOW_UPLOADS","value":"false"},{"name":"SHOW_UI","value":"false"},{"name":"ENABLE_THREAT_SHARING","value":"true"},{"name":"QUARANTINE_DEVICE","value":"false"},{"name":"LOGGING_LEVEL","value":"NORMAL"},{"name":"QUARANTINE_DEVICE_MESSAGE","value":"Your device has been quarantined. Please contact your administrator."},{"name":"SET_SENSOR_MODE","value":"0"},{"name":"SENSOR_RESET","value":"0"},{"name":"BACKGROUND_SCAN","value":"false"},{"name":"POLICY_ACTION_OVERRIDE","value":"true"},{"value":"","name":"HELP_MESSAGE"},{"value":"false","name":"PRESERVE_SYSTEM_MEMORY_SCAN"},{"value":"false","name":"HASH_MD5"},{"name":"SCAN_LARGE_FILE_READ","value":"false"},{"name":"SCAN_EXECUTE_ON_NETWORK_DRIVE","value":"false"},{"name":"DELAY_EXECUTE","value":"false"},{"name":"SCAN_NETWORK_DRIVE","value":"false"},{"name":"BYPASS_AFTER_LOGIN_MINS","value":"0"},{"name":"BYPASS_AFTER_RESTART_MINS","value":"0"},{"name":"SHOW_FULL_UI","value":"false"},{"name":"SECURITY_CENTER_OPT","value":"false"},{"name":"CB_LIVE_RESPONSE","value":"false"},{"name":"UNINSTALL_CODE","value":"false"}],"avSettings":{"signatureUpdate":{"schedule":{"initialRandomDelayHours":4,"fullIntervalHours":0,"intervalHours":4}},"features":[{"enabled":false,"name":"SIGNATURE_UPDATE"},{"enabled":false,"name":"ONACCESS_SCAN"},{"name":"ONDEMAND_SCAN","enabled":true}],"updateServers":{"servers":[{"flags":0,"regId":null,"server":["http://updates.cdc.carbonblack.io/update"]}],"serversForOffSiteDevices":["http://updates.cdc.carbonblack.io/update"]},"apc":{"maxExeDelay":45,"riskLevel":4,"enabled":false,"maxFileSize":4},"onAccessScan":{"profile":"NORMAL"},"onDemandScan":{"profile":"NORMAL","scanCdDvd":"AUTOSCAN","scanUsb":"AUTOSCAN","schedule":{"startHour":0,"recoveryScanIfMissed":true,"days":null,"rangeHours":0}}}}</code></p>
 <h5>Human Readable Output</h5>
 <pre>Request Success</pre>
-<p> </p>
+<p> </p>
 <h3 id="h_4748523067311529924479097">Delete a policy</h3>
 <hr>
 <p>Deletes a specified policy.</p>
@@ -2683,12 +2683,12 @@ PolicyId:21356
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Human Readable Output</h5>
 <pre>Request Success</pre>
-<p> </p>
+<p> </p>
 <h3 id="h_9448239097911529924489528">Add a rule to a policy</h3>
 <hr>
 <p>Adds a specified rule to a specified policy.</p>
@@ -2731,14 +2731,14 @@ PolicyId:21356
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
 <p><code>!cbd-add-rule-to-policy action="TERMINATE" id="7777" operation="RANSOM" required="false" type="REPUTATION" policyId="21355" value="COMPANY_BLACK_LIST"</code></p>
 <h5>Human Readable Output</h5>
 <pre>Request Success</pre>
-<p> </p>
+<p> </p>
 <h3 id="h_6282196488501529924499356">Delete a rule from a policy</h3>
 <hr>
 <p>Deletes a specified rule from a specified policy.</p>
@@ -2761,14 +2761,14 @@ PolicyId:21356
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
 <p><code>!cbd-delete-rule-from-policy ruleId=2 policyId=21355</code></p>
 <h5>Human Readable Output</h5>
 <pre>Request Success</pre>
-<p> </p>
+<p> </p>
 <h3 id="h_9510068399081529924508893">Update a rule in a policy</h3>
 <hr>
 <p>Updates a rule in a specified policy.</p>
@@ -2811,14 +2811,14 @@ PolicyId:21356
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
 <p><code>!cbd-update-rule-in-policy action="TERMINATE" id=1 operation=RANSOM policyId=21355 required=false type=REPUTATION value=COMPANY_BLACK_LIST</code></p>
 <h5>Human Readable Output</h5>
 <pre>Request Success</pre>
-<p> </p>
+<p> </p>
 <h3 id="h_936553829651529924519312">Set a policy</h3>
 <hr>
 <p>Sets a specified policy.</p>
@@ -2845,6 +2845,6 @@ PolicyId:21356
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>

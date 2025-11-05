@@ -42,7 +42,7 @@ script:
       description: limit the amount of records in response
       defaultValue: "20"
     - name: asn
-      description: Autonomous System (AS) number associated with the indicator
+      description: Autonomous System (AS) number associated with the indicator
     - name: confidence
       description: Confidence value assigned to the indicator
     - name: country
@@ -56,9 +56,9 @@ script:
     - name: id
       description: Unique ID for the indicator
     - name: import_session_ id
-      description: ID of import session in which the indicator was imported
+      description: ID of import session in which the indicator was imported
     - name: ip
-      description: The IP address associated with the indicator if the imported indicator is a domain or a URL
+      description: The IP address associated with the indicator if the imported indicator is a domain or a URL
     - name: is_public
       description: Classification of the indicator—public or private
     - name: itype
@@ -78,7 +78,7 @@ script:
     - name: modified_ts
       description: When the indicator was last updated on the ThreatStream cloud platform
     - name: org
-      description: Registered owner (organization) of the IP address associated with the indicator
+      description: Registered owner (organization) of the IP address associated with the indicator
     - name: owner_ organization_id
       description: ID of the (ThreatStream)organization that brought in the indicator, either through a threat feed or through the import process
     - name: rdns
@@ -147,7 +147,7 @@ script:
     - contextPath: IP.Geo.Location
       description: Longitude and Latitude of the IP address
     - contextPath: IP.Geo.Organization
-      description: Registered owner (organization) of the IP address associated with the indicator.
+      description: Registered owner (organization) of the IP address associated with the indicator.
     - contextPath: IP.Hostname
       description: Domain name (obtained through reverse domain name lookup) associated with the IP address that is associated with the indicator.
     - contextPath: IP.Malicious.Vendor
@@ -253,7 +253,7 @@ script:
     - contextPath: IP.Geo.Country
       description: Country associated with the indicator.
     - contextPath: IP.Geo.Organization
-      description: Registered owner (organization) of the IP address associated with the indicator.
+      description: Registered owner (organization) of the IP address associated with the indicator.
     - contextPath: IP.Geo.Location
       description: Longitude and Latitude of the IP address
     - contextPath: IP.Malicious.Vendor

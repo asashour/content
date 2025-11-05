@@ -6,7 +6,7 @@
 <li>Google Vault - Search Mail</li>
 <li>Google Vault - Search Drive</li>
 <li>Google Vault - Search Groups</li>
-<li>Google Vault - Display Results </li>
+<li>Google Vault - Display Results </li>
 </ul>
 <h2>Use cases</h2>
 <ul>
@@ -16,9 +16,9 @@
 </ul>
 <h2>Configure Google Vault on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Google Vault.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -29,7 +29,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Create Authentication File Contents</h2>
 <p>You need to create an authentication file to authenticate Google Vault.</p>
@@ -39,23 +39,23 @@
 <li>Set up authentication and authorization. For more information, see the <a href="https://developers.google.com/vault/guides/auth" target="_blank" rel="noopener">Google documentation</a>.</li>
 </ol>
 <ul>
-<li>Select <strong>ENABLE APIS AND SERVICES </strong>&gt; <strong>G Suite Vault API</strong> &gt; <strong>ENABLE</strong>.<a href="../../doc_files/47161524-e165c400-d2fa-11e8-88fe-21fbdfef451f.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/47161524-e165c400-d2fa-11e8-88fe-21fbdfef451f.png" alt="image"></a>
+<li>Select <strong>ENABLE APIS AND SERVICES </strong>&gt; <strong>G Suite Vault API</strong> &gt; <strong>ENABLE</strong>.<a href="../../doc_files/47161524-e165c400-d2fa-11e8-88fe-21fbdfef451f.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/47161524-e165c400-d2fa-11e8-88fe-21fbdfef451f.png" alt="image"></a>
 </li>
 </ul>
 <ol start="3">
 <li>On the right side, click <strong>CREATE CREDENTIALS</strong>.<br> Credentials are required to access and use the API.</li>
-<li>Select <strong>Which API are you using?</strong> &gt; <strong>G Suite Vault API</strong>.</li>
+<li>Select <strong>Which API are you using?</strong> &gt; <strong>G Suite Vault API</strong>.</li>
 <li>From the 2nd drop-down list, under "Where will you be calling the API from?", choose "Other UI (e.g. Windows, CLI tool)</li>
 <li>Under "What data will you be accessing?", choose "Application Data".</li>
 <li>Click "What credentials do I need?"<br> <a href="../../doc_files/47161595-078b6400-d2fb-11e8-8d97-2c5975abd758.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/47161595-078b6400-d2fb-11e8-8d97-2c5975abd758.png" alt="image"></a>
 </li>
-<li>Click <strong>Create credentials</strong> &gt; <strong>Service account key</strong>.</li>
-<li>Under Service account, click <strong>Select</strong> &gt; <strong>New service account</strong>.<br> Make sure you select JSON for the key type.</li>
+<li>Click <strong>Create credentials</strong> &gt; <strong>Service account key</strong>.</li>
+<li>Under Service account, click <strong>Select</strong> &gt; <strong>New service account</strong>.<br> Make sure you select JSON for the key type.</li>
 <li>Make the account role "Owner" and click "Continue"<br> <a href="../../doc_files/47162143-1b839580-d2fc-11e8-814e-609584fd2f10.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/47162143-1b839580-d2fc-11e8-814e-609584fd2f10.png" alt="image"></a>
 </li>
 <li>Download the JSON file that is given to you. Open it using Notepad and copy its contents.</li>
 <li>Under "Username" and "Password" in the integration settings panel, enter your Google username and password.<br> Place the contents of the JSON file the way they are, under the "Authentication file contents" field.</li>
-<li>Delegate domain-wide authority to the service account, following these instructions:<br> Go to your G Suite domain’s Admin console: <a href="http://admin.google.com/" rel="nofollow">http://admin.google.com/</a><br> Select Security from the list of controls. If you don't see Security listed, select More controls from the gray bar at the bottom of the page, then select Security from the list of controls. If you can't see the controls, make sure you're signed in as an administrator for the domain.<br> Select Show more and then Advanced settings from the list of options.<br> Select Manage API client access in the Authentication section.<br> In the Client Name field enter the service account's Client ID. You can find your service account's client ID in the Service accounts page: <a href="https://console.developers.google.com/iam-admin/serviceaccounts" rel="nofollow">https://console.developers.google.com/iam-admin/serviceaccounts</a><br> Click on the service account name. You may need to click "Edit" and enable the delegation on that screen, and click save.<br> <a href="../../doc_files/47167893-352ada00-d308-11e8-8ca3-593707cdf3f0.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/47167893-352ada00-d308-11e8-8ca3-593707cdf3f0.png" alt="image"></a><br> In the <strong>One or More API Scopes</strong> field, enter the list of scopes that your application should be granted access to.</li>
+<li>Delegate domain-wide authority to the service account, following these instructions:<br> Go to your G Suite domain’s Admin console: <a href="http://admin.google.com/" rel="nofollow">http://admin.google.com/</a><br> Select Security from the list of controls. If you don't see Security listed, select More controls from the gray bar at the bottom of the page, then select Security from the list of controls. If you can't see the controls, make sure you're signed in as an administrator for the domain.<br> Select Show more and then Advanced settings from the list of options.<br> Select Manage API client access in the Authentication section.<br> In the Client Name field enter the service account's Client ID. You can find your service account's client ID in the Service accounts page: <a href="https://console.developers.google.com/iam-admin/serviceaccounts" rel="nofollow">https://console.developers.google.com/iam-admin/serviceaccounts</a><br> Click on the service account name. You may need to click "Edit" and enable the delegation on that screen, and click save.<br> <a href="../../doc_files/47167893-352ada00-d308-11e8-8ca3-593707cdf3f0.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/47167893-352ada00-d308-11e8-8ca3-593707cdf3f0.png" alt="image"></a><br> In the <strong>One or More API Scopes</strong> field, enter the list of scopes that your application should be granted access to.</li>
 <li>Enter your client ID and these scopes.
 <ul>
 <li>eDiscovery: https://www.googleapis.com/auth/ediscovery</li>
@@ -67,7 +67,7 @@
 </ol>
 <h2>Commands</h2>
 <hr>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_9121489991301545907201415">Create a Google Vault export: gvault-create-export-mail</a></li>
 <li><a href="#h_1868381182601545907210355">Create a matter: gvault-create-matter</a></li>
@@ -169,7 +169,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 743px;">
 <thead>
@@ -202,7 +202,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-create-export-mail matterID="0bebe0ec-ee41-4955-96b3-20d9408409c8" exportName="mail_test_export412Z85Fs5q" dataScope="All Data" searchMethod="Specific Accounts(requires emails argument)" emails="test@gmail.com" includeDrafts="true" timeFrame="7 days ago" terms="subject:test" exportPST="true"</pre>
 <h5>Context Example</h5>
@@ -236,7 +236,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 743px;">
 <thead>
@@ -264,7 +264,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-create-matter name=test description=test
 </pre>
@@ -349,7 +349,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 743px;">
 <thead>
@@ -382,7 +382,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-create-export-drive matterID="0124e0ec-ee41-4955-96b3-20d9408409c8" exportName="drive_test_export" dataScope="All Data" searchMethod="Team Drive" emails="test@google.com,test2@google.com" teamDrive="sdDbMMsaWJNw2Uk9PVA,WCSM4L2G2JU4NUk9PVA" includeTeamDrives="false" terms="subject:quarters income"
 </pre>
@@ -417,7 +417,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 745px;">
 <thead>
@@ -445,7 +445,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_9600651416441545907314818">5. Create a Google Vault export for Groups</h3>
 <hr>
 <p>Creates a Google Vault Export in order to perform search actions on Google groups.</p>
@@ -513,7 +513,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;">
 <thead>
@@ -546,7 +546,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-create-export-groups matterID="0b8d30ec-ee41-4955-96b3-20d9408409c8" exportName="groups_test_export1" dataScope="All Data" groups="group@dgmail.com,test@gmail.com" exportPST="true"
 </pre>
@@ -611,7 +611,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;">
 <thead>
@@ -639,7 +639,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-create-hold matterID=ffcd6bfc-2530-413e-9d54-2d0801f91765 accountID=116238185592796178843 corpus=Mail holdName=test
 </pre>
@@ -679,7 +679,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -697,7 +697,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !gvault-add-heldAccount matterID="6e067f34-7fac-4ab2-bd9f-eede4f32dd32" holdID="41l9c2w2oqtmjc"
   accountID="101966995162112532972"
@@ -738,7 +738,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -776,7 +776,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -806,7 +806,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;">
 <thead>
@@ -834,7 +834,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-list-matters
 </pre>
@@ -869,7 +869,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;">
 <thead>
@@ -897,7 +897,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-get-matter matterID=04e6d4b2-b67c-4679-adee-ae273b5ef984
 </pre>
@@ -927,7 +927,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 743px;">
 <thead>
@@ -955,7 +955,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-list-holds matterID=0bebe0ec-ee41-4955-96b3-20d9408409c8
 </pre>
@@ -995,7 +995,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 736px;">
 <thead>
@@ -1043,7 +1043,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-export-status exportIDS=exportly-7b8ae442-bee7-4bc9-89fa-a65c6c24d50c matterId=0bebe0ec-ee41-4955-96b3-20d9408409c8
 </pre>
@@ -1078,7 +1078,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1118,7 +1118,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 738px;">
 <thead>
@@ -1171,7 +1171,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-get-drive-results bucketName="85d7cacf-5d93-44e5-8d37-4ba6da342d02" viewID=0bebe0ec-ee41-4955-96b3-20d9408409c8/exportly-ce3e380b-88dd-4057-b8e9-3a53e6f24e6a/drive_test_export412Z85Fs5q-metadata.xml
 </pre>
@@ -1211,7 +1211,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 743px;">
 <thead>
@@ -1263,7 +1263,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-get-mail-results bucketName="85d7cacf-5d93-44e5-8d37-4ba6da342d02" viewID=0bebe0ec-ee41-4955-96b3-20d9408409c8/exportly-66079c37-0b33-4858-9239-7feead2199ae/mail_test_export412Z85Fs5q-metadata.xml
 </pre>
@@ -1303,7 +1303,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 745px;">
 <thead>
@@ -1351,7 +1351,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!gvault-get-groups-results bucketName="85d7cacf-5d93-44e5-8d37-4ba6da342d02" viewID="6e067f1d-7fac-4ab2-bd9f-eede4f32dd32/exportly-069b7a7b-0a3d-4fbf-b65d-fe54561e6eb2/Groups_Export_qQ3Ih4531388-metadata.xml" maxResult="30"
 </pre>

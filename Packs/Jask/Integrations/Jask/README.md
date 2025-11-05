@@ -3,13 +3,13 @@
 <h2>Overview</h2>
 <hr>
 <p>Use the JASK integration to manage entities, signals, and insights.</p>
-<p> </p>
+<p> </p>
 <h2>Configure the JASK Integration on Cortex XSOAR</h2>
 <hr>
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for JASK.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -21,11 +21,11 @@
 </li>
 <li>Click <strong>Test</strong> to validate the URLs and token</li>
 </ol>
-<p> </p>
+<p> </p>
 <h2>Fetched Incidents Data</h2>
 <hr>
 <p>The integration fetches insights. The first fetch returns insights from the previous 24 hour period. By default, the fetch will fetch all insights with the status <em><strong>new</strong></em> and <em><strong>in-progress</strong></em>. This is a sample default query: workflow_status:(new OR inprogress). You can modify the default query in the <strong><em>Override default fetch query</em></strong> parameter.</p>
-<p> </p>
+<p> </p>
 <h2>Commands</h2>
 <hr>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -40,15 +40,15 @@
 <li><a href="#h_3876303084951533534510096">Search JASK signals: jask-search-signals</a></li>
 <li><a href="#h_2402374295611533534516772">Search JASK entities: jask-search-entities</a></li>
 </ol>
-<p> </p>
+<p> </p>
 <h3 id="h_78423230251533534464758">1. Get details for an insight</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated. Use `sumologic-sec-insight-get-details` command in Sumo Logic SIEM integration. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Returns detailed information for a specified insight.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-get-insight-details</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -64,7 +64,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -180,10 +180,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!jask-get-insight-details insight-id="7ead8dc9-d541-3484-9320-ea593729e7cc"</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Jask": {
@@ -285,19 +285,19 @@
         }
     }
 }</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://user-images.githubusercontent.com/7270217/43684921-fbe92ade-98b1-11e8-9794-92f65a727065.png" width="753" height="396"></p>
 <p><img src="https://user-images.githubusercontent.com/7270217/43684938-6d4f3222-98b2-11e8-9601-a301bea40052.png" width="753" height="419"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_455075379781533534471017">2. Get comments for an insight</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated. Use `sumologic-sec-insight-get-comments` command in Sumo Logic SIEM integration. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Returns comments for a specified insight.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-get-insight-comments</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -311,7 +311,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -347,24 +347,24 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>asdf</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>asdf</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p>asdf</p>
-<p> </p>
+<p> </p>
 <h3 id="h_5004381221501533534476337">3. Get details for a signal</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated. Use `sumologic-sec-signal-get-details` command in Sumo Logic SIEM integration. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Returns detailed information for a specified signal.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-get-signal-details</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -380,7 +380,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -436,10 +436,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!jask-get-signal-details signal-id=b7f76616-f27b-5c18-b503-2d3dbab1bb96</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Jask": {
@@ -474,18 +474,18 @@
         }
     }
 }</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://user-images.githubusercontent.com/7270217/43685069-bb7351ca-98b4-11e8-976c-6d601e0d7b42.png" alt="image" width="751" height="525"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_8236589612211533534481518">4. Get details for an entity</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated. Use `sumologic-sec-entity-get-details` command in Sumo Logic SIEM integration. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Returns detailed information about a speficied entity.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-get-entity-details</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -501,7 +501,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -557,10 +557,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!jask-get-entity-details entity-id=d07ef37f-06c1-58c3-a7a0-c1cd0fa4cd8e</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Jask": {
@@ -578,18 +578,18 @@
         }
     }
 }</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://user-images.githubusercontent.com/7270217/43685094-4774a4f8-98b5-11e8-88fc-867d30fba121.png" alt="image" width="750" height="374"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_7145323282911533534488219">5. Get related entities</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated and will not be supported in Sumo Logic SIEM. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Get all related entities for the specified entity.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-get-related-entities</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -605,7 +605,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -681,10 +681,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!jask-get-related-entities entity-id=d5d04bc6-c00a-4a9a-a8f5-6f6231f55d80</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Jask": {
@@ -722,21 +722,21 @@
         ]
     }
 }</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://user-images.githubusercontent.com/7270217/43685082-fe26e220-98b4-11e8-8050-77e37a7348c4.png" alt="image" width="752" height="197"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_8632925473601533534494371">6. Get a list of entities on allow list</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated and will not be supported in Sumo Logic SIEM. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Returns a list of all entities on allow list.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-get-whitelisted-entities</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <p>There are no inputs for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -772,10 +772,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!jask-get-whitelisted-entities</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Jask": {
@@ -809,18 +809,18 @@
         }
     }
 }</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://user-images.githubusercontent.com/7270217/43685014-eb84c642-98b3-11e8-8f7d-e16e3c68514a.png" alt="image" width="752" height="219"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_2458651614281533534504337">7. Search JASK insights</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated. Use `sumologic-sec-insight-search` command in Sumo Logic SIEM integration. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Search for JASK insights according to specific criteria.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-search-insights</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -872,7 +872,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -928,10 +928,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!jask-search-insights last-seen="Last 48 hours" limit=2 assigned-user=unassigned</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Jask": {
@@ -961,18 +961,18 @@
         ]
     }
 }</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://user-images.githubusercontent.com/7270217/43685112-911cc8a6-98b5-11e8-96d6-4e67c59e45db.png" alt="image" width="752" height="191"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_3876303084951533534510096">8. Search JASK signals</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated. Use `sumologic-sec-signal-search` command in Sumo Logic SIEM integration. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Search for JASK signals according to specific criteria.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-search-signals</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1016,13 +1016,13 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>asdfas</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!jask-search-signals last-seen="Last 24 hours" category="Attack Stage, C2" offset="0" limit="10" sort="score:desc"</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Jask": {
@@ -1075,18 +1075,18 @@
         ]
     }
 }</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://user-images.githubusercontent.com/7270217/43684958-b96c6cb0-98b2-11e8-838f-db2d78f7f209.png" alt="image" width="752" height="225"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_2402374295611533534516772">9. Search JASK entities</h3>
 <hr>
 <p><i>Note:</i> This command is deprecated. Use `sumologic-sec-entity-search` command in Sumo Logic SIEM integration. For further details, visit our <a href="https://xsoar.pan.dev/docs/reference/integrations/sumo-logic-sec#migrating-from-jask-content-pack">Sumo Logic SIEM integration documentation</a>.</p>
 <p>Search for JASK entities according to specific criteria.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
 <p><code>jask-search-entities</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1126,7 +1126,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1186,10 +1186,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!jask-search-entities entity-type=ip limit=3 time-from=08/04/2018 time-to=08/05/2018</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Jask": {
@@ -1224,7 +1224,7 @@
         ]
     }
 }</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://user-images.githubusercontent.com/7270217/43685003-c0169ecc-98b3-11e8-892a-dd85e72e715e.png" alt="image" width="752" height="59"></p>
-<p> </p>
+<p> </p>

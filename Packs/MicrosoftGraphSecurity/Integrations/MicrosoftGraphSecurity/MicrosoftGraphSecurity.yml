@@ -244,7 +244,7 @@ script:
     - description: Number of total results to return. Default is 50.
       name: limit
       defaultValue: 50
-    description: Get a list of alerts (security issues) within a customer's tenant that Microsoft or partner security solutions have identified.
+    description: Get a list of alerts (security issues) within a customer's tenant that Microsoft or partner security solutions have identified.
     name: msg-search-alerts
     outputs:
     - contextPath: MsGraph.Alert.ID

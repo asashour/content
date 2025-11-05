@@ -108,10 +108,10 @@ tasks:
       version: -1
       name: Search for Azure AD application sharing with additional tenants
       description: "Hunt for Azure AD application sharing with additional tenants.\n\
-        **XDR example query:**\npreset = msft_azure_ad_audit  // go over azure ad\
+        **XDR example query:**\npreset = msft_azure_ad_audit  // go over azure ad\
         \ audit logs\n| filter activityDisplayName = \"Update application\"\nAND operationType=\"\
         Update\"\nand result=\"success\"\nand modifiedDisplayName = \"AvailableToOtherTenants\"\
-          // find cases where someone grants permission to access an app from another\
+          // find cases where someone grants permission to access an app from another\
         \ azure ad tenant\n\n**Splunk example query:**\nsourcetype=\"azure:aad:audit\"\
         \ activityDisplayName=\"Update application\" operationType=Update \nresult=success\
         \ targetResources{}.modifiedProperties{}.displayName=AvailableToOtherTenants\
@@ -148,7 +148,7 @@ tasks:
         Hunt for an added Azure AD custom unverified domain.
         XDR example query:
         preset = msft_azure_ad_audit // go over azure ad audit logs
-        | filter activityDisplayName = "Add unverified domain" AND result = "success"  // find cases where someone added a custom domain to the azure ad env
+        | filter activityDisplayName = "Add unverified domain" AND result = "success"  // find cases where someone added a custom domain to the azure ad env
       type: regular
       iscommand: false
       brand: ""

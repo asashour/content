@@ -6182,7 +6182,7 @@ Spotlight identifies and gives info about specific vulnerabilities on your hosts
 
 ### Required API client scope
 
-To access the Spotlight API, your API client must be assigned the spotlight-vulnerabilities:read scope.
+To access the Spotlight API, your API client must be assigned the spotlight-vulnerabilities:read scope.
 
 ### Validating API data
 
@@ -6192,7 +6192,7 @@ There are other factors that can cause differences between API responses and oth
 
 ### API query syntax
 
-If an API query doesn’t exactly match the query used on the Spotlight Vulnerabilities page, the values might differ.
+If an API query doesn’t exactly match the query used on the Spotlight Vulnerabilities page, the values might differ.
 
 ### Expired vulnerabilities in Spotlight APIs
 

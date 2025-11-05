@@ -3,9 +3,9 @@
 <p>Use the Awake Security integration to manage and respond to network threats.</p>
 <h2>Configure Awake Security on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Awake Security.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -21,11 +21,11 @@
 <li><strong>Minimum threshold to determine an indicator malicious in Cortex XSOAR</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
-<h2> </h2>
+<h2> </h2>
 <h2>Commands</h2>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_99540541251544465827889">Query devices: awake-query-devices</a></li>
 <li><a href="#h_275281160801544465832555">Query activities: awake-query-activities</a></li>
@@ -92,7 +92,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -175,7 +175,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!awake-query-devices startTime="2018-07-18T07:00:00Z" endTime="2018-07-18T07:30:00Z"</code></p>
 <h5>Human Readable Output</h5>
@@ -236,7 +236,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -314,7 +314,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!awake-query-activities startTime="2018-07-01T00:00:00Z" endTime="2018-08-01T00:00:00Z" domainName="kck.st"</code></p>
 <h5>Human Readable Output</h5>
@@ -375,7 +375,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -463,7 +463,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!awake-query-domains startTime="2018-07-18T07:00:00Z" endTime="2018-07-18T07:30:00Z"</code></p>
 <h5>Human Readable Output</h5>
@@ -519,7 +519,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -582,7 +582,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!awake-pcap-download hostA="10.200.103.100" hostB="10.200.103.100" portA="67" portB="68"</code></p>
 <h5>Human Readable Output</h5>
@@ -613,7 +613,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -731,7 +731,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!domain domain="adobesc.com"</code></p>
 <h5>Human Readable Output</h5>
@@ -762,7 +762,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 744px;" border="2" cellpadding="6">
 <thead>
@@ -825,7 +825,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!ip ip="10.200.104.236"</code></p>
 <h5>Human Readable Output</h5>
@@ -856,7 +856,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -964,7 +964,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!email email="rajguru2003@yahoo.com"</code></p>
 <h5>Human Readable Output</h5>
@@ -995,7 +995,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 744px;" border="2" cellpadding="6">
 <thead>
@@ -1203,7 +1203,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!device device="dae6720d-0588-d23b-c006-63cf1134537b"</code></p>
 <h5>Human Readable Output</h5>

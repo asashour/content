@@ -1,8 +1,8 @@
 id: RiskSense Get Apps - Test
 version: -1
 name: RiskSense Get Apps - Test
-description: This playbook uses the RiskSense integration and tests the various scenarios
-  of the "risksense-get-apps" command.
+description: This playbook uses the RiskSense integration and tests the various scenarios
+  of the "risksense-get-apps" command.
 starttaskid: "0"
 tasks:
   "0":

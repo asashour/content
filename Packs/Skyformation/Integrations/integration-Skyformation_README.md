@@ -3,7 +3,7 @@
 <p>Deprecated. Vendor has declared end of life for this integration. No available replacement.</p>
 <h5>Limitations</h5>
 <ul>
-<li>Not all actions are supported, only the commands listed in the <a href="#h_30483980971528705313167">Use Cases</a>.</li>
+<li>Not all actions are supported, only the commands listed in the <a href="#h_30483980971528705313167">Use Cases</a>.</li>
 <li>SkyFormation 2.2.10 works with the following cloud applications:
 <ul>
 <li>Egnyte</li>
@@ -42,27 +42,27 @@
 <hr>
 <h2>Configure SkyFormation on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for SkyFormation.</li>
-<li>Click <strong>Add instance</strong><span class="wysiwyg-color-black"> to create and configure a new integration instance.</span>
+<li>Click <strong>Add instance</strong><span class="wysiwyg-color-black"> to create and configure a new integration instance.</span>
 <ul>
 <li>
-<strong>Name:</strong> a textual name for the integration instance</li>
+<strong>Name:</strong> a textual name for the integration instance</li>
 <li>
-<strong>Server URL</strong> (example: https://35.158.26.15:8443)</li>
+<strong>Server URL</strong> (example: https://35.158.26.15:8443)</li>
 <li>
 <strong>C</strong><strong>redentials and Password</strong>: Username and password must be of Skyformation user with API access. See <a href="#h_16612523431528700689806">Prerequisites.</a>
 </li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <hr>
 <h2>Commands</h2>
 <ul>
 <li><a href="#h_55806289261528709352127">Get configured accounts: skyformation-get-accounts</a></li>
-<li><a href="#h_120685875161528709361236">Suspend a user: skyformation-suspend-user</a></li>
-<li><a href="#h_645694409261528709372170">Reactivate a user: skyformation-unsuspend-user</a></li>
+<li><a href="#h_120685875161528709361236">Suspend a user: skyformation-suspend-user</a></li>
+<li><a href="#h_645694409261528709372170">Reactivate a user: skyformation-unsuspend-user</a></li>
 </ul>
 <hr>
 <h3 id="h_55806289261528709352127">Get configured accounts</h3>
@@ -106,7 +106,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!skyformation-get-accounts</code></p>
 <h5>Sample Execution</h5>
@@ -216,9 +216,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command example</h5>
-<p><code>!skyformation-suspend-user accountId=62ffd05b-2b45-47a9-955a-80030ef08382 userEmail=testuser@demisto.com</code> </p>
+<p><code>!skyformation-suspend-user accountId=62ffd05b-2b45-47a9-955a-80030ef08382 userEmail=testuser@demisto.com</code> </p>
 <hr>
 <h3 id="h_645694409261528709372170">Reactivate a user</h3>
 <p>The command will reactivate the user in the configured application.</p>
@@ -245,10 +245,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5> Command Example</h5>
+<p> </p>
+<h5> Command Example</h5>
 <p><code>!skyformation-unsuspend-user accountId=62ffd05b-2b45-47a9-955a-80030ef08382 userEmail=testuser@demisto.com</code></p>
 <hr>
 <h2>Troubleshooting</h2>
-<p> You might receive this error message if you try to suspend or reactivate a user who does not exist in the account.</p>
+<p> You might receive this error message if you try to suspend or reactivate a user who does not exist in the account.</p>
 <p><img src="https://user-images.githubusercontent.com/7270217/38675723-f709f718-3e58-11e8-9a01-3b186fddd772.png" width="821" height="128"></p>

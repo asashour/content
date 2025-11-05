@@ -6,9 +6,9 @@
 <h2>Configure GRR on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for GRR.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -68,7 +68,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -112,7 +112,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!grr-set-flows client_id="C.d824a5afc0ee6a46" flow="{\"name\":\"AnalyzeClientMemory\"}"</code></p>
 <h5>Context Example</h5>
@@ -175,7 +175,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -219,7 +219,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!grr-get-flows client_id="C.d824a5afc0ee6a46" count="2"</code></p>
 <h5>Context Example</h5>
@@ -289,12 +289,12 @@
 </tr>
 <tr>
 <td style="width: 149px;">created_by</td>
-<td style="width: 488px;">Only return hunts created by a specified user. If the <em>approved_by</em> and/or <em>description_contains</em> arguments are specified, then logical AND is applied to all criteria. This filter can only be used in conjunction with the <em>active_within</em> filter (to prevent queries of death).</td>
+<td style="width: 488px;">Only return hunts created by a specified user. If the <em>approved_by</em> and/or <em>description_contains</em> arguments are specified, then logical AND is applied to all criteria. This filter can only be used in conjunction with the <em>active_within</em> filter (to prevent queries of death).</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 149px;">description_contains</td>
-<td style="width: 488px;">Only return hunts where the description contains given sub-string (matching is case-insensitive). If the <em>created_by</em> and/or <em>approved_by</em> arguments are specified, then logical AND is applied to all criteria. This filter can only be used in conjunction with the <em>active_within</em> filter (to prevent queries of death).</td>
+<td style="width: 488px;">Only return hunts where the description contains given sub-string (matching is case-insensitive). If the <em>created_by</em> and/or <em>approved_by</em> arguments are specified, then logical AND is applied to all criteria. This filter can only be used in conjunction with the <em>active_within</em> filter (to prevent queries of death).</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -309,7 +309,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -357,7 +357,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!grr-get-hunts count=2</code></p>
 <h5>Context Example</h5>
@@ -415,7 +415,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -463,7 +463,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!grr-get-hunt hunt_id=H:7B7F45F</code></p>
 <h5>Context Example</h5>
@@ -516,7 +516,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -576,7 +576,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -640,7 +640,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!grr-get-clients</code></p>
 <h5>Context Example</h5>

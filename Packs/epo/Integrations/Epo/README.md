@@ -308,7 +308,7 @@ To get a list of available commands, run the ''epo-help'' command. For example/:
 
 ##### Context Output
 
- There is no context output for this command.
+ There is no context output for this command.
 
 ##### Command Example
 

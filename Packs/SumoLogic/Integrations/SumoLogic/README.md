@@ -3,13 +3,13 @@
 <p>Use the SumoLogic integration to search for and return SumoLogic records.</p>
 <h2>Configure SumoLogic on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for SumoLogic_copy.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>SumoLogic URL, in the format<span> </span><a href="https://api.us2.sumologic.com/api/" rel="nofollow">https://api.us2.sumologic.com/api/</a>. This is region specific.</strong></li>
+<li><strong>SumoLogic URL, in the format<span> </span><a href="https://api.us2.sumologic.com/api/" rel="nofollow">https://api.us2.sumologic.com/api/</a>. This is region specific.</strong></li>
 <li><strong>API Version</strong></li>
 <li><strong>The access ID - can be created under "Settings"</strong></li>
 <li><strong>The access key - can be created under "Settings"</strong></li>
@@ -28,7 +28,7 @@
 <li><strong><span>Fetch aggregate records (instead of messages)</span></strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 
 Note: in versions preceding 1.1.0, URL escaping was performed as default. The `Escape URLs` param allows disabling the escaping when necessary by setting it to `true`.
@@ -100,7 +100,7 @@ Note: in versions preceding 1.1.0, URL escaping was performed as default. The `E
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -123,7 +123,7 @@ Note: in versions preceding 1.1.0, URL escaping was performed as default. The `E
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!search query=_sourceCategory=macos/system from=2019-07-02T12:00:00 to=2019-07-04T16:00:00 using=SumoLogic_copy_instance_1 byReceiptTime=false limit=5</pre>
 <h5>Context Example</h5>
@@ -264,7 +264,7 @@ Note: in versions preceding 1.1.0, URL escaping was performed as default. The `E
 <td>TLVMAC30YCJG5H</td>
 <td>753908607</td>
 <td>/private/var/log/system.log</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>-9223372036854745797</td>
@@ -282,7 +282,7 @@ Note: in versions preceding 1.1.0, URL escaping was performed as default. The `E
 <td>TLVMAC30YCJG5H</td>
 <td>753908607</td>
 <td>/private/var/log/system.log</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>-9223372036854745798</td>
@@ -300,7 +300,7 @@ Note: in versions preceding 1.1.0, URL escaping was performed as default. The `E
 <td>TLVMAC30YCJG5H</td>
 <td>753908607</td>
 <td>/private/var/log/system.log</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>-9223372036854750767</td>
@@ -310,7 +310,7 @@ Note: in versions preceding 1.1.0, URL escaping was performed as default. The `E
 <td>2</td>
 <td>-9223372036854425618</td>
 <td>1562255066000</td>
-<td>Jul 4 15:44:26 TLVMAC30YCJG5H com.apple.xpc.launchd[1] (com.apple.quicklook[57770]): Endpoint has been activated through legacy launch(3) APIs. Please switch to XPC or bootstrap_check_in():<span> </span>
+<td>Jul 4 15:44:26 TLVMAC30YCJG5H com.apple.xpc.launchd[1] (com.apple.quicklook[57770]): Endpoint has been activated through legacy launch(3) APIs. Please switch to XPC or bootstrap_check_in():<span> </span>
 </td>
 </tr>
 </tbody>

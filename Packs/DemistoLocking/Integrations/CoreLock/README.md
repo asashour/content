@@ -24,7 +24,7 @@
 </tr>
 <tr>
 <td style="width: 225px;">name</td>
-<td style="width: 429px;">Lock name. When omitted, the default is <em>Default</em>.</td>
+<td style="width: 429px;">Lock name. When omitted, the default is <em>Default</em>.</td>
 </tr>
 <tr>
 <td style="width: 225px;">info</td>
@@ -50,7 +50,7 @@
 </tr>
 <tr>
 <td style="width: 225px;">name</td>
-<td style="width: 429px;">Name of lock to retrieve information for. When omitted, the default is <em>Default</em>.</td>
+<td style="width: 429px;">Name of lock to retrieve information for. When omitted, the default is <em>Default</em>.</td>
 </tr>
 </tbody>
 </table>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
 <td style="width: 225px;">name</td>
-<td style="width: 429px;">Name of lock to release. When omitted, the default is <em>Default</em>.</td>
+<td style="width: 429px;">Name of lock to release. When omitted, the default is <em>Default</em>.</td>
 </tr>
 </tbody>
 </table>

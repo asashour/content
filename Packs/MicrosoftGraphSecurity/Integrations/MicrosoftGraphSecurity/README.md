@@ -118,7 +118,7 @@ There is no context output for this command.
 ### msg-search-alerts
 
 ***
-List alerts (security issues) within a customer's tenant that Microsoft or partner security solutions have identified.
+List alerts (security issues) within a customer's tenant that Microsoft or partner security solutions have identified.
 
 #### Base Command
 

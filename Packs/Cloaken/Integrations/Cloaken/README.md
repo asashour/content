@@ -6,19 +6,19 @@
 </ol>
 <h2>Configure Cloaken on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for Cloaken.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li>
-<strong>credentials</strong><span> </span>: credentials for integration</li>
+<strong>credentials</strong><span> </span>: credentials for integration</li>
 <li>
-<strong>Server URL</strong><span> </span>: server url for cloaken instance</li>
+<strong>Server URL</strong><span> </span>: server url for cloaken instance</li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -46,7 +46,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -79,7 +79,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>cloaken-unshorten-url url=https://someurl.com</pre>
 <h5>Context Example</h5>

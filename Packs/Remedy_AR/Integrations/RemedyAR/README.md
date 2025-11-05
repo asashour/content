@@ -14,8 +14,8 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for the BMC Remedy AR integration.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>You should configure the following settings:<br><strong>Name</strong>: a textual name for the integration instance.<br><strong>Server URL:</strong> URL or IP address of the server<br><strong>Instance name:</strong> Name of the instance you are connecting to. <br><strong>Credentials</strong>: Username and password for accessing the integration. <br><strong>Do not validate server certificate</strong>: Select to bypass validating the server certification. You might want to do this in case Cortex XSOAR cannot validate the integration server certificate (due to missing CA certificate).<br><strong>Use system proxy settings:</strong> Specify whether to communicate with the integration using the system proxy server.<br><strong>Cortex XSOAR engine</strong>: If relevant, select the engine that acts as a proxy to the IMAP server.  <br>Engines are used when you need to access a remote network segments and there are network devices such as proxies, firewalls, etc. that prevent the Cortex XSOAR server from accessing the remote networks.</li>
-<li>Click the <strong>Test</strong> button to validate the URLs, instance name, and credentials.</li>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>You should configure the following settings:<br><strong>Name</strong>: a textual name for the integration instance.<br><strong>Server URL:</strong> URL or IP address of the server<br><strong>Instance name:</strong> Name of the instance you are connecting to. <br><strong>Credentials</strong>: Username and password for accessing the integration. <br><strong>Do not validate server certificate</strong>: Select to bypass validating the server certification. You might want to do this in case Cortex XSOAR cannot validate the integration server certificate (due to missing CA certificate).<br><strong>Use system proxy settings:</strong> Specify whether to communicate with the integration using the system proxy server.<br><strong>Cortex XSOAR engine</strong>: If relevant, select the engine that acts as a proxy to the IMAP server.  <br>Engines are used when you need to access a remote network segments and there are network devices such as proxies, firewalls, etc. that prevent the Cortex XSOAR server from accessing the remote networks.</li>
+<li>Click the <strong>Test</strong> button to validate the URLs, instance name, and credentials.</li>
 </ol>
 <hr>
 <h2>Use Cases</h2>
@@ -49,10 +49,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Important Notes for Command Inputs</h5>
 <ul>
-<li>When you use quotation marks in the value of a <code>qualification</code> argument, you must escape the quotation marks with a backslash.</li>
+<li>When you use quotation marks in the value of a <code>qualification</code> argument, you must escape the quotation marks with a backslash.</li>
 </ul>
 <h5>Context Output</h5>
 <table style="height: 43px; width: 718px;" border="2" cellpadding="6">
@@ -83,7 +83,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw output:</h5>
 <pre>{  
    Company:,

@@ -7,9 +7,9 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Autofocus.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -20,7 +20,7 @@
 <li><strong>Trust any certificate (not secure)</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -114,7 +114,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -208,7 +208,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -285,14 +285,14 @@
 </tr>
 <tr>
 <td style="width: 178px;">cookie</td>
-<td style="width: 468px;">The <em>af_cookie</em> for retrieving previous search results.</td>
+<td style="width: 468px;">The <em>af_cookie</em> for retrieving previous search results.</td>
 <td style="width: 94px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>
@@ -351,7 +351,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-1">Command Example</h5>
 </div>
@@ -400,7 +400,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-2">Context Output</h5>
 </div>
@@ -454,7 +454,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-sample-analysis">4. Get a sample analysis</h3>
 </div>
@@ -506,7 +506,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-3">Context Output</h5>
 </div>
@@ -561,7 +561,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-4">Context Output</h5>
 </div>
@@ -630,7 +630,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-3">Command Example</h5>
 </div>

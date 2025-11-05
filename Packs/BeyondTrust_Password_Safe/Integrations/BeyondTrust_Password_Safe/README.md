@@ -1,5 +1,5 @@
 <!-- HTML_DOC -->
-<p>Unified password and session management for seamless accountability and control over privileged accounts. </p>
+<p>Unified password and session management for seamless accountability and control over privileged accounts. </p>
 <p>Each command is assigned a role. Users will not be able to run commands for which they are not assigned to the specific role for a command.</p>
 <h2>Fetch Credentials</h2>
 <p>For the fetch credentials function to work properly, you need to create a new asset, managed system, and managed account in BeyondTrust.</p>
@@ -9,16 +9,16 @@
 <li>In the managed system, create a managed account.<br>The name of the managed account will be the username/email (depending on how the instance is configured) and the password will be the password of the integration (when creating an instance).</li>
 </ol>
 <h2>Create a BeyondTrust API Key</h2>
-<p><span>To configure an integration instance, you need your BeyondTrust API key. The API key is generated after you configure an API Registration. For detailed instructions, see the </span><a href="https://www.beyondtrust.com/docs/archive/password-safe-beyondinsight/21-2/ps-admin-21-2.pdf" rel="nofollow">BeyondTrust Password Safe Admin Guide</a><span>.</span></p>
+<p><span>To configure an integration instance, you need your BeyondTrust API key. The API key is generated after you configure an API Registration. For detailed instructions, see the </span><a href="https://www.beyondtrust.com/docs/archive/password-safe-beyondinsight/21-2/ps-admin-21-2.pdf" rel="nofollow">BeyondTrust Password Safe Admin Guide</a><span>.</span></p>
 <h2>Configure BeyondTrust Password Safe on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for BeyondTrust Password Safe.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g.,<span> </span>https://192.168.0.1)</strong></li>
+<li><strong>Server URL (e.g.,<span> </span>https://192.168.0.1)</strong></li>
 <li><strong>Username</strong></li>
 <li><strong>API Key</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
@@ -27,7 +27,7 @@
 <li><strong>System Name (optional for fetch credentials)</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -124,7 +124,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!beyondtrust-get-managed-accounts</pre>
 <h5>Human Readable Output</h5>
@@ -163,11 +163,11 @@
 <td>shelly-test</td>
 <td>2</td>
 <td>2019-05-30T12:59:12.313</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_7f66120b-105c-4def-ac79-5b6ea1f1ca20">2. Get a list of managed systems</h3>
 <hr>
 <p>Returns a list of managed systems.</p>
@@ -322,7 +322,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!beyondtrust-get-managed-systems</pre>
 <h5>Human Readable Output</h5>
@@ -373,10 +373,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_691cb7de-f1d4-4cfa-b732-ede383ed5435">3. Create a new credentials release request</h3>
 <hr>
-<p>Creates a new credentials release request. This command <span>gets the credentials (password) of the account for which the request was made. The outputs will show the credentials that were created for the account requested as plain text in the War Room,  so we recommend that after you run this command, you also run the <a href="#h_7e528ef9-336c-4b9d-bc6a-26141cfa1e2b" target="_self">beyondtrust-change-credentials</a> command.</span></p>
+<p>Creates a new credentials release request. This command <span>gets the credentials (password) of the account for which the request was made. The outputs will show the credentials that were created for the account requested as plain text in the War Room,  so we recommend that after you run this command, you also run the <a href="#h_7e528ef9-336c-4b9d-bc6a-26141cfa1e2b" target="_self">beyondtrust-change-credentials</a> command.</span></p>
 <h5>Base Command</h5>
 <p><code>beyondtrust-create-release-request</code></p>
 <h5>Input</h5>
@@ -421,7 +421,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -444,7 +444,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!beyondtrust-create-release-request account_id=8 duration_minutes=2 system_id=3\</pre>
 <h5>Human Readable Output</h5>
@@ -475,7 +475,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -504,7 +504,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -558,7 +558,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -584,7 +584,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -596,4 +596,4 @@
 <p>Generates a list of active BeyondTrust requests.</p>
 <h5>Base Command</h5>
 <p><code>beyondtrust-list-release-requests</code></p>
-<p> </p>
+<p> </p>

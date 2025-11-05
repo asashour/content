@@ -11,8 +11,8 @@
 <ol>
 <li>Get reputation of IOCs: IP addresses, domains and files.</li>
 <li>Look up threat intelligence context for an IOC.</li>
-<li>Ingest indicators from risk lists - <strong>important</strong> note below.</li>
-<li>Fetch alerts by rules - <strong>important</strong> note below.</li>
+<li>Ingest indicators from risk lists - <strong>important</strong> note below.</li>
+<li>Fetch alerts by rules - <strong>important</strong> note below.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -912,17 +912,17 @@
 <h2 id="configure-recorded-future-on-demisto">Configure Recorded Future on Cortex XSOAR</h2>
 </div>
 <div class="cl-preview-section">
-<p>To use Recorded Future in Cortex XSOAR, a Recorded Future API token is required. For more information, see the <a href="https://support.recordedfuture.com/hc/en-us/articles/115004179227-Managing-API-tokens">Recorded Future documentation</a>.</p>
+<p>To use Recorded Future in Cortex XSOAR, a Recorded Future API token is required. For more information, see the <a href="https://support.recordedfuture.com/hc/en-us/articles/115004179227-Managing-API-tokens">Recorded Future documentation</a>.</p>
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Recorded Future.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g., <a href="https://api.recordedfuture.com/">https://api.recordedfuture.com</a>)</strong></li>
+<li><strong>Server URL (e.g., <a href="https://api.recordedfuture.com/">https://api.recordedfuture.com</a>)</strong></li>
 <li><strong>API Token</strong></li>
 <li><strong>File Threshold. Minimum risk score from Recorded Future to consider the file malicious.</strong></li>
 <li><strong>IP Threshold. Minimum risk score from RF to consider the IP malicious.</strong></li>
@@ -937,7 +937,7 @@
 <li><strong>Incident type</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -1016,7 +1016,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -1110,7 +1110,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -1189,7 +1189,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>
@@ -1293,7 +1293,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-1">Command Example</h5>
 </div>
@@ -1376,7 +1376,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-2">Context Output</h5>
 </div>
@@ -1505,7 +1505,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-2">Command Example</h5>
 </div>
@@ -1588,7 +1588,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-3">Context Output</h5>
 </div>
@@ -1682,7 +1682,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-3">Command Example</h5>
 </div>
@@ -1767,7 +1767,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-4">Context Output</h5>
 </div>
@@ -2191,7 +2191,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-4">Command Example</h5>
 </div>
@@ -2303,7 +2303,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-5">Context Output</h5>
 </div>
@@ -2397,7 +2397,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-5">Command Example</h5>
 </div>
@@ -2500,7 +2500,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-6">Context Output</h5>
 </div>
@@ -2569,7 +2569,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-6">Command Example</h5>
 </div>
@@ -2672,7 +2672,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-7">Context Output</h5>
 </div>
@@ -2731,7 +2731,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-7">Command Example</h5>
 </div>
@@ -2834,7 +2834,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-8">Context Output</h5>
 </div>
@@ -2893,7 +2893,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-8">Command Example</h5>
 </div>
@@ -2996,7 +2996,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-9">Context Output</h5>
 </div>
@@ -3035,7 +3035,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-9">Command Example</h5>
 </div>
@@ -3101,7 +3101,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-10">Context Output</h5>
 </div>
@@ -3150,7 +3150,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-10">Command Example</h5>
 </div>
@@ -3216,7 +3216,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-11">Context Output</h5>
 </div>
@@ -3265,7 +3265,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-11">Command Example</h5>
 </div>
@@ -3331,7 +3331,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-12">Context Output</h5>
 </div>
@@ -3380,7 +3380,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-12">Command Example</h5>
 </div>
@@ -3446,7 +3446,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-13">Context Output</h5>
 </div>
@@ -3495,7 +3495,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-13">Command Example</h5>
 </div>
@@ -3561,7 +3561,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-14">Context Output</h5>
 </div>
@@ -3610,7 +3610,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-14">Command Example</h5>
 </div>
@@ -3697,7 +3697,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-15">Command Example</h5>
 </div>
@@ -3842,7 +3842,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-16">Command Example</h5>
 </div>
@@ -3987,7 +3987,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-17">Command Example</h5>
 </div>
@@ -4092,7 +4092,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-18">Command Example</h5>
 </div>
@@ -4219,7 +4219,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-19">Command Example</h5>
 </div>
@@ -4310,7 +4310,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-20">Context Output</h5>
 </div>
@@ -4339,7 +4339,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-20">Command Example</h5>
 </div>
@@ -4451,7 +4451,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-21">Context Output</h5>
 </div>
@@ -4505,7 +4505,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-21">Command Example</h5>
 </div>
@@ -4592,10 +4592,10 @@
 <h3 id="important-notes-regarding-risk-lists">Important notes regarding Risk Lists:</h3>
 </div>
 <div class="cl-preview-section">
-<p>The risk list commands are wrapped by the following scripts:<br> <code>RecordedFutureDomainRiskList</code><br> <code>RecordedFutureHashRiskList</code><br> <code>RecordedFutureIPRiskList</code><br> <code>RecordedFutureURLRiskList</code><br> <code>RecordedFutureVulnerabilityRiskList</code><br> Those scripts perform the same functionality and in addition create indicators in Cortex XSOAR, with the option to specify a threshold and delete the existing indicators - <strong>which will delete ALL the malicious Recorded Future indicators of that type</strong>.</p>
+<p>The risk list commands are wrapped by the following scripts:<br> <code>RecordedFutureDomainRiskList</code><br> <code>RecordedFutureHashRiskList</code><br> <code>RecordedFutureIPRiskList</code><br> <code>RecordedFutureURLRiskList</code><br> <code>RecordedFutureVulnerabilityRiskList</code><br> Those scripts perform the same functionality and in addition create indicators in Cortex XSOAR, with the option to specify a threshold and delete the existing indicators - <strong>which will delete ALL the malicious Recorded Future indicators of that type</strong>.</p>
 </div>
 <div class="cl-preview-section">
-<p>The lists are updated in Recorded Future every hour. It is important to refrain from executing the risk list commands and scripts often, as they are costly, API credits wise. A good practice will be to schedule a job that executes the scripts once a day or a similar timeframe. For more information, see the <a href="https://support.recordedfuture.com/hc/en-us/articles/115010401968-Risk-List-Download-Recommendations" target="_blank" rel="noopener">Recorded Future documentation</a>.</p>
+<p>The lists are updated in Recorded Future every hour. It is important to refrain from executing the risk list commands and scripts often, as they are costly, API credits wise. A good practice will be to schedule a job that executes the scripts once a day or a similar timeframe. For more information, see the <a href="https://support.recordedfuture.com/hc/en-us/articles/115010401968-Risk-List-Download-Recommendations" target="_blank" rel="noopener">Recorded Future documentation</a>.</p>
 </div>
 <div class="cl-preview-section">
 <p>The lists contain a large number of indicators, so extracting them into Cortex XSOAR might take a while. It is possible to specify a risk rule in order to extract a specific list.</p>

@@ -23,13 +23,13 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for PhishLabs IOC.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g.,<span> </span>https://ioc.phishlabs.com)</strong></li>
+<li><strong>Server URL (e.g.,<span> </span>https://ioc.phishlabs.com)</strong></li>
 <li><strong>Credentials</strong></li>
 <li><strong>Source Reliability.</strong> Reliability of the source providing the intelligence data. (The default value is: B - Usually reliable)</li>
 <li><strong>Trust any certificate (not secure)</strong></li>
@@ -40,7 +40,7 @@
 <li><strong>Incident type</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -114,7 +114,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -328,7 +328,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -468,7 +468,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -535,7 +535,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -809,7 +809,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1006,7 +1006,7 @@
 <tbody>
 <tr>
 <td>from</td>
-<td>Microsoft update<span> </span><a href="mailto:onme@www1079.sakura.ne.jp">onme@www1079.sakura.ne.jp</a>
+<td>Microsoft update<span> </span><a href="mailto:onme@www1079.sakura.ne.jp">onme@www1079.sakura.ne.jp</a>
 </td>
 <td>2019-05-23T16:56:59Z</td>
 </tr>
@@ -1017,19 +1017,19 @@
 </tr>
 <tr>
 <td>email-body</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 <tbody>
 <tr>
-<td><span>This notification was sent to <strong>dbot@demisto.com</strong>of Microsoft.com.</span></td>
+<td><span>This notification was sent to <strong>dbot@demisto.com</strong>of Microsoft.com.</span></td>
 </tr>
 </tbody>
 </table>
 <br> <br> 2019-05-23T16:56:59Z</div>
 </div>
 <div class="cl-preview-section">
-<p> </p>
+<p> </p>
 <h2 id="additional-information">Additional Information</h2>
 </div>
 <div class="cl-preview-section">
@@ -1039,7 +1039,7 @@
 <h3 id="global-feed">Global Feed</h3>
 </div>
 <div class="cl-preview-section">
-<p>This is the PhishLabs global database for malicious indicators.<br> This feed consists of indicators that are classified as malicious by PhishLabs -<br> URLs, domains, and attachments (MD5 hashes). All the indicators from this feed are classified as malicious in Cortex XSOAR.<br> To populate indicators from PhishLabs in Cortex XSOAR, use the<span> </span><code>PhishLabsPopulateIndicators</code><span> </span>script/playbooks.</p>
+<p>This is the PhishLabs global database for malicious indicators.<br> This feed consists of indicators that are classified as malicious by PhishLabs -<br> URLs, domains, and attachments (MD5 hashes). All the indicators from this feed are classified as malicious in Cortex XSOAR.<br> To populate indicators from PhishLabs in Cortex XSOAR, use the<span> </span><code>PhishLabsPopulateIndicators</code><span> </span>script/playbooks.</p>
 </div>
 <div class="cl-preview-section">
 <h3 id="user-feed">User Feed</h3>
@@ -1057,5 +1057,5 @@
 <h2 id="troubleshooting">Troubleshooting</h2>
 </div>
 <div class="cl-preview-section">
-<p>Retrieving indicators for an incident - if the incident was fetched to Cortex XSOAR but wasn’t found by the command, try running it with a longer duration, for example,<span> </span><code>since=30d</code>.<br> Possible error codes from the API:<br> <code>400 Bad Request</code><span> </span>- Unsupported request format<br> <code>401 Unauthorized</code><span> </span>- Incorrect credentials provided<br> <code>403 Forbidden</code><span> </span>- Insufficient permissions<br> <code>404 Not Found</code><span> </span>- Requested resource was not found<br>.</p>
+<p>Retrieving indicators for an incident - if the incident was fetched to Cortex XSOAR but wasn’t found by the command, try running it with a longer duration, for example,<span> </span><code>since=30d</code>.<br> Possible error codes from the API:<br> <code>400 Bad Request</code><span> </span>- Unsupported request format<br> <code>401 Unauthorized</code><span> </span>- Incorrect credentials provided<br> <code>403 Forbidden</code><span> </span>- Insufficient permissions<br> <code>404 Not Found</code><span> </span>- Requested resource was not found<br>.</p>
 </div>

@@ -55,7 +55,7 @@ script:
     - name: ioc
       description: an IOC name
     - name: before
-      description: '"A date/time (ISO 8601), restricting results to samples submitted before it. Please use the following date/time format. YYYY-MM-DD Thhmmss+|-hhmm e.g. : 2012-04-19T04:00:55-0500"'
+      description: '"A date/time (ISO 8601), restricting results to samples submitted before it. Please use the following date/time format. YYYY-MM-DD Thhmmss+|-hhmm e.g. : 2012-04-19T04:00:55-0500"'
     - name: after
       description: '"A date/time (ISO 8601), restricting results to samples submitted after it. Please use the following date/time format. YYYY-MM-DD Thhmmss+|-hhmm e.g. : 2012-04-19T04:00:55-0500"'
     - name: org-only
@@ -137,7 +137,7 @@ script:
     - name: file-id
       required: true
       default: true
-      description: The sample file. Click on the chain like icon after you upload a file in Demisto to find the file-id. 
+      description: The sample file. Click on the chain like icon after you upload a file in Demisto to find the file-id. 
     - name: filename
       required: true
       description: The original filename of the sample, as a string
@@ -453,7 +453,7 @@ script:
     - name: id
       required: true
       default: true
-      description: The ID of the sample to be downloaded.
+      description: The ID of the sample to be downloaded.
     outputs:
     - contextPath: ThreatGrid.DownloadedSamples.Id
       description: The ID of the downloaded sample
@@ -471,7 +471,7 @@ script:
     - name: ioc
       description: The IOC name you want to fetch details for.
     - name: limit
-      description: Limit the number of indicators you would like to see. The list is sorted by indicator severity in descending order. 
+      description: Limit the number of indicators you would like to see. The list is sorted by indicator severity in descending order. 
     outputs:
     - contextPath: ThreatGrid.IOCs.Title
       description: The title of the IOC
@@ -511,7 +511,7 @@ script:
     - name: aid
       required: true
       default: true
-      description: The ID of the artifact (SHA 256) to be downloaded. Only SHA-256 type of ID can be used.
+      description: The ID of the artifact (SHA 256) to be downloaded. Only SHA-256 type of ID can be used.
     outputs:
     - contextPath: ThreatGrid.Artifact.Id
       description: The ID of the downloaded artifact
@@ -551,7 +551,7 @@ script:
     - contextPath: ThreatGrid.User.RateLimit.SubmissionsAvailable
       description: The number of submissions available for the specified username
       type: number
-    description: Get rate limit for a specific user name. ThreatGrid employs a simple rate limiting method for sample submissions by specifying the number of samples which can be submitted within some variable time period by a user. Multiple rate limits can be employed to form overlapping submission limits. For example, 20 submissions per hour AND 400 per day.
+    description: Get rate limit for a specific user name. ThreatGrid employs a simple rate limiting method for sample submissions by specifying the number of samples which can be submitted within some variable time period by a user. Multiple rate limits can be employed to form overlapping submission limits. For example, 20 submissions per hour AND 400 per day.
     deprecated: true
   - name: threat-grid-get-specific-feed
     arguments:
@@ -645,7 +645,7 @@ script:
     - contextPath: ThreatGrid.User.RateLimit.SubmissionsAvailable
       description: The number of submissions available for the entire organization.
       type: number
-    description: Get rate limits applied to an organization. ThreatGrid employs a simple rate limiting method for sample submissions by specifying the number of samples which can be submitted within some variable time period by an entire organization and/or per a license basis. Multiple rate limits can be employed to form overlapping submission limits. For example, 20 submissions per hour AND 400 per day.
+    description: Get rate limits applied to an organization. ThreatGrid employs a simple rate limiting method for sample submissions by specifying the number of samples which can be submitted within some variable time period by an entire organization and/or per a license basis. Multiple rate limits can be employed to form overlapping submission limits. For example, 20 submissions per hour AND 400 per day.
     deprecated: true
   - name: threat-grid-search-ips
     arguments:

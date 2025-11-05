@@ -7,9 +7,9 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for McAfee ESM-v10.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -26,7 +26,7 @@
 <li>__McAfee ESM Timezone in hours (e.g if ESM timezone is +0300 =&gt; then insert 3) __</li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -212,7 +212,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="perform-a-search-in-mcafee-esm">2. Perform a search in McAfee ESM</h3>
 </div>
@@ -279,7 +279,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>
@@ -668,7 +668,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-triggered-alarms">3. Get a list of triggered alarms</h3>
 </div>
@@ -720,7 +720,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-2">Context Output</h5>
 </div>
@@ -784,7 +784,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-2">Command Example</h5>
 </div>
@@ -982,117 +982,117 @@
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:41:10</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>23</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:27:39</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>22</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:24:39</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>21</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:21:39</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>20</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:19:09</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>19</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:14:09</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>18</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:07:09</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>17</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:06:09</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>16</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/11/2019 01:01:39</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>15</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>13</td>
 <td>50</td>
 <td>03/10/2019 17:01:30</td>
-<td> </td>
+<td> </td>
 <td>408944640 - Failed Login Attempts - 306-31</td>
 <td>NGCP</td>
 <td>Failed Login Attempts</td>
 <td>14</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-cases">4. Get a list of cases</h3>
 </div>
@@ -1122,7 +1122,7 @@
 <tbody>
 <tr>
 <td style="width: 149px;">since</td>
-<td style="width: 520px;">Filter for a case opened before this date. Given in format " <time>",e.g. 1 day,30 minutes,2 weeks,6 months,1 year</time>
+<td style="width: 520px;">Filter for a case opened before this date. Given in format " <time>",e.g. 1 day,30 minutes,2 weeks,6 months,1 year</time>
 </td>
 <td style="width: 71px;">Optional</td>
 </tr>
@@ -1130,7 +1130,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-3">Context Output</h5>
 </div>
@@ -1194,7 +1194,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-3">Command Example</h5>
 </div>
@@ -1332,7 +1332,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="add-a-case">5. Add a case</h3>
 </div>
@@ -1367,7 +1367,7 @@
 </tr>
 <tr>
 <td style="width: 149px;">status</td>
-<td style="width: 528px;">The status of the case (use <code>esm-get-case-statuses</code> to view all statuses)</td>
+<td style="width: 528px;">The status of the case (use <code>esm-get-case-statuses</code> to view all statuses)</td>
 <td style="width: 63px;">Optional</td>
 </tr>
 <tr>
@@ -1382,14 +1382,14 @@
 </tr>
 <tr>
 <td style="width: 149px;">organization</td>
-<td style="width: 528px;">The organization assigned to the case (use <code>esm-get-organization-list</code> to view all organizations)</td>
+<td style="width: 528px;">The organization assigned to the case (use <code>esm-get-organization-list</code> to view all organizations)</td>
 <td style="width: 63px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-4">Context Output</h5>
 </div>
@@ -1453,7 +1453,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-4">Command Example</h5>
 </div>
@@ -1527,7 +1527,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="edit-a-case">6. Edit a case</h3>
 </div>
@@ -1577,19 +1577,19 @@
 </tr>
 <tr>
 <td style="width: 143px;">status</td>
-<td style="width: 526px;">The new status of the case (use the <code>esm-get-case-statuses</code> command to view all statuses)</td>
+<td style="width: 526px;">The new status of the case (use the <code>esm-get-case-statuses</code> command to view all statuses)</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 143px;">organization</td>
-<td style="width: 526px;">The organization assigned to the case (use the <code>esm-get-organization-list</code> command to view all organizations)</td>
+<td style="width: 526px;">The organization assigned to the case (use the <code>esm-get-organization-list</code> command to view all organizations)</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-5">Context Output</h5>
 </div>
@@ -1653,7 +1653,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-5">Command Example</h5>
 </div>
@@ -1852,7 +1852,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-case-statuses">7. Get a list of case statuses</h3>
 </div>
@@ -1930,7 +1930,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="edit-the-status-of-a-case">8. Edit the status of a case</h3>
 </div>
@@ -1977,7 +1977,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-7">Context Output</h5>
 </div>
@@ -2032,7 +2032,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-8">Context Output</h5>
 </div>
@@ -2096,7 +2096,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-8">Command Example</h5>
 </div>
@@ -2189,7 +2189,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-details-of-a-case-event">10. Get details of a case event</h3>
 </div>
@@ -2226,7 +2226,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-9">Context Output</h5>
 </div>
@@ -2260,7 +2260,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-9">Command Example</h5>
 </div>
@@ -2318,7 +2318,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="add-a-status-to-a-case">11. Add a status to a case</h3>
 </div>
@@ -2360,7 +2360,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-10">Context Output</h5>
 </div>
@@ -2415,7 +2415,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-11">Context Output</h5>
 </div>
@@ -2481,7 +2481,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-12">Command Example</h5>
 </div>
@@ -2526,7 +2526,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-all-users">14. Get a list of all users</h3>
 </div>
@@ -2594,7 +2594,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-13">Command Example</h5>
 </div>
@@ -2658,24 +2658,24 @@
 <tr>
 <td>1</td>
 <td>NGCP</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>true</td>
 <td>false</td>
 </tr>
 <tr>
 <td>3</td>
 <td>POLICY</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>false</td>
 <td>false</td>
 </tr>
 <tr>
 <td>2</td>
 <td>REPORT</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>false</td>
 <td>false</td>
 </tr>
@@ -2683,7 +2683,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="mark-triggered-alarms-as-acknowledged">15. Mark triggered alarms as acknowledged</h3>
 </div>
@@ -2713,14 +2713,14 @@
 <tbody>
 <tr>
 <td style="width: 160px;">alarmIds</td>
-<td style="width: 497px;">A CSV list of triggered alarm IDs to be marked acknowledged </td>
+<td style="width: 497px;">A CSV list of triggered alarm IDs to be marked acknowledged </td>
 <td style="width: 83px;">Required</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-14">Context Output</h5>
 </div>
@@ -2775,7 +2775,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-15">Context Output</h5>
 </div>
@@ -2830,7 +2830,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-16">Context Output</h5>
 </div>
@@ -2885,7 +2885,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-17">Context Output</h5>
 </div>
@@ -2999,7 +2999,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-17">Command Example</h5>
 </div>
@@ -3069,7 +3069,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-an-event-list-related-to-an-alarm">19. Get an event list related to an alarm</h3>
 </div>
@@ -3106,7 +3106,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-18">Context Output</h5>
 </div>
@@ -3190,7 +3190,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-18">Command Example</h5>
 </div>
@@ -3246,9 +3246,9 @@
 <td>Failed User Logon</td>
 <td>03/11/2019 01:44:27</td>
 <td>186.29.149.40</td>
-<td> </td>
+<td> </td>
 <td>192.168.1.25</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>

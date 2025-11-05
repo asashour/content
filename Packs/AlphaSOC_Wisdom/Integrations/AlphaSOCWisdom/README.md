@@ -1,24 +1,24 @@
 <!-- HTML_DOC -->
 <h2>Overview</h2>
 <p>Use the AlphaSOC Wisdom domain enrichment and threat intelligence plugin for Cortex XSOAR to retrieve flags from the AlphaSOC threat intelligence service. Once installed, you can use Cortex XSOAR commands to retrieve category and feature data (known as flags) from AlphaSOC to enrich data within Cortex XSOAR and guide runbooks (e.g. flagging a known C2 domain, phishing destination, a domain associated with unwanted programs, or a benign domain that is trusted by AlphaSOC).</p>
-<p> </p>
+<p> </p>
 <hr>
 <h2>Prerequisites</h2>
-<p>This integration requires an AlphaSOC API key. Navigate to <a href="https://alphasoc.com/wisdom/">https://alphasoc.com/wisdom/</a> to generate the API key. You can use the key for 30 days to evaluate the integration and additional context that AlphaSOC provides.</p>
+<p>This integration requires an AlphaSOC API key. Navigate to <a href="https://alphasoc.com/wisdom/">https://alphasoc.com/wisdom/</a> to generate the API key. You can use the key for 30 days to evaluate the integration and additional context that AlphaSOC provides.</p>
 <p>If you run into any problems using the integration, or wish to discuss licensing and API use beyond the 30 day evaluation period for the AlphaSOC Wisdom service, contact the <a href="mailto:support@alphasoc.com" target="_blank" rel="noopener">AlphaSOC support team</a>.</p>
 <hr>
 <h2>Configure the AlphaSOC integration on Cortex XSOAR</h2>
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for AlphaSOC Wisdom.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li><strong><font style="vertical-align: inherit;">AlphaSOC API key</font></strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the connection and API key.</li>
+<li>Click <strong>Test</strong> to validate the connection and API key.</li>
 </ol>
 <hr>
 <h2>Commands</h2>
@@ -32,7 +32,7 @@
 <p>Returns a list of flags (categories and features) assigned to a domain by AlphaSOC Threat Intelligence.</p>
 <h5>Base Command</h5>
 <p><code>wisdom-domain-flags</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <tbody>
@@ -46,7 +46,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 664px;" border="2" cellpadding="6">
 <tbody>
@@ -64,7 +64,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Examples</h5>
 <ul>
 <li><code>!wisdom-domain-flags domain=microsoft775.com</code></li>
@@ -91,7 +91,7 @@
 <p>Returns a list of flags (categories and features) assigned to an IP connection (Defined by protocol, destination address, and port number) by AlphaSOC Threat Intelligence.</p>
 <h5>Base Command</h5>
 <p><code>wisdom-ip-flags</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <tbody>
@@ -120,7 +120,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 664px;" border="2" cellpadding="6">
 <tbody>
@@ -134,7 +134,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Examples</h5>
 <ul>
 <li><code>!wisdom-ip-flags proto=tcp ip=182.176.178.74 port=1604</code></li>

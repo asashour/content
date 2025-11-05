@@ -1,6 +1,6 @@
 {
     "name": "IBM Guardium",
-    "description": "IBM Guardiam is a family of data security software that uncovers vulnerabilities and protects sensitive on-premises and cloud data.",
+    "description": "IBM Guardiam is a family of data security software that uncovers vulnerabilities and protects sensitive on-premises and cloud data.",
     "support": "xsoar",
     "currentVersion": "1.0.1",
     "author": "Cortex XSOAR",

@@ -43,7 +43,7 @@
 </ul>
 </div>
 <div class="cl-preview-section">
-<p><strong>Option A:</strong><span> </span>Looker Web Interface</p>
+<p><strong>Option A:</strong><span> </span>Looker Web Interface</p>
 </div>
 <div class="cl-preview-section">
 <ol>
@@ -52,12 +52,12 @@
 </ol>
 </div>
 <div class="cl-preview-section">
-<p><strong>Option B:</strong><span> </span>Cortex XSOAR commands</p>
+<p><strong>Option B:</strong><span> </span>Cortex XSOAR commands</p>
 </div>
 <div class="cl-preview-section">
 <ol>
 <li>Configure the Looker integration without fetching incidents, or filling in the parameter.</li>
-<li>Run the<span> </span><code>looker-search-queries</code><span> </span>or<span> </span><code>looker-search-looks</code><span> </span>command.</li>
+<li>Run the<span> </span><code>looker-search-queries</code><span> </span>or<span> </span><code>looker-search-looks</code><span> </span>command.</li>
 <li>The ID will be part of the results (among other look details).</li>
 </ol>
 </div>
@@ -67,7 +67,7 @@
 <div class="cl-preview-section">
 <ol>
 <li>Navigate to the explore.</li>
-<li>The URL will be formatted like this:<span> </span><code>https://&lt;looker server&gt;/explore/&lt;model&gt;/&lt;view&gt;</code>
+<li>The URL will be formatted like this:<span> </span><code>https://&lt;looker server&gt;/explore/&lt;model&gt;/&lt;view&gt;</code>
 </li>
 </ol>
 </div>
@@ -78,31 +78,31 @@
 <ol>
 <li>Navigate to the explore.</li>
 <li>Click a field.</li>
-<li>In the<span> </span><strong>DATA</strong><span> </span>tab, click<span> </span><strong>SQL</strong>.</li>
+<li>In the<span> </span><strong>DATA</strong><span> </span>tab, click<span> </span><strong>SQL</strong>.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
-<p>You will see the field name in the following format:<span> </span><code>object_name.field_name</code>.</p>
+<p>You will see the field name in the following format:<span> </span><code>object_name.field_name</code>.</p>
 </div>
 <div class="cl-preview-section">
 <h2 id="configure-looker-on-demisto">Configure Looker on Cortex XSOAR</h2>
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for Looker.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>API URL and port (e.g.,<span> </span>https://example.looker.com:19999)</strong></li>
+<li><strong>API URL and port (e.g.,<span> </span>https://example.looker.com:19999)</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 <li><strong>Use system proxy settings</strong></li>
 <li><strong>API3 Client ID</strong></li>
 <li><strong>API3 Client Secret</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -173,7 +173,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -202,7 +202,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -346,7 +346,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -390,7 +390,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -461,7 +461,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -533,7 +533,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -557,7 +557,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -616,7 +616,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -693,7 +693,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -737,7 +737,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">

@@ -17,9 +17,9 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for FortiSIEM.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -31,7 +31,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -102,7 +102,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -296,7 +296,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -398,7 +398,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -584,7 +584,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -613,7 +613,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -712,7 +712,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -754,7 +754,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -778,7 +778,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -928,7 +928,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -990,7 +990,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1019,7 +1019,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1306,7 +1306,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1327,7 +1327,7 @@
 <p>There are no input arguments for this command.</p>
 </div>
 <div class="cl-preview-section">
-<div class="table-wrapper"> </div>
+<div class="table-wrapper"> </div>
 </div>
 <div class="cl-preview-section">
 <h5 id="context-output-5">Context Output</h5>
@@ -1426,14 +1426,14 @@
 <td>PH_SYS_REPORT_Freq</td>
 <td>Frequently Used</td>
 <td>500425</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>Reports</td>
 <td>PH_SYS_REPORT_Incident</td>
 <td>Incidents</td>
 <td>500427</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>Malware IP</td>
@@ -1447,32 +1447,32 @@
 <td>testing_l4_1</td>
 <td>l4</td>
 <td>766037001</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>User Agent</td>
 <td>PH_SYS_HTTP_UA_BLACKLIST</td>
 <td>User Agent Blacklist</td>
 <td>500675</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>User Agent</td>
 <td>PH_SYS_HTTP_UA_WHITELIST</td>
 <td>User Agent Whitelist</td>
 <td>500676</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>User Agent</td>
 <td>User_Agents_Ungrouped_1</td>
 <td>Ungrouped</td>
 <td>-1</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1519,7 +1519,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1543,7 +1543,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1631,7 +1631,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1673,7 +1673,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1733,7 +1733,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">

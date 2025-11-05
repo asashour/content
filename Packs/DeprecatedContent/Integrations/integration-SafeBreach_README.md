@@ -32,26 +32,26 @@
 </tr>
 <tr>
 <td style="width: 324px;">isAutomated</td>
-<td style="width: 324px;">Simulation results can be sent to Cortex XSOAR as incidents. </td>
+<td style="width: 324px;">Simulation results can be sent to Cortex XSOAR as incidents. </td>
 <td style="width: 324px;">optional</td>
 </tr>
 <tr>
 <td style="width: 324px;">isAutomated true</td>
-<td style="width: 324px;"> An automated incident (conatiner) is opened for each simulation that is either not-blocked, or when a blocked simulation result changes to not-blocked. For adding Cortex XSOAR with automation, use: [plugins add demisto --url &lt;demistoServerUrl&gt; --default &lt;apiKey&gt; --isAutomated true]. For changing Cortex XSOAR to become automated, use this command [plugins update demisto --isAutomated true]</td>
-<td style="width: 324px;"> optional</td>
+<td style="width: 324px;"> An automated incident (conatiner) is opened for each simulation that is either not-blocked, or when a blocked simulation result changes to not-blocked. For adding Cortex XSOAR with automation, use: [plugins add demisto --url &lt;demistoServerUrl&gt; --default &lt;apiKey&gt; --isAutomated true]. For changing Cortex XSOAR to become automated, use this command [plugins update demisto --isAutomated true]</td>
+<td style="width: 324px;"> optional</td>
 </tr>
 <tr>
-<td style="width: 324px;"> isAutomated false</td>
+<td style="width: 324px;"> isAutomated false</td>
 <td style="width: 324px;">The user can send a simulation result to Cortex XSOAR as an incident on demand, by clicking on Send to from the required simulation incident in Breach Methods.</td>
-<td style="width: 324px;"> optional</td>
+<td style="width: 324px;"> optional</td>
 </tr>
 </tbody>
 </table>
 </li>
 </ol>
-<h3> </h3>
+<h3> </h3>
 <p>After you integrate Cortex XSOAR, SafeBreach Management users can drill down in a simulation and use the <strong>Send To</strong> button to send the simulation results to Cortex XSOAR. For more information see the Drilling Down for More about a Simulation article on the <a href="https://support.safebreach.com/hc/en-us">SafeBreach support site</a>.</p>
-<p><strong>NOTE</strong>: You can also use the <em>update</em> and <em>show</em> commands to change and view details about Demisto plugins.</p>
+<p><strong>NOTE</strong>: You can also use the <em>update</em> and <em>show</em> commands to change and view details about Demisto plugins.</p>
 <hr>
 <h2>Generate a SafeBreach API Key</h2>
 <ol>
@@ -86,7 +86,7 @@
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li>
-<strong>Account ID</strong>: SafeBreach Account (see example output above) </li>
+<strong>Account ID</strong>: SafeBreach Account (see example output above) </li>
 <li>
 <strong>API Key</strong>: SafeBreach API key</li>
 <li>
@@ -94,9 +94,9 @@
 <li>
 <strong>API Version</strong>: 1 (do not change the default value)</li>
 <li>
-<strong>Cortex XSOAR engine</strong>: If relevant, select the engine that acts as a proxy to the server.</li>
+<strong>Cortex XSOAR engine</strong>: If relevant, select the engine that acts as a proxy to the server.</li>
 </ul>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 
 <hr>
 <h2>Commands</h2>
@@ -115,7 +115,7 @@
 <p><img src="https://raw.githubusercontent.com/demisto/content/ca13780e216a39751600dcb1e386d12f52fc8f25/docs/images/Integrations/integration-SafeBreach_mceclip1.png" width="589" height="294"></p>
 <hr>
 <h3 id="h_441071342251526383556458">Rerun a simulation in SafeBreach: safebreach-rerun</h3>
-<p>Rerun a previously run simulation in SafeBreach. You execute this command from the Cortex XSOAR CLI or a playbook. You can only run this command inside an incident that was fetched from SafeBreach.</p>
+<p>Rerun a previously run simulation in SafeBreach. You execute this command from the Cortex XSOAR CLI or a playbook. You can only run this command inside an incident that was fetched from SafeBreach.</p>
 <h4>Inputs</h4>
 <p><code>!safebreach-rerun</code></p>
 <p><img src="https://raw.githubusercontent.com/demisto/content/ca13780e216a39751600dcb1e386d12f52fc8f25/docs/images/Integrations/integration-SafeBreach_mceclip2.png"><code></code></p>

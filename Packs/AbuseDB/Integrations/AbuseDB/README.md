@@ -4,9 +4,9 @@
 <p>Check, Report, and get block list of top malicious IPs.</p>
 <h2>Configure AbuseIPDB on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for AbuseIPDB.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -18,7 +18,7 @@
 <li><strong>Disregard quota errors.</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the API Key, and connection.</li>
+<li>Click <strong>Test</strong> to validate the API Key, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook.<br>After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -71,7 +71,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -189,7 +189,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!ip ip=8.8.8.8 days=30 verbose=true</code></p>
 <h5>Context Example</h5>
@@ -232,7 +232,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -345,10 +345,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!abuseipdb-check-cidr-block network="127.0.0.2/24" days="30" limit="40" threshold="80"</code></p>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><a href="../../doc_files/50418320-70c7b000-0833-11e9-8c4d-8f24735aa127.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/50418320-70c7b000-0833-11e9-8c4d-8f24735aa127.png" alt="image"></a></p>
 <h3 id="h_720330259911545911111279">3. Report an IP address</h3>
@@ -378,7 +378,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -417,7 +417,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -435,7 +435,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!abuseipdb-get-blacklist days=30 limit=5</code></p>
 <h5>Context Example</h5>
@@ -465,10 +465,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!abuseipdb-get-categories</code></p>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><a href="../../doc_files/50474306-2d9f4580-09c9-11e9-8d74-82b22fedb185.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/50474306-2d9f4580-09c9-11e9-8d74-82b22fedb185.png" alt="image"></a></p>
 <h2>Additional Information</h2>

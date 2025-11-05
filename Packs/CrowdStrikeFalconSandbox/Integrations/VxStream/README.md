@@ -3,7 +3,7 @@
 <p>The maximum file upload size is 100 MB.</p>
 <p>Supported File Types:</p>
 <ul>
-<li>PE (.exe, .scr, .pif, .dll, .com, .cpl, and so on)</li>
+<li>PE (.exe, .scr, .pif, .dll, .com, .cpl, and so on)</li>
 <li>Microsoft Word (.doc, .docx, .ppt, .pps, .pptx, .ppsx, .xls, .xlsx, .rtf, .pub)</li>
 <li>PDF</li>
 <li>APK</li>
@@ -17,7 +17,7 @@
 <li>Visual Basic (*.vbs, *.vbe)</li>
 <li>Shockwave Flash (.swf)</li>
 <li>Perl (.pl)</li>
-<li>PowerShell (.ps1, .psd1, .psm1)</li>
+<li>PowerShell (.ps1, .psd1, .psm1)</li>
 <li>Scalable Vector Graphics (.svg)</li>
 <li>Python scripts (.py)</li>
 <li>Perl scripts (.pl)</li>
@@ -40,19 +40,19 @@
 <li>Elevated</li>
 <li>Super</li>
 </ul>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h2 id="configure-crowdstrike-falcon-sandbox-on-demisto">Configure CrowdStrike Falcon Sandbox on Cortex XSOAR</h2>
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for VxStream.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g., https://216.3.128.82)</strong></li>
+<li><strong>Server URL (e.g., https://216.3.128.82)</strong></li>
 <li><strong>API Key</strong></li>
 <li><strong>Secret Key (applicable only for v1)</strong></li>
 <li><strong>API Version (v1,v2)</strong></li>
@@ -60,7 +60,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -125,7 +125,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -229,7 +229,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-hash-scan-results">2. Get hash scan results</h3>
 </div>
@@ -266,7 +266,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>
@@ -400,7 +400,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -522,23 +522,23 @@
 <tr>
 <td>2018-04-29T13:42:28+00:00</td>
 <td>48</td>
-<td> </td>
-<td> </td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td>Windows 7 32 bit</td>
 <td>100</td>
-<td> </td>
-<td> </td>
-<td> </td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td>610be5e05d19476fe9370d6dd1347f2a</td>
 <td>false</td>
 <td>5ae5ae527ca3e1156459b9f3</td>
 <td>6ba83f1bf6617dab7990c495cd67dcf6</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>f0fe4ae74cfb7be57c99551b75f00d66915e6900</td>
 <td>59e17f98cef7dd1bf4fb791eb1dcd0cea6dd870b6e36af7c37bd732c84d43355</td>
 <td>d771eb56097a771b9faab47b3d32007a8a5c2c06c3fa2c590d48d7000bf120f69d41340490d61564cab7f2e9135e3f9465a62b69f8e922602f946cff4a76fc13</td>
@@ -546,8 +546,8 @@
 <td>768:IXD4nBg7xSUrIzAx9BNVk3aEKmICkm2oxAlGrPbKjol0qcDg2p9LjLJvN:I6W8yIzAx9r+UkzaG6Y0qcz9nVvN</td>
 <td>SUCCESS</td>
 <td>Keygen.exe</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>2</td>
 <td>100</td>
 <td>0</td>
@@ -563,13 +563,13 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="deprecated-get-a-list-of-all-environments">3. (Deprecated) Get a list of all environments</h3>
 </div>
 <div class="cl-preview-section"><hr></div>
 <div class="cl-preview-section">
-<p>Returns a list of all available environments. Deprecated, use the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command instead.</p>
+<p>Returns a list of all available environments. Deprecated, use the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command instead.</p>
 </div>
 <div class="cl-preview-section">
 <h5 id="base-command-2">Base Command</h5>
@@ -636,7 +636,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-all-environments">4. Get a list of all environments</h3>
 </div>
@@ -709,7 +709,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-1">Command Example</h5>
 </div>
@@ -898,13 +898,13 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="deprecated-submit-a-file-sample-for-analysis">5. (Deprecated) Submit a file sample for analysis</h3>
 </div>
 <div class="cl-preview-section"><hr></div>
 <div class="cl-preview-section">
-<p>Submits a file from the investigation for analysis. Deprecated, use the <a href="#submit-a-file-sample-for-analysis" target="_self"><code>crowdstrike-submit-sample</code></a> command instead.</p>
+<p>Submits a file from the investigation for analysis. Deprecated, use the <a href="#submit-a-file-sample-for-analysis" target="_self"><code>crowdstrike-submit-sample</code></a> command instead.</p>
 </div>
 <div class="cl-preview-section">
 <h5 id="base-command-4">Base Command</h5>
@@ -933,14 +933,14 @@
 </tr>
 <tr>
 <td style="width: 134px;">environmentId</td>
-<td style="width: 535px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command.</td>
+<td style="width: 535px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-4">Context Output</h5>
 </div>
@@ -981,14 +981,14 @@
 </tr>
 <tr>
 <td style="width: 151px;">environmentID</td>
-<td style="width: 518px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command.</td>
+<td style="width: 518px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command.</td>
 <td style="width: 71px;">Required</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-5">Context Output</h5>
 </div>
@@ -1032,7 +1032,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-2">Command Example</h5>
 </div>
@@ -1065,7 +1065,7 @@
 </div>
 <div class="cl-preview-section"><hr></div>
 <div class="cl-preview-section">
-<p>Searches the database using Falcon Sandbox search syntax. Deprecated, use the <a href="#query-the-database" target="_self"><code>crowdstrike-search</code></a> command instead.</p>
+<p>Searches the database using Falcon Sandbox search syntax. Deprecated, use the <a href="#query-the-database" target="_self"><code>crowdstrike-search</code></a> command instead.</p>
 </div>
 <div class="cl-preview-section">
 <h5 id="base-command-6">Base Command</h5>
@@ -1089,14 +1089,14 @@
 <tbody>
 <tr>
 <td style="width: 143px;">query</td>
-<td style="width: 526px;">Falcon Sandbox query syntax (see <code>&lt;server url&gt;/faq#advanced-search-options</code>for more details). examples - url:google, host:95.181.53.78</td>
+<td style="width: 526px;">Falcon Sandbox query syntax (see <code>&lt;server url&gt;/faq#advanced-search-options</code>for more details). examples - url:google, host:95.181.53.78</td>
 <td style="width: 71px;">Required</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-6">Context Output</h5>
 </div>
@@ -1190,7 +1190,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="query-the-database">8. Query the database</h3>
 </div>
@@ -1317,7 +1317,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-7">Context Output</h5>
 </div>
@@ -1411,7 +1411,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-3">Command Example</h5>
 </div>
@@ -1439,7 +1439,7 @@
 </div>
 <div class="cl-preview-section"><hr></div>
 <div class="cl-preview-section">
-<p>Retrieves result data for a file. This command returns a file. Deprecated, use the <code>crowdstrike-result</code> command instead.</p>
+<p>Retrieves result data for a file. This command returns a file. Deprecated, use the <code>crowdstrike-result</code> command instead.</p>
 </div>
 <div class="cl-preview-section">
 <h5 id="base-command-8">Base Command</h5>
@@ -1468,14 +1468,14 @@
 </tr>
 <tr>
 <td style="width: 149px;">environmentId</td>
-<td style="width: 520px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command.</td>
+<td style="width: 520px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-8">Context Output</h5>
 </div>
@@ -1533,7 +1533,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-9">Context Output</h5>
 </div>
@@ -1572,7 +1572,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-4">Command Example</h5>
 </div>
@@ -1613,7 +1613,7 @@
 </tr>
 <tr>
 <td style="width: 135px;">environmentID</td>
-<td style="width: 534px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command. Default is 100, or other WINDOWS ID.</td>
+<td style="width: 534px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command. Default is 100, or other WINDOWS ID.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -1630,7 +1630,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-10">Context Output</h5>
 </div>
@@ -1671,7 +1671,7 @@
 </tr>
 <tr>
 <td style="width: 146px;">environmentID</td>
-<td style="width: 523px;">The ID of the environment to submit the file to. To get all IDs, run the <code>crowdstrike-get-environments</code> command. Default is 100, or other WINDOWS ID.</td>
+<td style="width: 523px;">The ID of the environment to submit the file to. To get all IDs, run the <code>crowdstrike-get-environments</code> command. Default is 100, or other WINDOWS ID.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-11">Context Output</h5>
 </div>
@@ -1812,7 +1812,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="submit-a-url-for-analysis">13. Submit a URL for analysis</h3>
 </div>
@@ -1858,7 +1858,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-12">Context Output</h5>
 </div>
@@ -1892,7 +1892,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-5">Command Example</h5>
 </div>
@@ -1919,7 +1919,7 @@
 <h5 id="human-readable-output-4">Human Readable Output</h5>
 </div>
 <div class="cl-preview-section">
-<h3 id="url-www.google.com-was-submitted-for-analysis-on-crowdstrike-falcon-sandbox">URL <a href="http://www.google.com/">www.google.com</a> was submitted for analysis on CrowdStrike Falcon Sandbox</h3>
+<h3 id="url-www.google.com-was-submitted-for-analysis-on-crowdstrike-falcon-sandbox">URL <a href="http://www.google.com/">www.google.com</a> was submitted for analysis on CrowdStrike Falcon Sandbox</h3>
 </div>
 <div class="cl-preview-section">
 <div class="table-wrapper">
@@ -1941,7 +1941,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-screenshots-from-a-report">14. Get screenshots from a report</h3>
 </div>
@@ -1988,7 +1988,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-13">Context Output</h5>
 </div>
@@ -2082,7 +2082,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-6">Command Example</h5>
 </div>
@@ -2123,7 +2123,7 @@
 </tr>
 <tr>
 <td style="width: 137px;">environmentID</td>
-<td style="width: 532px;">The ID of the environment to submit the URL to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command. Default is 100, or other WINDOWS ID.</td>
+<td style="width: 532px;">The ID of the environment to submit the URL to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command. Default is 100, or other WINDOWS ID.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -2145,7 +2145,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-14">Context Output</h5>
 </div>
@@ -2184,7 +2184,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="submit-a-file-for-analysis-by-url">16. Submit a file for analysis (by URL)</h3>
 </div>
@@ -2214,7 +2214,7 @@
 <tbody>
 <tr>
 <td style="width: 144px;">environmentID</td>
-<td style="width: 525px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command.</td>
+<td style="width: 525px;">The ID of the environment to submit the file to. To get all IDs, run the <a href="#get-a-list-of-all-environments" target="_self"><code>crowdstrike-get-environments</code></a> command.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -2226,7 +2226,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-15">Context Output</h5>
 </div>
@@ -2260,7 +2260,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-7">Command Example</h5>
 </div>
@@ -2286,7 +2286,7 @@
 <h5 id="human-readable-output-5">Human Readable Output</h5>
 </div>
 <div class="cl-preview-section">
-<h3 id="file-httpsswagger.ioswaggermediablogwp-contentuploads201706whitepaper_apidocumentationdx.pdf-was-submitted-for-analysis-on-crowdstrike-falcon-sandbox">File <a href="https://swagger.io/swagger/media/blog/wp-content/uploads/2017/06/Whitepaper_APIDocumentationDX.pdf">https://swagger.io/swagger/media/blog/wp-content/uploads/2017/06/Whitepaper_APIDocumentationDX.pdf</a> was submitted for analysis on CrowdStrike Falcon Sandbox</h3>
+<h3 id="file-httpsswagger.ioswaggermediablogwp-contentuploads201706whitepaper_apidocumentationdx.pdf-was-submitted-for-analysis-on-crowdstrike-falcon-sandbox">File <a href="https://swagger.io/swagger/media/blog/wp-content/uploads/2017/06/Whitepaper_APIDocumentationDX.pdf">https://swagger.io/swagger/media/blog/wp-content/uploads/2017/06/Whitepaper_APIDocumentationDX.pdf</a> was submitted for analysis on CrowdStrike Falcon Sandbox</h3>
 </div>
 <div class="cl-preview-section">
 <div class="table-wrapper">

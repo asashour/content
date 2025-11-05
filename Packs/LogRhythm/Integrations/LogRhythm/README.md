@@ -13,14 +13,14 @@
 <li>LogRhythm-SOAP-API-InstallationGuide</li>
 <li>LogRhythm-SOAP-API-WindowsAuthenticationGuide</li>
 </ul>
-<h2>Configure LogRhythm on Cortex XSOAR</h2>
+<h2>Configure LogRhythm on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for LogRhythm.</li>
-<li>Click <strong>Add instance</strong><span class="wysiwyg-color-black"> to create and configure a new integration instance.</span>
+<li>Click <strong>Add instance</strong><span class="wysiwyg-color-black"> to create and configure a new integration instance.</span>
 <ul>
 <li>
-<strong>Name:</strong> a textual name for the integration instance</li>
+<strong>Name:</strong> a textual name for the integration instance</li>
 <li>
 <strong>Hostname</strong> or <strong>IP address</strong>
 </li>
@@ -32,17 +32,17 @@
 <li><strong>Incident type</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
-<li><a href="#h_1135894461529417647474">Add an alarm comment: lr-add-alarm-comments</a></li>
-<li><a href="#h_464591753421529417654366">Get information for an alarm: lr-get-alarm-by-id</a></li>
+<li><a href="#h_1135894461529417647474">Add an alarm comment: lr-add-alarm-comments</a></li>
+<li><a href="#h_464591753421529417654366">Get information for an alarm: lr-get-alarm-by-id</a></li>
 <li><a href="#h_62843225771529417661728">Get information for events: lr-get-alarm-events-by-id</a></li>
-<li><a href="#h_1215003921101529417669830">Get the history of an alarm: lr-get-alarm-history-by-id</a></li>
-<li><a href="#h_5782120891431529417680262">Update the status of an alarm: lr-update-alarm-status</a></li>
-<li><a href="#h_2938800481741529417687894">Get information for multiple alarms: lr-get-alarms</a></li>
+<li><a href="#h_1215003921101529417669830">Get the history of an alarm: lr-get-alarm-history-by-id</a></li>
+<li><a href="#h_5782120891431529417680262">Update the status of an alarm: lr-update-alarm-status</a></li>
+<li><a href="#h_2938800481741529417687894">Get information for multiple alarms: lr-get-alarms</a></li>
 </ol>
 <h3 id="h_1135894461529417647474">1. Add an alarm comment</h3>
 <hr>
@@ -68,7 +68,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!lr-add-alarm-comments alarm-id=18 comments="test comment" raw-response=true</code></p>
 <h5>Context Output</h5>
@@ -102,7 +102,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!lr-get-alarm-by-id alarm-id=18 raw-response=true</code></p>
 <h5>Context Output</h5>
@@ -149,7 +149,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!lr-get-alarm-events-by-id alarm-id=5 raw-response=true</code></p>
 <h5>Context Output</h5>
@@ -202,7 +202,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p>!lr-get-alarm-history-by-id alarm-id=5 raw-response=true include-comments=true</p>
 <h5>Context Output</h5>
@@ -257,7 +257,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command example</h5>
 <p><code>!lr-update-alarm-status alarm-id=5 status=New raw-response=true</code></p>
 <h5>Context Output</h5>
@@ -312,7 +312,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!lr-get-alarms start-date="2018-03-27" end-date="2018-04-01" status=New all-users=true raw-response=true</code></p>
 <h5>Context Output</h5>

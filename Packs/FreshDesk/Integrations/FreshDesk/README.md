@@ -17,9 +17,9 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Freshdesk.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -27,11 +27,11 @@
 <li><strong>API Token. (You must enter either the API token or your Freshdesk credentials)</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 <li><strong>Use system proxy</strong></li>
-<li><strong>First fetch timestamp ( <time>, e.g., 12 hours, 7 days)</time></strong></li>
+<li><strong>First fetch timestamp ( <time>, e.g., 12 hours, 7 days)</time></strong></li>
 <li><strong>Username</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -112,7 +112,7 @@
 </tr>
 <tr>
 <td style="width: 566px;">responder</td>
-<td style="width: 103px;">ID or name of the group or agent to assign the ticket to.<br> Use the <code>fd-list-groups</code> command to find potential assignees.</td>
+<td style="width: 103px;">ID or name of the group or agent to assign the ticket to.<br> Use the <code>fd-list-groups</code> command to find potential assignees.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -122,14 +122,14 @@
 </tr>
 <tr>
 <td style="width: 566px;">additional_fields</td>
-<td style="width: 103px;">Additional, optional ticket fields.<br> Format - “field=value” where field value pairs are delimited from subsequent pairs by a semicolon symbol ‘;’ and where values that are lists are delimited by commas ‘,’.<br> For example: “name=Jeffrey Collins;email=jeffrey.collins@gmail.com;tags=new,attention needed,billing related”</td>
+<td style="width: 103px;">Additional, optional ticket fields.<br> Format - “field=value” where field value pairs are delimited from subsequent pairs by a semicolon symbol ‘;’ and where values that are lists are delimited by commas ‘,’.<br> For example: “name=Jeffrey Collins;email=jeffrey.collins@gmail.com;tags=new,attention needed,billing related”</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -238,7 +238,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -311,7 +311,7 @@
 <td style="width: 64px;">attention needed,<br> billing related,<br> new</td>
 <td style="width: 116px;">2043024010476</td>
 <td style="width: 103px;">2019-02-05T15:55:35Z</td>
-<td style="width: 240px;">DescriptionHTML: <em>Here</em>we are demonstrating the freshdesk integration ticket creation command<br> DescriptionText: Here we are demonstrating the freshdesk integration ticket creation command<br> Name: Jeffrey Collins<br> Email: jeffrey.collins@gmail.com</td>
+<td style="width: 240px;">DescriptionHTML: <em>Here</em>we are demonstrating the freshdesk integration ticket creation command<br> DescriptionText: Here we are demonstrating the freshdesk integration ticket creation command<br> Name: Jeffrey Collins<br> Email: jeffrey.collins@gmail.com</td>
 <td style="width: 27px;">108</td>
 <td style="width: 103px;">2019-02-05T15:55:35Z</td>
 <td style="width: 92px;">Demonstrate Ticket Creation</td>
@@ -320,7 +320,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-ticket-details">2. Get ticket details</h3>
 </div>
@@ -355,19 +355,19 @@
 </tr>
 <tr>
 <td style="width: 153px;">include_requester</td>
-<td style="width: 516px;">If set to <code>true</code>, the ticket requester’s ID, email address, mobile number, name, and phone number will be included in the ticket’s output. Note that this is not set by default because setting this to ‘true’ will consume an additional API credit per API call.<br> For more information, see the <a href="https://developers.freshdesk.com/api/#embedding" target="_blank" rel="noopener">Freshdesk API documentation</a>.</td>
+<td style="width: 516px;">If set to <code>true</code>, the ticket requester’s ID, email address, mobile number, name, and phone number will be included in the ticket’s output. Note that this is not set by default because setting this to ‘true’ will consume an additional API credit per API call.<br> For more information, see the <a href="https://developers.freshdesk.com/api/#embedding" target="_blank" rel="noopener">Freshdesk API documentation</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 153px;">include_stats</td>
-<td style="width: 516px;">If set to <code>true</code> then the ticket’s closed_at, resolved_at and first_responded_at time will be included in the response. Note that this is not set by default because setting this to ‘true’ will consume an additional API credit per API call.<br> For more information, see the <a href="https://developers.freshdesk.com/api/#embedding" target="_blank" rel="noopener">Freshdesk API documentation</a>.</td>
+<td style="width: 516px;">If set to <code>true</code> then the ticket’s closed_at, resolved_at and first_responded_at time will be included in the response. Note that this is not set by default because setting this to ‘true’ will consume an additional API credit per API call.<br> For more information, see the <a href="https://developers.freshdesk.com/api/#embedding" target="_blank" rel="noopener">Freshdesk API documentation</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>
@@ -481,7 +481,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-1">Command Example</h5>
 </div>
@@ -564,7 +564,7 @@
 <td style="width: 64px;">attention needed,<br> billing related,<br> new</td>
 <td style="width: 116px;">2043024010476</td>
 <td style="width: 101px;">2019-02-05T15:55:35Z</td>
-<td style="width: 189px;">DescriptionHTML: <em>Here</em> we are demonstrating the freshdesk integration ticket creation command<br> IsEscalated: false<br> DescriptionText: Here we are demonstrating the freshdesk integration ticket creation command<br> Spam: false<br> FrEscalated: false</td>
+<td style="width: 189px;">DescriptionHTML: <em>Here</em> we are demonstrating the freshdesk integration ticket creation command<br> IsEscalated: false<br> DescriptionText: Here we are demonstrating the freshdesk integration ticket creation command<br> Spam: false<br> FrEscalated: false</td>
 <td style="width: 27px;">108</td>
 <td style="width: 103px;">2019-02-05T15:55:35Z</td>
 <td style="width: 92px;">Demonstrate Ticket Creation</td>
@@ -573,7 +573,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="update-a-ticket">3. Update a ticket</h3>
 </div>
@@ -638,14 +638,14 @@
 </tr>
 <tr>
 <td style="width: 169px;">additional_fields</td>
-<td style="width: 492px;">Fields not included in the default command arguments that you wish to enter the value for.<br> Format - “field=value” where field value pairs are delimited from subsequent pairs by a semicolon symbol ‘;’ and where values that are lists are delimited by commas ‘,’.<br> For example: “name=Jeffrey Collins;email=jeffrey.collins@gmail.com;tags=new,attention needed,billing related”</td>
+<td style="width: 492px;">Fields not included in the default command arguments that you wish to enter the value for.<br> Format - “field=value” where field value pairs are delimited from subsequent pairs by a semicolon symbol ‘;’ and where values that are lists are delimited by commas ‘,’.<br> For example: “name=Jeffrey Collins;email=jeffrey.collins@gmail.com;tags=new,attention needed,billing related”</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-2">Context Output</h5>
 </div>
@@ -759,7 +759,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-2">Command Example</h5>
 </div>
@@ -840,11 +840,11 @@
 <td style="width: 59px;">2</td>
 <td style="width: 55px;">2</td>
 <td style="width: 78px;">almost completed,<br> yep</td>
-<td style="width: 1096px;">ID: 2043010708407, Size: 76, ContentType: application/octet-stream, Name: sample_attachment.md, AttachmentURL: <a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708407/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155538Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=05dfe20c475c01763766b71ee0d4f0e808cef5fa116cede418eabafce4802947&amp;X-Amz-SignedHeaders=Host">https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708407/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155538Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=05dfe20c475c01763766b71ee0d4f0e808cef5fa116cede418eabafce4802947&amp;X-Amz-SignedHeaders=Host</a>
+<td style="width: 1096px;">ID: 2043010708407, Size: 76, ContentType: application/octet-stream, Name: sample_attachment.md, AttachmentURL: <a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708407/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155538Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=05dfe20c475c01763766b71ee0d4f0e808cef5fa116cede418eabafce4802947&amp;X-Amz-SignedHeaders=Host">https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708407/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155538Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=05dfe20c475c01763766b71ee0d4f0e808cef5fa116cede418eabafce4802947&amp;X-Amz-SignedHeaders=Host</a>
 </td>
 <td style="width: 116px;">2043024010476</td>
 <td style="width: 103px;">2019-02-05T15:55:37Z</td>
-<td style="width: 187px;">DescriptionHTML: <em>Here</em> we are demonstrating the freshdesk integration ticket creation command<br> DescriptionText: Here we are demonstrating the freshdesk integration ticket creation command</td>
+<td style="width: 187px;">DescriptionHTML: <em>Here</em> we are demonstrating the freshdesk integration ticket creation command<br> DescriptionText: Here we are demonstrating the freshdesk integration ticket creation command</td>
 <td style="width: 27px;">108</td>
 <td style="width: 103px;">2019-02-05T15:55:35Z</td>
 <td style="width: 105px;">Demonstrating Ticket Updating</td>
@@ -853,7 +853,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-all-contacts">4. Get a list of all contacts</h3>
 </div>
@@ -905,7 +905,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-3">Context Output</h5>
 </div>
@@ -1019,7 +1019,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-3">Command Example</h5>
 </div>
@@ -1219,7 +1219,7 @@
 <tr>
 <td style="width: 73px;">Bob Tree</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:51:11Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085984</td>
@@ -1228,7 +1228,7 @@
 <tr>
 <td style="width: 73px;">Clarice Boone</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:34Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085990</td>
@@ -1237,7 +1237,7 @@
 <tr>
 <td style="width: 73px;">Emily Dean</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:34Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085989</td>
@@ -1246,7 +1246,7 @@
 <tr>
 <td style="width: 73px;">Finch Hoot</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:34Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085991</td>
@@ -1255,7 +1255,7 @@
 <tr>
 <td style="width: 73px;">James Dean</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:32Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085977</td>
@@ -1264,7 +1264,7 @@
 <tr>
 <td style="width: 73px;">Jeffrey Collins</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-02-05T10:30:16Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043024010476</td>
@@ -1273,7 +1273,7 @@
 <tr>
 <td style="width: 73px;">Joe Mathew</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:33Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085982</td>
@@ -1282,7 +1282,7 @@
 <tr>
 <td style="width: 73px;">Johnny Appleseed</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:33Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085986</td>
@@ -1291,7 +1291,7 @@
 <tr>
 <td style="width: 73px;">Lewis Clarke</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:33Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085987</td>
@@ -1300,7 +1300,7 @@
 <tr>
 <td style="width: 73px;">Maria Von Trapp</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:33Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085988</td>
@@ -1309,7 +1309,7 @@
 <tr>
 <td style="width: 73px;">Mark Colbert</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:34Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085992</td>
@@ -1318,7 +1318,7 @@
 <tr>
 <td style="width: 73px;">Matt Rogers</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:32Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085980</td>
@@ -1326,8 +1326,8 @@
 </tr>
 <tr>
 <td style="width: 73px;">Pedro Martinez</td>
-<td style="width: 77px;"> </td>
-<td style="width: 81px;"> </td>
+<td style="width: 77px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-28T14:16:49Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043023084321</td>
@@ -1336,7 +1336,7 @@
 <tr>
 <td style="width: 73px;">Phileas Fogg</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:33Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085985</td>
@@ -1345,7 +1345,7 @@
 <tr>
 <td style="width: 73px;">Rachel Doe</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:32Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085978</td>
@@ -1354,7 +1354,7 @@
 <tr>
 <td style="width: 73px;">Sam Kart</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:33Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085983</td>
@@ -1363,7 +1363,7 @@
 <tr>
 <td style="width: 73px;">Sam Osborne</td>
 <td style="width: 77px;">en</td>
-<td style="width: 81px;"> </td>
+<td style="width: 81px;"> </td>
 <td style="width: 100px;">2019-01-20T09:06:47Z</td>
 <td style="width: 78px;">Athens</td>
 <td style="width: 116px;">2043022085995</td>
@@ -1373,7 +1373,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-contact-details">5. Get contact details</h3>
 </div>
@@ -1420,7 +1420,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-4">Context Output</h5>
 </div>
@@ -1534,7 +1534,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-4">Command Example</h5>
 </div>
@@ -1615,7 +1615,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-all-canned-responst-folders">6. Get a list of all canned response folders</h3>
 </div>
@@ -1683,7 +1683,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-5">Command Example</h5>
 </div>
@@ -1734,7 +1734,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-details-for-all-canned-responses-in-a-folder">7. Get a list of details for all canned responses in a folder</h3>
 </div>
@@ -1771,7 +1771,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-6">Context Output</h5>
 </div>
@@ -1840,7 +1840,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-6">Command Example</h5>
 </div>
@@ -1897,7 +1897,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-all-groups">8. Get a list of all groups</h3>
 </div>
@@ -1990,7 +1990,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-7">Command Example</h5>
 </div>
@@ -2175,7 +2175,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="add-a-reply-to-a-ticket">9. Add a reply to a ticket</h3>
 </div>
@@ -2225,12 +2225,12 @@
 </tr>
 <tr>
 <td style="width: 151px;">cc_emails</td>
-<td style="width: 518px;">CSV list of email addresses to add to the ‘cc’ field of the outgoing ticket email, e.g., "example1@gmail.com,example2@gmail.com"</td>
+<td style="width: 518px;">CSV list of email addresses to add to the ‘cc’ field of the outgoing ticket email, e.g., "example1@gmail.com,example2@gmail.com"</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 151px;">bcc_emails</td>
-<td style="width: 518px;">CSV list of email addresses to add to the ‘bcc’ field of the outgoing ticket email, e.g., "example1@gmail.com,example2@gmail.com"</td>
+<td style="width: 518px;">CSV list of email addresses to add to the ‘bcc’ field of the outgoing ticket email, e.g., "example1@gmail.com,example2@gmail.com"</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -2242,7 +2242,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-8">Context Output</h5>
 </div>
@@ -2351,7 +2351,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-8">Command Example</h5>
 </div>
@@ -2422,12 +2422,12 @@
 <tr>
 <td style="width: 105px;">Demonstrating the Ticket Reply Command</td>
 <td style="width: 120px;">2043022085976</td>
-<td style="width: 1092px;">ID: 2043010708409, Size: 76, ContentType: application/octet-stream, Name: sample_attachment.md, AttachmentURL: <a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708409/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155542Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=9b19a5795e98af94f5b878a62db473b943986d59496e91f046ab4368b0b4f461&amp;X-Amz-SignedHeaders=Host">https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708409/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155542Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=9b19a5795e98af94f5b878a62db473b943986d59496e91f046ab4368b0b4f461&amp;X-Amz-SignedHeaders=Host</a>
+<td style="width: 1092px;">ID: 2043010708409, Size: 76, ContentType: application/octet-stream, Name: sample_attachment.md, AttachmentURL: <a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708409/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155542Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=9b19a5795e98af94f5b878a62db473b943986d59496e91f046ab4368b0b4f461&amp;X-Amz-SignedHeaders=Host">https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708409/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155542Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=9b19a5795e98af94f5b878a62db473b943986d59496e91f046ab4368b0b4f461&amp;X-Amz-SignedHeaders=Host</a>
 </td>
 <td style="width: 103px;">2019-02-05T15:55:42Z</td>
-<td style="width: 324px;">CCEmail: <a href="mailto:example1@gmail.com">example1@gmail.com</a>,<br> <a href="mailto:example2@gmail.com">example2@gmail.com</a>,<br> <a href="mailto:example3@gmail.com">example3@gmail.com</a><br> TicketID: 108<br> BodyHTML:
+<td style="width: 324px;">CCEmail: <a href="mailto:example1@gmail.com">example1@gmail.com</a>,<br> <a href="mailto:example2@gmail.com">example2@gmail.com</a>,<br> <a href="mailto:example3@gmail.com">example3@gmail.com</a><br> TicketID: 108<br> BodyHTML:
 <div>Demonstrating the Ticket Reply Command</div>
-<br> ToEmail: <a href="mailto:example@gmail.com">example@gmail.com</a><br> FromEmail: Demisto <a href="mailto:support@demistohelp.freshdesk.com">support@demistohelp.freshdesk.com</a>
+<br> ToEmail: <a href="mailto:example@gmail.com">example@gmail.com</a><br> FromEmail: Demisto <a href="mailto:support@demistohelp.freshdesk.com">support@demistohelp.freshdesk.com</a>
 </td>
 <td style="width: 98px;">44007154227</td>
 <td style="width: 103px;">2019-02-05T15:55:42Z</td>
@@ -2436,7 +2436,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-all-replies-and-notes-for-a-ticket">10. Get a list of all replies and notes for a ticket</h3>
 </div>
@@ -2473,7 +2473,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-9">Context Output</h5>
 </div>
@@ -2582,7 +2582,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-9">Command Example</h5>
 </div>
@@ -2659,12 +2659,12 @@
 <td style="width: 71px;">3</td>
 <td style="width: 105px;">Demonstrating the Ticket Reply Command</td>
 <td style="width: 120px;">2043022085976</td>
-<td style="width: 1092px;">ID: 2043010708409, Size: 76, ContentType: application/octet-stream, Name: sample_attachment.md, AttachmentURL: <a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708409/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155543Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=f26a2ab003aa5a9a0862389ae1c4a44470bf06ba0acd0e60c742ca164c16dff2&amp;X-Amz-SignedHeaders=Host">https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708409/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155543Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=f26a2ab003aa5a9a0862389ae1c4a44470bf06ba0acd0e60c742ca164c16dff2&amp;X-Amz-SignedHeaders=Host</a>
+<td style="width: 1092px;">ID: 2043010708409, Size: 76, ContentType: application/octet-stream, Name: sample_attachment.md, AttachmentURL: <a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708409/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155543Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=f26a2ab003aa5a9a0862389ae1c4a44470bf06ba0acd0e60c742ca164c16dff2&amp;X-Amz-SignedHeaders=Host">https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708409/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155543Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=f26a2ab003aa5a9a0862389ae1c4a44470bf06ba0acd0e60c742ca164c16dff2&amp;X-Amz-SignedHeaders=Host</a>
 </td>
 <td style="width: 103px;">2019-02-05T15:55:42Z</td>
-<td style="width: 367px;">FromEmail: Demisto <a href="mailto:support@demistohelp.freshdesk.com">support@demistohelp.freshdesk.com</a><br> BodyHTML:
+<td style="width: 367px;">FromEmail: Demisto <a href="mailto:support@demistohelp.freshdesk.com">support@demistohelp.freshdesk.com</a><br> BodyHTML:
 <div>Demonstrating the Ticket Reply Command</div>
-<br> SupportEmail: <a href="mailto:support@demistohelp.freshdesk.com">support@demistohelp.freshdesk.com</a><br> CCEmail: <a href="mailto:example1@gmail.com">example1@gmail.com</a>,<br> <a href="mailto:example2@gmail.com">example2@gmail.com</a>,<br> <a href="mailto:example3@gmail.com">example3@gmail.com</a><br> TicketID: 108<br> ToEmail: <a href="mailto:example@gmail.com">example@gmail.com</a>
+<br> SupportEmail: <a href="mailto:support@demistohelp.freshdesk.com">support@demistohelp.freshdesk.com</a><br> CCEmail: <a href="mailto:example1@gmail.com">example1@gmail.com</a>,<br> <a href="mailto:example2@gmail.com">example2@gmail.com</a>,<br> <a href="mailto:example3@gmail.com">example3@gmail.com</a><br> TicketID: 108<br> ToEmail: <a href="mailto:example@gmail.com">example@gmail.com</a>
 </td>
 <td style="width: 98px;">44007154227</td>
 <td style="width: 103px;">2019-02-05T15:55:42Z</td>
@@ -2673,7 +2673,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-a-list-of-all-agents">11. Get a list of all agents</h3>
 </div>
@@ -2720,7 +2720,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-10">Context Output</h5>
 </div>
@@ -2738,7 +2738,7 @@
 <tr>
 <td style="width: 266px;">Freshdesk.Agent.Available</td>
 <td style="width: 64px;">Boolean</td>
-<td style="width: 410px;">Set to <code>true</code> when the agent is in a group that has enabled “Automatic Ticket Assignment” and is accepting new tickets</td>
+<td style="width: 410px;">Set to <code>true</code> when the agent is in a group that has enabled “Automatic Ticket Assignment” and is accepting new tickets</td>
 </tr>
 <tr>
 <td style="width: 266px;">Freshdesk.Agent.AvailableSince</td>
@@ -2767,8 +2767,8 @@
 </tr>
 <tr>
 <td style="width: 266px;">(1 - Global Access, 2 - Group Access, 3 - Restricted Access)</td>
-<td style="width: 64px;"> </td>
-<td style="width: 410px;"> </td>
+<td style="width: 64px;"> </td>
+<td style="width: 410px;"> </td>
 </tr>
 <tr>
 <td style="width: 266px;">Freshdesk.Agent.GroupID</td>
@@ -2854,7 +2854,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-10">Command Example</h5>
 </div>
@@ -2921,7 +2921,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="create-a-note-for-a-ticket">12. Create a note for a ticket</h3>
 </div>
@@ -2971,7 +2971,7 @@
 </tr>
 <tr>
 <td style="width: 172px;">notify_emails</td>
-<td style="width: 497px;">CSV list of agent email addresses to be notify about this note, e.g., "example1@gmail.com,example2@gmail.com,example3@gmail.com"</td>
+<td style="width: 497px;">CSV list of agent email addresses to be notify about this note, e.g., "example1@gmail.com,example2@gmail.com,example3@gmail.com"</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -2988,7 +2988,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-11">Context Output</h5>
 </div>
@@ -3097,7 +3097,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-11">Command Example</h5>
 </div>
@@ -3162,7 +3162,7 @@
 <td style="width: 105px;">Demonstrating the Ticket Reply Command</td>
 <td style="width: 80px;">true</td>
 <td style="width: 111px;">2043022085976</td>
-<td style="width: 1096px;">ID: 2043010708410, Size: 76, ContentType: application/octet-stream, Name: sample_attachment.md, AttachmentURL: <a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708410/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155545Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=db5ba2faa0753ffbe06b5b575500eb3bf55eb6460feab531cc4a723ce9e15512&amp;X-Amz-SignedHeaders=Host">https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708410/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155545Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=db5ba2faa0753ffbe06b5b575500eb3bf55eb6460feab531cc4a723ce9e15512&amp;X-Amz-SignedHeaders=Host</a>
+<td style="width: 1096px;">ID: 2043010708410, Size: 76, ContentType: application/octet-stream, Name: sample_attachment.md, AttachmentURL: <a href="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708410/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155545Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=db5ba2faa0753ffbe06b5b575500eb3bf55eb6460feab531cc4a723ce9e15512&amp;X-Amz-SignedHeaders=Host">https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/2043010708410/original/sample_attachment.md?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAJ2JSYZ7O3I4JO6DA%2F20190205%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20190205T155545Z&amp;X-Amz-Expires=86400&amp;X-Amz-Signature=db5ba2faa0753ffbe06b5b575500eb3bf55eb6460feab531cc4a723ce9e15512&amp;X-Amz-SignedHeaders=Host</a>
 </td>
 <td style="width: 103px;">2019-02-05T15:55:45Z</td>
 <td style="width: 127px;">TicketID: 108<br> BodyHTML:
@@ -3175,7 +3175,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="delete-a-ticket">13. Delete a ticket</h3>
 </div>
@@ -3212,13 +3212,13 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-12">Context Output</h5>
 <p>There is no context output for this command.</p>
 </div>
 <div class="cl-preview-section">
-<div class="table-wrapper"> </div>
+<div class="table-wrapper"> </div>
 </div>
 <div class="cl-preview-section">
 <h5 id="command-example-12">Command Example</h5>
@@ -3251,7 +3251,7 @@
 </div>
 <div class="cl-preview-section"><hr></div>
 <div class="cl-preview-section">
-<p>Returns a list of all tickets that match the filter criteria. If no filters are specified, all tickets from the last 30 days are returned.<br> Note that this command can consume multiple API credits. This can occur if the count of tickets resulting from your query exceeds 30. In that instance this command makes additional calls to the API to retrieve additional tickets matching your query.</p>
+<p>Returns a list of all tickets that match the filter criteria. If no filters are specified, all tickets from the last 30 days are returned.<br> Note that this command can consume multiple API credits. This can occur if the count of tickets resulting from your query exceeds 30. In that instance this command makes additional calls to the API to retrieve additional tickets matching your query.</p>
 </div>
 <div class="cl-preview-section">
 <h5 id="base-command-13">Base Command</h5>
@@ -3322,7 +3322,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-13">Context Output</h5>
 </div>
@@ -3431,7 +3431,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-13">Command Example</h5>
 </div>
@@ -3646,7 +3646,7 @@
 <td style="width: 98px;">2019-02-06T13:30:16Z</td>
 <td style="width: 103px;">2019-02-05T14:30:16Z</td>
 <td style="width: 116px;">2043024010476</td>
-<td style="width: 116px;"> </td>
+<td style="width: 116px;"> </td>
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-02-05T10:30:16Z</td>
 <td style="width: 103px;">2019-02-05T14:32:44Z</td>
@@ -3664,7 +3664,7 @@
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-02-05T07:05:48Z</td>
 <td style="width: 103px;">2019-02-05T13:07:54Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">96</td>
@@ -3678,7 +3678,7 @@
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-02-04T21:09:31Z</td>
 <td style="width: 103px;">2019-02-05T12:08:05Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">95</td>
@@ -3692,7 +3692,7 @@
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-02-04T21:03:46Z</td>
 <td style="width: 103px;">2019-02-05T12:08:03Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">94</td>
@@ -3702,11 +3702,11 @@
 <td style="width: 98px;">2019-02-07T15:00:00Z</td>
 <td style="width: 103px;">2019-02-05T15:00:00Z</td>
 <td style="width: 116px;">2043023521956</td>
-<td style="width: 116px;"> </td>
+<td style="width: 116px;"> </td>
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-02-04T21:00:41Z</td>
 <td style="width: 103px;">2019-02-05T15:00:49Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">93</td>
@@ -3716,11 +3716,11 @@
 <td style="width: 98px;">2019-02-07T15:00:00Z</td>
 <td style="width: 103px;">2019-02-05T15:00:00Z</td>
 <td style="width: 116px;">2043023521956</td>
-<td style="width: 116px;"> </td>
+<td style="width: 116px;"> </td>
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-02-04T20:19:19Z</td>
 <td style="width: 103px;">2019-02-05T15:00:48Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">61</td>
@@ -3730,11 +3730,11 @@
 <td style="width: 98px;">2019-02-05T13:20:08Z</td>
 <td style="width: 103px;">2019-02-01T13:20:08Z</td>
 <td style="width: 116px;">2043023521956</td>
-<td style="width: 116px;"> </td>
+<td style="width: 116px;"> </td>
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-01-31T13:20:08Z</td>
 <td style="width: 103px;">2019-02-05T13:33:04Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">60</td>
@@ -3748,7 +3748,7 @@
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-01-31T12:56:02Z</td>
 <td style="width: 103px;">2019-02-05T15:08:34Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">59</td>
@@ -3762,7 +3762,7 @@
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-01-31T12:53:29Z</td>
 <td style="width: 103px;">2019-02-05T15:08:33Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">58</td>
@@ -3776,7 +3776,7 @@
 <td style="width: 55px;">2</td>
 <td style="width: 103px;">2019-01-31T12:51:35Z</td>
 <td style="width: 103px;">2019-02-05T15:08:33Z</td>
-<td style="width: 64px;"> </td>
+<td style="width: 64px;"> </td>
 </tr>
 </tbody>
 </table>

@@ -7,16 +7,16 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Google BigQuery.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li><strong>Google service account JSON (a credentials JSON generated from Google API Manager or from GCP console)</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -119,7 +119,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -148,7 +148,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">

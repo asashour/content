@@ -3,7 +3,7 @@
 <h4>Supported File Types</h4>
 <p>The maximum file upload size is 100 MB.</p>
 <ul>
-<li>PE (.exe, .scr, .pif, .dll, .com, .cpl, and so on)</li>
+<li>PE (.exe, .scr, .pif, .dll, .com, .cpl, and so on)</li>
 <li>Microsoft Word (.doc, .docx, .ppt, .pps, .pptx, .ppsx, .xls, .xlsx, .rtf, .pub)</li>
 <li>PDF</li>
 <li>APK</li>
@@ -17,7 +17,7 @@
 <li>Visual Basic (*.vbs, *.vbe)</li>
 <li>Shockwave Flash (.swf)</li>
 <li>Perl (.pl)</li>
-<li>PowerShell (.ps1, .psd1, .psm1)</li>
+<li>PowerShell (.ps1, .psd1, .psm1)</li>
 <li>Scalable Vector Graphics (.svg)</li>
 <li>Python scripts (.py)</li>
 <li>Perl scripts (.pl)</li>
@@ -29,22 +29,22 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Hybrid Analysis.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li>
-<strong>Server URI</strong>: for example, <a href="https://216.128.82">https://216.128.82</a>
+<strong>Server URI</strong>: for example, <a href="https://216.128.82">https://216.128.82</a>
 </li>
 <li>
-<strong>API Key</strong>: Cortex XSOAR creates an API key, <strong>do not</strong> populate this field.</li>
+<strong>API Key</strong>: Cortex XSOAR creates an API key, <strong>do not</strong> populate this field.</li>
 <li><strong>Secret Key (applicable for v1)</strong></li>
 <li>
 <strong>Do not validate server certificate</strong> (insecure)</li>
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and token.</li>
+<li>Click <strong>Test</strong> to validate the URLs and token.</li>
 </ol>
 <h2>Use Cases</h2>
 <ul>
@@ -92,7 +92,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -210,7 +210,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre> !hybrid-analysis-scan file=bb3bed4a07c472ad7a51c19634e33ad2c9769a27fa750f096d9cca5b5b9e4616</pre>
 <h5>Human Readable Output</h5>
@@ -242,7 +242,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -270,11 +270,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre> !hybrid-analysis-submit-sample entryId=413@13 environmentID=100</pre>
 <h5>Human Readable Output</h5>
-<p><img src="../../doc_files/64110089-d1779700-cd89-11e9-8081-cbafd5302d48.png"> </p>
+<p><img src="../../doc_files/64110089-d1779700-cd89-11e9-8081-cbafd5302d48.png"> </p>
 <h3 id="h_45553fb5-7f23-4905-839d-fa242e830d28">3. Search Hybrid Analysis</h3>
 <hr>
 <p>Performs a search on the database using the Hybrid Analysis search syntax.</p>
@@ -392,7 +392,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -500,7 +500,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre> !hybrid-analysis-search filename=fvp_setup_3.2.1.53fi.exe min_malicious_scanners=2</pre>
 <h5>Human Readable Output</h5>
@@ -547,7 +547,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <tbody>
@@ -665,7 +665,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_e627e260-765d-4440-a3e8-7ce54a366bd9">5. Get the status of a file submission</h3>
 <hr>
 <p>Returns the state of the file submission.</p>
@@ -696,7 +696,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -729,7 +729,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_c99b2ecc-0e33-486e-810b-994ca2748cc6">6. Submit a website or file URL for quick analysis</h3>
 <hr>
 <p>Submits the URL of a website, or the URL that contains the file, for analysis.</p>
@@ -757,7 +757,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -805,7 +805,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre> !hybrid-analysis-quick-scan-url url=www.google.com</pre>
 <h5>Human Readable Output</h5>
@@ -837,7 +837,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -870,7 +870,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!hybrid-analysis-submit-url environmentID=100 url=www.google.com</pre>
 <h5>Human Readable Output</h5>
@@ -881,7 +881,7 @@
 <h5>Base Command</h5>
 <p><code>hybrid-analysis-list-scanners</code></p>
 <h5>Input</h5>
-<p> There are no input arguments for this command.</p>
+<p> There are no input arguments for this command.</p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -909,7 +909,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre> !hybrid-analysis-list-scanners</pre>
 <h5>Human Readable Output</h5>
@@ -941,7 +941,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -999,7 +999,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!hybrid-analysis-quick-scan-url-results scanID=5d6cf460028838eb26d56dc4</pre>
 <h5>Human Readable Output</h5>

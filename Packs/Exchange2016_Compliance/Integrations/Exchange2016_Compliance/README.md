@@ -30,16 +30,16 @@
 </ul>
 </div>
 <div class="cl-preview-section">
-<p><strong>Permissions</strong><br> The user that you configure for the integration instance requires the Compliance Management role to run the integration commands. For more information, see the <a href="https://docs.microsoft.com/en-us/powershell/exchange/exchange-server/find-exchange-cmdlet-permissions?view=exchange-ps">Microsoft Documentation</a>.</p>
+<p><strong>Permissions</strong><br> The user that you configure for the integration instance requires the Compliance Management role to run the integration commands. For more information, see the <a href="https://docs.microsoft.com/en-us/powershell/exchange/exchange-server/find-exchange-cmdlet-permissions?view=exchange-ps">Microsoft Documentation</a>.</p>
 </div>
 <div class="cl-preview-section">
 <h2 id="configure-exchange-2016-compliance-search-on-demisto">Configure Exchange 2016 Compliance Search on Cortex XSOAR</h2>
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong><strong>&gt;</strong><strong>Integrations</strong><strong>&gt;</strong><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong><strong>&gt;</strong><strong>Integrations</strong><strong>&gt;</strong><strong>Servers &amp; Services</strong>.</li>
 <li>Search for Exchange 2016 Compliance Search.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -52,7 +52,7 @@
 <li><strong>Trust any certificate (not secure)</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -106,7 +106,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -135,7 +135,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -199,7 +199,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>
@@ -223,7 +223,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-1">Command Example</h5>
 </div>
@@ -287,7 +287,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-2">Context Output</h5>
 </div>
@@ -311,7 +311,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-2">Command Example</h5>
 </div>
@@ -375,7 +375,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-3">Context Output</h5>
 </div>
@@ -445,7 +445,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-4">Context Output</h5>
 </div>

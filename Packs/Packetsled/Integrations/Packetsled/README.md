@@ -19,7 +19,7 @@
 <li>Confirm firewall rules to enable access to PacketSled API</li>
 </ul>
 <hr>
-<h2> Configure PacketSled on Cortex XSOAR</h2>
+<h2> Configure PacketSled on Cortex XSOAR</h2>
 <ol>
 <li>Navigate to<strong> Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services.</strong>
 </li>
@@ -27,19 +27,19 @@
 <li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
-<strong>Name:</strong><em> </em>textual name for the integration instance</li>
+<strong>Name:</strong><em> </em>textual name for the integration instance</li>
 <li>
-<strong>Server URL</strong> (https://&lt;customer_id&gt;.packetsled.com)</li>
-<li>If you want to Cortex XSOAR incidents to be created automatically from this integration instance, click <strong>Fetch Incidents.</strong>
+<strong>Server URL</strong> (https://&lt;customer_id&gt;.packetsled.com)</li>
+<li>If you want to Cortex XSOAR incidents to be created automatically from this integration instance, click <strong>Fetch Incidents.</strong>
 </li>
 <li>
-<strong>Credentials</strong>: PacketSled username</li>
+<strong>Credentials</strong>: PacketSled username</li>
 <li>
-<strong>Password: </strong>PacketSled password</li>
+<strong>Password: </strong>PacketSled password</li>
 </ul>
 </li>
 <li>Click <strong>Test</strong> to validate credentials and configuration.</li>
-<li>Click <strong>Done </strong>to install integration. </li>
+<li>Click <strong>Done </strong>to install integration. </li>
 </ol>
 <hr>
 <h2>Commands</h2>
@@ -49,7 +49,7 @@
 <li><a href="#h_500531863251528275308393">Enumerate sensors: packetsled-get-sensors</a></li>
 <li><a href="#h_913128742411528275317809">Extract metadata for a specific host: packetsled-get-flows</a></li>
 <li><a href="#h_417734506581528275359373">Extract files: packetsled-get-files</a></li>
-<li><a href="#h_24455140731528275375320">Extract PCAP: packetsled-get-pcaps</a></li>
+<li><a href="#h_24455140731528275375320">Extract PCAP: packetsled-get-pcaps</a></li>
 </ol>
 <hr>
 <h3 id="h_25013883861528275295126">Extract incidents: packetsled-get-incidents</h3>
@@ -100,8 +100,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Raw Output </h5>
+<p> </p>
+<h5>Raw Output </h5>
 <pre>{  
    "name":"Source: Packetsled SENSOR: , ENTITY: ",
    "rawJSON":{  

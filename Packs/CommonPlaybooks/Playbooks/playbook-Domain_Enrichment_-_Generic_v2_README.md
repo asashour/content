@@ -54,7 +54,7 @@ This playbook does not use any scripts.
 | Domain.UpdatedDate | The date on which the domain was last updated. | string |
 | Domain.ExpirationDate | The expiration date of the domain. | string |
 | Domain.Umbrella.RiskScore | The status will be "-1" if the domain is believed to be malicious, "1" if the domain is believed to be benign, "0" if it hasn't been classified yet. | string |
-| Domain.Umbrella.SecureRank  | Suspicious rank for a domain that reviews based on the lookup behavior of client IP for the domain. Securerank is designed to identify hostnames requested by known infected clients but never requested by clean clients, assuming these domains are more likely to be bad. Scores returned range from -100 \(suspicious\) to 100 \(benign\). Note, this parameter is deprecated by the API, and will be equal to 0. | string |
+| Domain.Umbrella.SecureRank  | Suspicious rank for a domain that reviews based on the lookup behavior of client IP for the domain. Securerank is designed to identify hostnames requested by known infected clients but never requested by clean clients, assuming these domains are more likely to be bad. Scores returned range from -100 \(suspicious\) to 100 \(benign\). Note, this parameter is deprecated by the API, and will be equal to 0. | string |
 | Domain.Umbrella.FirstQueriedTime | The time when the attribution for this Domain was made. | string |
 | Domain.Umbrella.ContentCategories | The Umbrella content category or categories that match this domain. If none of them match, the return will be blank. | string |
 | Domain.Umbrella.MalwareCategories | The Umbrella security category, or categories, that match this domain or that this domain is associated with. If none match, the return will be blank. | string |

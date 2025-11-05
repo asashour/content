@@ -159,7 +159,7 @@ tasks:
     task:
       id: 5f768160-2263-4a50-887a-072c07a1bbb6
       version: -1
-      name: 'Get entry to pre-defined list: "PlaybookTestList" '
+      name: 'Get entry to pre-defined list: "PlaybookTestList" '
       description: 'list contains two entries: "Zenno" and "Yahoo Mail"'
       script: McAfee Web Gateway|||mwg-get-list-entry
       type: regular
@@ -269,7 +269,7 @@ tasks:
     task:
       id: 95ca16b8-5aa0-4f1c-8bed-c80e27ed9121
       version: -1
-      name: 'Get pre-defined list: "PlaybookTestList" '
+      name: 'Get pre-defined list: "PlaybookTestList" '
       script: McAfee Web Gateway|||mwg-get-list
       type: regular
       iscommand: true

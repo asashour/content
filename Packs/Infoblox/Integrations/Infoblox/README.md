@@ -7,16 +7,16 @@ Configure Infoblox on XSOAR
 
 The API supports only HTTP Basic Authentication. Every user must have permissions that grants them access to the API.
 
-1. Navigate to **Settings** > **Integrations**  > **Servers & Services**.
+1. Navigate to **Settings** > **Integrations**  > **Servers & Services**.
 2. Search for Infoblox.
-3. Click **Add instance** to create and configure a new integration instance.
+3. Click **Add instance** to create and configure a new integration instance.
     * **Name**: a textual name for the integration instance.
     * **Server URL (e.g. https://example.net)**
     * **User Name**
     * **Password**
     * **Trust any certificate (not secure)**
     * **Use system proxy settings**
-4. Click **Test** to validate the new instance.
+4. Click **Test** to validate the new instance.
 
 Commands
 --------

@@ -3,9 +3,9 @@
 <h2>
 <a id="Configure_VulnDB_on_Demisto_2"></a>Configure VulnDB on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for VulnDB.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -16,7 +16,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2>
 <a id="Commands_15"></a>Commands</h2>
@@ -58,7 +58,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_40"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -212,7 +212,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_74"></a>Command Example</h5>
 <pre>!vulndb-get-vuln-by-id vuln_id="1"</pre>
@@ -253,7 +253,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_95"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -287,7 +287,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_105"></a>Command Example</h5>
 <pre>!vulndb-get-vendor max_size="20"</pre>
@@ -328,7 +328,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_126"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -352,7 +352,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_134"></a>Command Example</h5>
 <pre>!vulndb-get-product vendor_id="2974649" max_size="20"</pre>
@@ -393,7 +393,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_155"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -417,7 +417,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_163"></a>Command Example</h5>
 <pre>!vulndb-get-version product_name="1-Search" max_size="20"</pre>
@@ -463,7 +463,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_185"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -617,7 +617,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_219"></a>Command Example</h5>
 <pre>!vulndb-get-updates-by-dates-or-hours start_date="2015-10-27T04:27:22" end_date="2017-10-27T04:27:22" max_size="20"</pre>
@@ -656,7 +656,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_239"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -810,7 +810,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_273"></a>Command Example</h5>
 <pre>!vulndb-get-vuln-by-vendor-and-product-name vendor_name="Adobe Systems Incorporated" product_name="ColdFusion" max_size="20"</pre>
@@ -849,7 +849,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_294"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 750px;">
@@ -1003,7 +1003,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_328"></a>Command Example</h5>
 <pre>!vulndb-get-vuln-by-vendor-and-product-id vendor_id="5011" product_id="1777" max_size="20"</pre>
@@ -1039,7 +1039,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_348"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 750px;">
@@ -1193,7 +1193,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_382"></a>Command Example</h5>
 <pre>!vulndb-get-vuln-by-vendor-id vendor_id="5011" max_size="20"</pre>
@@ -1227,7 +1227,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_400"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -1381,7 +1381,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_434"></a>Command Example</h5>
 <pre>!vulndb-get-vuln-by-product-id product_id="1777" max_size="20"</pre>
@@ -1415,7 +1415,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_452"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -1569,7 +1569,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_486"></a>Command Example</h5>
 <pre>!vulndb-get-vuln-by-cve-id cve="2013-1228" max_size="20"</pre>

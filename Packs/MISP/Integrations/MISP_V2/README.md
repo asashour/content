@@ -1,28 +1,28 @@
 <!-- HTML_DOC -->
 <p>Use the MISP integration to create manage events, samples, and attributes, and add various object types.</p>
-<p> </p>
+<p> </p>
 <h2>Configure MISP V2 on Cortex XSOAR</h2>
-<p> </p>
+<p> </p>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for MISP V2.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>MISP server URL (e.g.,<span> </span><a href="https://192.168.0.1/" rel="nofollow">https://192.168.0.1</a>)</strong></li>
+<li><strong>MISP server URL (e.g.,<span> </span><a href="https://192.168.0.1/" rel="nofollow">https://192.168.0.1</a>)</strong></li>
 <li><strong>API Key</strong></li>
 <li><strong>Use system proxy settings</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
-<p> </p>
+<p> </p>
 <h2>Commands</h2>
-<p> </p>
+<p> </p>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
-<p> </p>
+<p> </p>
 <ol>
 <li><a href="#h_4f615456-b26c-48b8-89ee-3ef4be73dedf" target="_self">Search for events: misp-search</a></li>
 <li><a href="#h_4f637628-b26c-48b8-89ee-3ef4be73dedf" target="_self">Search for attributes: misp-search-attributes</a></li>
@@ -43,19 +43,19 @@
 <li><a href="#h_d89bbb90-7744-427b-9bbb-484eb751f21c" target="_self">Add an object to an event: misp-add-object</a></li>
 <li><a href="#h_fde36c78-62d4-4e37-b895-dcef403a0e89" target="_self">Add an IP object to an event: misp-add-ip-object</a></li>
 </ol>
-<p> </p>
+<p> </p>
 <h3 id="h_4f615456-b26c-48b8-89ee-3ef4be73dedf">1. Search for events</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Search for events in MISP.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-search</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -124,11 +124,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -450,15 +450,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-search category="External analysis" type="url"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": [
         {
@@ -614,11 +614,11 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <h3>Results in MISP for search:</h3>
-<p> </p>
+<p> </p>
 <table>
 <thead>
 <tr>
@@ -635,14 +635,14 @@
 </tr>
 <tr>
 <td>Total of 2 events found</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Event ID: 743</h3>
-<p> </p>
+<p> </p>
 <table border="2">
 <thead>
 <tr>
@@ -667,20 +667,20 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 
 <h3 id="h_4f637628-b26c-48b8-89ee-3ef4be73dedf">2. Search for attributes</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Search for attributes in MISP.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-search-attributes</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -728,11 +728,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -1004,15 +1004,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-search-attributes category="Other" value="Ferrari"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Attribute": [
     {
@@ -1049,7 +1049,7 @@
 }
 </pre>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <h3>MISP attributes-search returned 2 attributes.</h3>
 <h4>Attribute ID: 67899</h4>
 <table>
@@ -1096,20 +1096,20 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
 <h3 id="h_53acd13b-9862-45fe-ba8f-9f524ef0795d">3. Get the reputation of a file</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Checks the file reputation of the given hash.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>file</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -1121,16 +1121,16 @@
 <tbody>
 <tr>
 <td style="width: 145px;">file</td>
-<td style="width: 516px;">A CSV list of file hashes to query. Can be MD5, SHA1, or SHA256. </td>
+<td style="width: 516px;">A CSV list of file hashes to query. Can be MD5, SHA1, or SHA256. </td>
 <td style="width: 79px;">Required</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 699px;">
 <thead>
 <tr>
@@ -1187,15 +1187,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!file file="3d74da0a7276735f1afae01951b39ff7a9d92c94"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "DBotScore": [
         {
@@ -1216,11 +1216,11 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <h3>Results found in MISP for hash: 3d74da0a7276735f1afae01951b39ff7a9d92c94</h3>
-<p> </p>
+<p> </p>
 <table>
 <thead>
 <tr>
@@ -1237,22 +1237,22 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h3 id="h_58d2d4e2-08aa-4c78-9f67-9415508ac63c">4. Check if a URL is in MISP events</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Checks if the URL is in MISP events.</p>
 <p>Notice: Submitting indicators using this command might make the indicator data publicly available. See the vendor’s documentation for more details.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>url</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -1269,11 +1269,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -1322,15 +1322,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!url url="www.example.com"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "URL": [
         {
@@ -1402,11 +1402,11 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
-<h3>MISP Reputation for URL:<span> </span>www.example.com</h3>
-<p> </p>
+<p> </p>
+<h3>MISP Reputation for URL:<span> </span>www.example.com</h3>
+<p> </p>
 <table border="2">
 <thead>
 <tr>
@@ -1428,21 +1428,21 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h3 id="h_8ffb723c-d3f8-40fc-a15a-ecb8b011d507">5. Get the reputation of an IP address</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Checks the reputation of an IP address</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>ip</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -1459,11 +1459,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -1486,7 +1486,7 @@
 <tr>
 <td style="width: 172px;">IP.Malicious.Description</td>
 <td style="width: 64px;">Unknown</td>
-<td style="width: 504px;">For malicious IPs, the reason that the vendor made the decision.       </td>
+<td style="width: 504px;">For malicious IPs, the reason that the vendor made the decision.       </td>
 </tr>
 <tr>
 <td style="width: 172px;">DBotScore.Indicator</td>
@@ -1510,15 +1510,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!ip ip="8.8.3.3"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "IP": [
         {
@@ -1577,11 +1577,11 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <h3>Results found in MISP for IP: 8.8.3.3</h3>
-<p> </p>
+<p> </p>
 <table>
 <thead>
 <tr>
@@ -1598,21 +1598,21 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h3 id="h_699dedd4-2412-4cb5-b6b1-aeaf965195e5">6. Create a MISP event</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Creates a new MISP event.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-create-event</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -1674,11 +1674,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table>
 <thead>
 <tr>
@@ -1875,15 +1875,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-create-event info="Example event" value="www.example.com" category="External analysis" type="url" comment="Just an example"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": [
         {
@@ -1945,25 +1945,25 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <h2>MISP create event</h2>
-<p> </p>
+<p> </p>
 <p>New event with ID: 753 has been successfully created.</p>
-<p> </p>
+<p> </p>
 <h3 id="h_2249eec0-1a73-42ef-8422-fc8f2bc9b167">7. Download a file sample</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Downloads a file sample from MISP.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-download-sample</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -1996,33 +1996,33 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <p>There is no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-download-sample hash="3d74da0a7276735f1afae01951b39ff7a9d92c94"</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>Couldn't find file with hash 3d74da0a7276735f1afae01951b39ff7a9d92c94</p>
-<p> </p>
+<p> </p>
 <h3 id="h_d770e98c-2d22-49f0-b875-d5a5e760e775">8. Add an attribute to an event</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds an attribute to an existing MISP event.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-attribute</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -2069,11 +2069,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 747px;">
 <thead>
 <tr>
@@ -2270,15 +2270,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-add-attribute id=743 comment="Unknown IP" value="8.8.3.3" category="Payload delivery" type="ip-src"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": [
         {
@@ -2434,25 +2434,25 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <h2>MISP add attribute</h2>
-<p> </p>
+<p> </p>
 <p>New attribute: 8.8.3.3 was added to event id 743.</p>
-<p> </p>
+<p> </p>
 <h3 id="h_f325c9d3-2e07-46e9-8e69-6b96f9030909">9 Upload a file sample</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Uploads a file sample to MISP.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-upload-sample</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 747px;">
 <thead>
 <tr>
@@ -2509,11 +2509,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 750px;">
 <thead>
 <tr>
@@ -2530,44 +2530,44 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-upload-sample fileEntryID=655@6 info="MISP V2 Integration"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.UploadedSample": {
         "MISP_V2_unified.yml": 754
     }
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>MISP upload sample</p>
-<p> </p>
+<p> </p>
 <ul>
 <li>message: Success, saved all attributes.</li>
 <li>event id: 754</li>
 <li>file name: MISP_V2_unified.yml</li>
 </ul>
-<p> </p>
+<p> </p>
 <h3 id="h_bc997769-2b6d-4324-afde-74ec8b896ee2">10. Delete an event</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Deletes an event according to event ID.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-delete-event</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -2584,31 +2584,31 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <p>There is no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-delete-event event_id=735</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <h3 id="h_d47d7978-435a-4999-ba8a-2f581356f032">11. Add a tag to an event or attribute</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds a tag to the given UUID event or attribute.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-tag</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -2630,11 +2630,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -2831,36 +2831,36 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-add-tag tag="Example tag" uuid=5ce29ac4-3b54-459e-a6ee-00acac110002</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": []
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>Tag Example tag has been successfully added to event 5ce29ac4-3b54-459e-a6ee-00acac110002</p>
-<p> </p>
+<p> </p>
 <h3 id="h_04357de2-77f9-48d7-a47e-bc4e9ec2c563">12. Add sighting to an attribute</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds sighting to an attribute. The id and uuid arguments are optional, but one must be specified in the command.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-sighting</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table>
 <thead>
 <tr>
@@ -2887,33 +2887,33 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <p>There is no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-add-sighting type=sighting uuid=23513ce2-2060-4bc8-9b44-6bd735e4f740</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>Sighting 'sighting' has been successfully added to attribute 23513ce2-2060-4bc8-9b44-6bd735e4f740</p>
-<p> </p>
+<p> </p>
 <h3 id="h_92415f70-7f80-4d61-98a1-696a40fc3c73">13. Add an OSINT feed</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds an OSINT feed.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-events-from-feed</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 747px;">
 <thead>
 <tr>
@@ -2935,11 +2935,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -2956,29 +2956,29 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-add-events-from-feed limit=14 feed=CIRCL</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <h5>Total of 0 events was added to MISP.</h5>
-<p> </p>
+<p> </p>
 <h3 id="h_f2dd36fd-1ac6-40ef-81ad-3a6b4422b342">14. Add an email object to an event</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds an email object to the specified event ID.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-email-object</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 747px;">
 <thead>
 <tr>
@@ -3000,11 +3000,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -3146,15 +3146,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-add-email-object event_id=743 entry_id=678@6</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": {
         "Object": {
@@ -3292,23 +3292,23 @@
     }
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>Object has been added to MISP event ID 743</p>
-<p> </p>
+<p> </p>
 <h3 id="h_7fbf18d8-075a-422f-b28f-217948bc5182">15. Add a domain object to an event</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds a domain object.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-domain-object</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -3340,12 +3340,12 @@
 </tr>
 <tr>
 <td style="width: 151px;">last_seen</td>
-<td style="width: 509px;">Datetime that the domain was last seen, for example:<span> </span><code>2019-02-03</code>.</td>
+<td style="width: 509px;">Datetime that the domain was last seen, for example:<span> </span><code>2019-02-03</code>.</td>
 <td style="width: 79px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 151px;">first_seen</td>
-<td style="width: 509px;">Datetime that the domain was first seen, for example:<span> </span><code>2019-02-03</code>.</td>
+<td style="width: 509px;">Datetime that the domain was first seen, for example:<span> </span><code>2019-02-03</code>.</td>
 <td style="width: 79px;">Optional</td>
 </tr>
 <tr>
@@ -3355,11 +3355,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -3501,15 +3501,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-add-domain-object event_id=743 dns="8.8.8.8,8.8.4.4" name="google.com" text="Google DNS"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": {
         "Object": {
@@ -3590,23 +3590,23 @@
     }
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>Object has been added to MISP event ID 743</p>
-<p> </p>
+<p> </p>
 <h3 id="h_c495c545-f854-4bd3-b65c-c703415cf1b4">16. Add a URL object to an event</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds a URL object to a MISP event.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-url-object</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -3623,7 +3623,7 @@
 </tr>
 <tr>
 <td style="width: 162px;">first_seen</td>
-<td style="width: 492px;">Date that this URL was first seen, for example:<span> </span><code>2019-02-03</code>.</td>
+<td style="width: 492px;">Date that this URL was first seen, for example:<span> </span><code>2019-02-03</code>.</td>
 <td style="width: 86px;">Optional</td>
 </tr>
 <tr>
@@ -3633,7 +3633,7 @@
 </tr>
 <tr>
 <td style="width: 162px;">last_seen</td>
-<td style="width: 492px;">Date that this URL was last seen, for example:<span> </span><code>2019-02-03</code>.</td>
+<td style="width: 492px;">Date that this URL was last seen, for example:<span> </span><code>2019-02-03</code>.</td>
 <td style="width: 86px;">Optional</td>
 </tr>
 <tr>
@@ -3643,11 +3643,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -3789,15 +3789,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-add-url-object event_id=743 url=https://github.com/MISP/misp-objects/blob/master/objects/url/definition.json?q=1</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": {
         "Object": {
@@ -3916,23 +3916,23 @@
     }
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>Object has been added to MISP event ID 743</p>
-<p> </p>
+<p> </p>
 <h3 id="h_d89bbb90-7744-427b-9bbb-484eb751f21c">17. Add an object to an event</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds any other object to MISP.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-object</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -3959,11 +3959,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -4105,15 +4105,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <p><code>!misp-add-object event_id="15" template="vehicle" attributes="{'description': 'Manager Ferrari', 'make': 'Ferrari', 'model': '308 GTS'}"</code><br> <code>!misp-add-object event_id=15 template="http-request" attributes="{'url': 'https://foaas.com/awesome/Mom', 'method': 'GET', 'basicauth-user': 'username', 'basicauth-password': 'password'}</code><br> <code>!misp-add-object event_id=15 template=device attributes="{'name': 'AndroidPhone', 'device-type': 'Mobile', 'OS': 'Android', 'version': '9 PKQ1'}"</code></p>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": {
         "Object": {
@@ -4194,24 +4194,24 @@
     }
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>Object has been added to MISP event ID 743</p>
-<p> </p>
+<p> </p>
 <h3 id="h_fde36c78-62d4-4e37-b895-dcef403a0e89">18. Add an IP object to an event</h3>
-<p> </p>
+<p> </p>
 <hr>
-<p> </p>
+<p> </p>
 <p>Adds an IP Object to the MISP event. The following arguments are optional, but at least one must be supplied for the
  command to run successfully: "ip", "dst_port", "src_port", "domain", "hostname", "ip_src", and "ip_dst".</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>misp-add-ip-object</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -4278,11 +4278,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 748px;">
 <thead>
 <tr>
@@ -4424,15 +4424,15 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<p> </p>
-<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!misp-add-ip-object event_id="743" ip="8.8.8.8,4.4.4.4" dst_port="8080" domain="google.com" first_seen="2018-05-05" text="test dns"</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "MISP.Event": {
         "Object": {
@@ -4551,7 +4551,7 @@
     }
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
-<p> </p>
+<p> </p>
 <p>Object has been added to MISP event ID 743</p>

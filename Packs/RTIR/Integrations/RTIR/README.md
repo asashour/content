@@ -1,5 +1,5 @@
 <!-- HTML_DOC -->
-<p>Use the Request Tracker for Incident Response (RTIR) integration to manage tickets and incidents.</p>
+<p>Use the Request Tracker for Incident Response (RTIR) integration to manage tickets and incidents.</p>
 <p>This integration was integrated and tested with RTIR v4.4.2, using the SDK python-rtir v1.0.11.</p>
 <h2>Use Cases</h2>
 <ul>
@@ -11,26 +11,26 @@
 </ul>
 <h2>Known Limitations</h2>
 <ul>
-<li>This integration does not support the lifecycle <code>countermeasures</code>.</li>
+<li>This integration does not support the lifecycle <code>countermeasures</code>.</li>
 <li>Custom fields cannot be created through this integration, but custom fields created on RTIR can be filled when creating a new ticket.</li>
 </ul>
 <h2>Configure RTIR on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for RTIR.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: A textual name for the integration instance.</li>
 <li>
-<strong>Server URL</strong> (for example: https://192.168.0.1)</li>
+<strong>Server URL</strong> (for example: https://192.168.0.1)</li>
 <li><strong>Username</strong></li>
 <li><strong>Password</strong></li>
 <li><strong>Token</strong></li>
 <li><strong>Certificate</strong></li>
 <li><strong>Private Key</strong></li>
 <li>
-<strong>Trust any certificate </strong>(not secure)</li>
+<strong>Trust any certificate </strong>(not secure)</li>
 <li><strong>Use system proxy settings</strong></li>
 <li><strong>Use system proxy settings</strong></li>
 <li><strong>Fetch incidents</strong></li>
@@ -40,7 +40,7 @@
 <li><strong>Referer request header</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and token.</li>
+<li>Click <strong>Test</strong> to validate the URLs and token.</li>
 </ol>
 <hr>
 <h2>Fetched Incidents Data</h2>
@@ -143,7 +143,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -181,7 +181,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!rtir-create-ticket subject=NewTicket queue="Incident Reports" priority=70 requestor=root@localhost customfields="IP=8.8.8.8,How Reported=Email"</pre>
 <h5>Raw Output</h5>
@@ -275,7 +275,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -337,7 +337,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!rtir-search-ticket queue=General created-after=2018-07-10 priority-greater-than=10 status=new</pre>
 <pre>[
@@ -403,7 +403,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <tbody>
@@ -421,7 +421,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!rtir-resolve-ticket ticket-id=121</pre>
 <h5>Raw Output</h5>
@@ -504,7 +504,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -538,7 +538,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!rtir-edit-ticket ticket-id=115 final-priority=100 status=open subject=NewTicketSubject</pre>
 <h5>Raw Output</h5>
@@ -574,7 +574,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -608,7 +608,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!rtir-ticket-history ticket-id=1</pre>
 <h5>Raw Output</h5>
@@ -668,7 +668,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -734,7 +734,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!rtir-get-ticket ticket-id=1</pre>
 <h5>Raw Output</h5>
@@ -810,7 +810,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <tbody>
@@ -844,7 +844,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!rtir-ticket-attachments ticket-id=41</pre>
 <h5>Raw Output</h5>
@@ -913,9 +913,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p>There is no context output for this command. </p>
+<p>There is no context output for this command. </p>
 <h5>Command Example</h5>
 <pre>!rtir-add-comment text=CommentText ticket-id=113 attachment=1336@cc6f4232-d87e-496e-82b5-6bbeab422243</pre>
 <h5>Raw Output</h5>
@@ -951,9 +951,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p>There is no context output for this command. </p>
+<p>There is no context output for this command. </p>
 <h5>Command Example</h5>
 <pre>!rtir-add-reply text=replyText ticket-id=113</pre>
 <h5>Raw Output</h5>

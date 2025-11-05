@@ -1,5 +1,5 @@
 <!-- HTML_DOC -->
-<h2> </h2>
+<h2> </h2>
 <p>The Secureworks CTP Ticketing system is used to respond to security changes, requests, security incidents, network problems, and other issues reported by external and<br> internal end-users.</p>
 <p>In Cortex XSOAR, the integration provides access to the Secureworks CTP ticketing system and enables managing tickets, which includes viewing, editing, creating and closing operations, in accordance with the Secureworks Ticketing API guide.</p>
 <h2>Use cases</h2>
@@ -14,9 +14,9 @@
 </ul>
 <h2>Configure Dell Secureworks on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Dell Secureworks.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -33,14 +33,14 @@
 <li><strong>Whether to get attachments for the fetched tickets</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Fetched Incidents Data</h2>
-<p>The integration fetches newly created tickets. Tickets that are fetched for the first time are marked using a designated custom field - <code>customerMiscellaneous4</code> which will be set with the value <code>MARKED</code>, and at the next time tickets are fetched, the designated field will be checked for the <code>MARKED</code> value. Tickets which were marked will be excluded and will not be fetched again, even if they are updated. Tickets of type <code>Health</code> will not be retrieved - tickets with <code>eventSource</code> of value <code>CTP_HEALTH</code> and with <code>categorizationClass</code> of value <code>Health</code> This can be further filtered by configuring the instance parameters <code>ticketType</code>, <code>groupingType</code>, <code>status</code> and <code>worklogs</code>, as seen above.</p>
+<p>The integration fetches newly created tickets. Tickets that are fetched for the first time are marked using a designated custom field - <code>customerMiscellaneous4</code> which will be set with the value <code>MARKED</code>, and at the next time tickets are fetched, the designated field will be checked for the <code>MARKED</code> value. Tickets which were marked will be excluded and will not be fetched again, even if they are updated. Tickets of type <code>Health</code> will not be retrieved - tickets with <code>eventSource</code> of value <code>CTP_HEALTH</code> and with <code>categorizationClass</code> of value <code>Health</code> This can be further filtered by configuring the instance parameters <code>ticketType</code>, <code>groupingType</code>, <code>status</code> and <code>worklogs</code>, as seen above.</p>
 <p>A maximum amount of 10 ticket updates can be fetched in each interval (sorted in ascending order of ticket update time in the past 24 hours).</p>
 <h2>Commands</h2>
 <hr>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_17023983171541591852162">Create a ticket: secure-works-create-ticket</a></li>
 <li><a href="#h_9085029801081541591856856">Update a ticket: secure-works-update-ticket</a></li>
@@ -220,7 +220,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -243,7 +243,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!secure-works-create-ticket clientRef=https://prov.core.ctp.secureworks.net/prov/clients/1234567 clientLocationRef=https://prov.core.ctp.secureworks.net/prov/client-locations/654321 requestType="API support" title="test create" detail="testing" pocContactRef=https://prov.core.ctp.secureworks.net/prov/contacts/9876543</pre>
 <h5>Context Example</h5>
@@ -323,7 +323,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -346,7 +346,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!secure-works-update-ticket id=IN29959685 customerMiscellaneous1=abc</pre>
 <h5>Context Example</h5>
@@ -393,7 +393,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -416,7 +416,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!secure-works-close-ticket closeCode="Work Completed" id=IN29932241</pre>
 <h5>Context Example</h5>
@@ -458,7 +458,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -481,14 +481,14 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!secure-works-add-worklogs-ticket content="worklog" id="SR11525106"</pre>
 <h5>Human Readable Output</h5>
 <p><a href="../../doc_files/40653720-a9dd4e52-6344-11e8-8911-1988d74f4eb4.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/40653720-a9dd4e52-6344-11e8-8911-1988d74f4eb4.png" alt="image"></a></p>
 <h3 id="h_2886968124941541591878149">5. Get ticket details</h3>
 <hr>
-<p>Returns the details of a specific ticket, by  ticket ID.</p>
+<p>Returns the details of a specific ticket, by  ticket ID.</p>
 <h5>Base Command</h5>
 <p><code>secure-works-get-ticket</code></p>
 <h5>Input</h5>
@@ -519,7 +519,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -772,7 +772,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "File": [
@@ -1000,7 +1000,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1020,7 +1020,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!secure-works-assign-ticket id="SR11525106" worklog="test"</pre>
 <h5>Human Readable Output</h5>
@@ -1067,7 +1067,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1239,7 +1239,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!secure-works-get-tickets-updates acknowledge="false</pre>
 <h5>Context Example</h5>
@@ -1485,7 +1485,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1508,7 +1508,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!secure-works-get-close-codes id="IN28468487"</pre>
 <h5>Context Example</h5>
@@ -1564,7 +1564,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1580,7 +1580,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!secure-works-get-tickets-ids</pre>
 <h5>Context Example</h5>
@@ -1617,7 +1617,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1635,7 +1635,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "SecureWorks": {

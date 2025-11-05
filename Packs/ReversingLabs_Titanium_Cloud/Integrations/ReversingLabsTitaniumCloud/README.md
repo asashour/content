@@ -90,12 +90,12 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Human Readable Output (extended = false)</h4>
 <p><img src="../../doc_files/integration-ReversingLabs_Titanium_Cloud_mceclip0.png"></p>
 <h4>Human Readable Output (extended = true)</h4>
 <p><img src="../../doc_files/integration-ReversingLabs_Titanium_Cloud_mceclip1.png"></p>
-<h4> </h4>
+<h4> </h4>
 <h4>Context Output</h4>
 <table width="624">
 <tbody>
@@ -181,7 +181,7 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Raw Output</h4>
 <section class="results">
 <div class="results">
@@ -206,7 +206,7 @@
 <div class="col-lg-10 col-lg-offset-1">
 <div class="bottom collapseable">
 <div class="jsonholder ui-resizable">
-<div class="json" tabindex="-1"> </div>
+<div class="json" tabindex="-1"> </div>
 <div class="json" tabindex="-1">
 <section class="results">
 <div class="results">
@@ -232,7 +232,7 @@
 <div class="bottom collapseable">
 <div class="jsonholder ui-resizable">
 <div class="json" tabindex="-1">
-<span id="s-3" class="sBrace structure-1">{  </span><br>   <span id="s-4" class="sObjectK">"malware_presence"</span><span id="s-5" class="sColon">:</span><span id="s-6" class="sBrace structure-2">{  </span><br>      <span id="s-7" class="sObjectK">"first_seen"</span><span id="s-8" class="sColon">:</span><span id="s-9" class="sObjectV">"2018-05-28T03:15:44"</span><span id="s-10" class="sComma">,</span><br>      <span id="s-11" class="sObjectK">"last_seen"</span><span id="s-12" class="sColon">:</span><span id="s-13" class="sObjectV">"2018-05-28T03:19:00"</span><span id="s-14" class="sComma">,</span><br>      <span id="s-15" class="sObjectK">"query_hash"</span><span id="s-16" class="sColon">:</span><span id="s-17" class="sBrace structure-3">{  </span><br>         <span id="s-18" class="sObjectK"><span class="error">sha1</span></span><span id="s-19" class="sColon">:</span><span id="s-20" class="sObjectV"><span class="error">c4ab31a0e6bee10933367e74b8af630daed5bd5e</span></span><br>      <span id="s-21" class="sBrace structure-3">}</span><span id="s-22" class="sComma">,</span><br>      <span id="s-23" class="sObjectK">"scanner_count"</span><span id="s-24" class="sColon">:</span><span id="s-25" class="sObjectV">45</span><span id="s-26" class="sComma">,</span><br>      <span id="s-27" class="sObjectK">"scanner_match"</span><span id="s-28" class="sColon">:</span><span id="s-29" class="sObjectV">2</span><span id="s-30" class="sComma">,</span><br>      <span id="s-31" class="sObjectK">"scanner_percent"</span><span id="s-32" class="sColon">:</span><span id="s-33" class="sObjectV">4.44444465637207</span><span id="s-34" class="sComma">,</span><br>      <span id="s-35" class="sObjectK">"status"</span><span id="s-36" class="sColon">:</span><span id="s-37" class="sObjectV">"KNOWN"</span><span id="s-38" class="sComma">,</span><br>      <span id="s-39" class="sObjectK">"threat_level"</span><span id="s-40" class="sColon">:</span><span id="s-41" class="sObjectV">0</span><span id="s-42" class="sComma">,</span><br>      <span id="s-43" class="sObjectK">"trust_factor"</span><span id="s-44" class="sColon">:</span><span id="s-45" class="sObjectV">5</span><span id="s-46" class="sComma"><span class="error">,</span></span><br><br>   <span id="s-47" class="sBrace structure-2"><span class="error">}</span></span><br><span id="s-48" class="sBrace structure-1">}</span>
+<span id="s-3" class="sBrace structure-1">{  </span><br>   <span id="s-4" class="sObjectK">"malware_presence"</span><span id="s-5" class="sColon">:</span><span id="s-6" class="sBrace structure-2">{  </span><br>      <span id="s-7" class="sObjectK">"first_seen"</span><span id="s-8" class="sColon">:</span><span id="s-9" class="sObjectV">"2018-05-28T03:15:44"</span><span id="s-10" class="sComma">,</span><br>      <span id="s-11" class="sObjectK">"last_seen"</span><span id="s-12" class="sColon">:</span><span id="s-13" class="sObjectV">"2018-05-28T03:19:00"</span><span id="s-14" class="sComma">,</span><br>      <span id="s-15" class="sObjectK">"query_hash"</span><span id="s-16" class="sColon">:</span><span id="s-17" class="sBrace structure-3">{  </span><br>         <span id="s-18" class="sObjectK"><span class="error">sha1</span></span><span id="s-19" class="sColon">:</span><span id="s-20" class="sObjectV"><span class="error">c4ab31a0e6bee10933367e74b8af630daed5bd5e</span></span><br>      <span id="s-21" class="sBrace structure-3">}</span><span id="s-22" class="sComma">,</span><br>      <span id="s-23" class="sObjectK">"scanner_count"</span><span id="s-24" class="sColon">:</span><span id="s-25" class="sObjectV">45</span><span id="s-26" class="sComma">,</span><br>      <span id="s-27" class="sObjectK">"scanner_match"</span><span id="s-28" class="sColon">:</span><span id="s-29" class="sObjectV">2</span><span id="s-30" class="sComma">,</span><br>      <span id="s-31" class="sObjectK">"scanner_percent"</span><span id="s-32" class="sColon">:</span><span id="s-33" class="sObjectV">4.44444465637207</span><span id="s-34" class="sComma">,</span><br>      <span id="s-35" class="sObjectK">"status"</span><span id="s-36" class="sColon">:</span><span id="s-37" class="sObjectV">"KNOWN"</span><span id="s-38" class="sComma">,</span><br>      <span id="s-39" class="sObjectK">"threat_level"</span><span id="s-40" class="sColon">:</span><span id="s-41" class="sObjectV">0</span><span id="s-42" class="sComma">,</span><br>      <span id="s-43" class="sObjectK">"trust_factor"</span><span id="s-44" class="sColon">:</span><span id="s-45" class="sObjectV">5</span><span id="s-46" class="sComma"><span class="error">,</span></span><br><br>   <span id="s-47" class="sBrace structure-2"><span class="error">}</span></span><br><span id="s-48" class="sBrace structure-1">}</span>
 </div>
 </div>
 </div>

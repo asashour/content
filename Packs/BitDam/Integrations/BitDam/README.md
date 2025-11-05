@@ -9,9 +9,9 @@
 <h2>Configure BitDam on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for BitDam.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -21,7 +21,7 @@
 <li><strong>Use proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
@@ -61,7 +61,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -79,7 +79,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!bitdam-upload-file entryId=499@16</pre>
 <h5>Context Example</h5>
@@ -103,7 +103,7 @@
 <tbody>
 <tr>
 <td style="width: 143px;">idValue</td>
-<td style="width: 488px;">The value of the file's unique identifier. Example: the file SHA-1.</td>
+<td style="width: 488px;">The value of the file's unique identifier. Example: the file SHA-1.</td>
 <td style="width: 77px;">Required</td>
 </tr>
 <tr>
@@ -113,7 +113,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -176,7 +176,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!bitdam-get-verdict idValue=68f009dc92a405d1015026e8e30e6d1598047124</pre>
 <h5>Context Example</h5>

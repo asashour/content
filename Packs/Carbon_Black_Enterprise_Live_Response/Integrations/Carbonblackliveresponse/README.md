@@ -17,11 +17,11 @@
 <li>Carbon Black Live Response - Download file</li>
 </ul>
 <h2>Prerequisites</h2>
-<p>This integration can be used on either VMware Carbon Black EDR (formerly known as Carbon Black Response) or VMware Carbon Black Endpoint Standard (formerly known as Carbon Black Defense)<strong>.</strong></p>
+<p>This integration can be used on either VMware Carbon Black EDR (formerly known as Carbon Black Response) or VMware Carbon Black Endpoint Standard (formerly known as Carbon Black Defense)<strong>.</strong></p>
 <h3>Carbon Black Live Response</h3>
 <p>Enable the Live Response API and get an API key. Live Response is disabled by default. If you attempt to use the Live Response integration before enabling it you receive a code 412 error message.</p>
 <ol>
-<li>In the <code>/etc/cb/cb.conf</code> file, set <em>CbLREnabled=True,</em> to enable Live Response in your Carbon Black Response server.</li>
+<li>In the <code>/etc/cb/cb.conf</code> file, set <em>CbLREnabled=True,</em> to enable Live Response in your Carbon Black Response server.</li>
 <li>Restart the Carbon Black Enterprise services to activate the changes.</li>
 </ol>
 <h3>Get an API key</h3>
@@ -29,77 +29,77 @@
 <p>If the API Token is missing or compromised, you can reset the API key to generate a new token and revoke any previous API keys issued to a user.</p>
 <ol>
 <li>Log in to the Carbon Black console.</li>
-<li>Click the username in the upper right and select <strong>Profile info</strong>.</li>
-<li>Click <strong>API Token</strong> on the left hand side to reveal your API token. If there is no API token displayed, click <strong>Reset</strong> to create a new one.</li>
+<li>Click the username in the upper right and select <strong>Profile info</strong>.</li>
+<li>Click <strong>API Token</strong> on the left hand side to reveal your API token. If there is no API token displayed, click <strong>Reset</strong> to create a new one.</li>
 </ol>
 <h3>VMware Carbon Black Endpoint Standard</h3>
-<p>Retrieve an apiKey and connectorId from the Carbon Black environment. </p>
+<p>Retrieve an apiKey and connectorId from the Carbon Black environment. </p>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Connector.</strong>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Connector.</strong>
 </li>
 <li>Set up a VMware API Connector. This gives you access to the apiKey and connectorId<strong>.</strong>
 </li>
 </ol>
 <h2>Configure VMware Carbon Black EDR (Live Response API) on Cortex XSOAR</h2>
-<p>You can set up the integration to work with either VMware Carbon Black EDR or VMware Carbon Black Endpoint Standard<strong>.</strong></p>
+<p>You can set up the integration to work with either VMware Carbon Black EDR or VMware Carbon Black Endpoint Standard<strong>.</strong></p>
 <p>Set the required fields to suit your instance ONLY.</p>
 <h3>To set up the integration to work with VMware Carbon Black EDR:</h3>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for carbonblackliveresponse.</li>
-<li>Click _<strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click _<strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li>
 <strong>Server URL</strong>: The hostname or IP address and port of the VMware Carbon Black EDR server used.</li>
 <li>
-<strong>API Token (CB Response)</strong>: The VMware Carbon Black EDR API token.</li>
+<strong>API Token (CB Response)</strong>: The VMware Carbon Black EDR API token.</li>
 </ul>
 </li>
 </ol>
 <ol start="4">
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h3>To set up the integration to work with VMware Carbon Black Endpoint Standard:</h3>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for carbonblackliveresponse.</li>
-<li>Click _<strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click _<strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li>
 <strong>Server URL</strong>: The hostname or IP address and port of the VMware Carbon Black Endpoint Standard server used.</li>
 <li>
-<strong>API Token (CB Defense)</strong>: The VMware Carbon Black Endpoint Standard API token.</li>
+<strong>API Token (CB Defense)</strong>: The VMware Carbon Black Endpoint Standard API token.</li>
 <li>
 <strong>Connector ID (CB Defense)</strong>: The VMware Carbon Black Endpoint Standard connector ID.</li>
 </ul>
 </li>
 </ol>
 <ol start="4">
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
-<p> </p>
+<p> </p>
 <h2>Using Live Response Integration</h2>
-<p>Establish a session with the sensor, to enable commands to be sent to an endpoint.</p>
+<p>Establish a session with the sensor, to enable commands to be sent to an endpoint.</p>
 <p>A sensor with an active session will keep an open connection to the Carbon Black server for as long as the session is active. Sessions are kept for a timeout period, and then recycled.</p>
 <p>When executing Live response commands, you can either establish a new session with the sensor or execute commands without session management.</p>
 <h3>Establish a new session with the sensor and execute commands</h3>
 <ul>
-<li>Enables you to execute multiple commands on the endpoint with one continues session. </li>
+<li>Enables you to execute multiple commands on the endpoint with one continues session. </li>
 <li>Faster execution time per command.</li>
 <li>Requires session management.</li>
 </ul>
-<h4>Establish a new session with a specified sensor</h4>
-<p>Create a new session using <code>cb-session-create</code> or <code>cb-session-create-and-wait</code> (for the session data to be returned only once active).<br> In the data returned you can find the session ID. This ID will be used to execute Live Response commands on the sensor and retrieve session information when needed.<br> Only one active session per sensor is allowed at a given time.</p>
-<h4>Execute Live Response commands providing the session ID</h4>
+<h4>Establish a new session with a specified sensor</h4>
+<p>Create a new session using <code>cb-session-create</code> or <code>cb-session-create-and-wait</code> (for the session data to be returned only once active).<br> In the data returned you can find the session ID. This ID will be used to execute Live Response commands on the sensor and retrieve session information when needed.<br> Only one active session per sensor is allowed at a given time.</p>
+<h4>Execute Live Response commands providing the session ID</h4>
 <p>For example, <code>!cb-directory-listing path="c:\" session=1234 wait-timeout=120</code></p>
-<p>Command information will be returned once the command status is <em>active</em> or the <em>wait-timeout</em> has expired (in this case, the command status remains as <em>pending</em>).</p>
+<p>Command information will be returned once the command status is <em>active</em> or the <em>wait-timeout</em> has expired (in this case, the command status remains as <em>pending</em>).</p>
 <p>In the case of timeout, you may inquire command status and retrieve the command data using <code>cb-command-info</code>.</p>
-<p>You may run multiple Live Response commands on one running session, but note that each session has a timeout. This is the timeout that a sensor should wait between commands. If no command is issued over this timeout the sensor will quit.<br> <strong>To avoid session timeout:</strong><br> - Set a longer timeout when creating a new session.<br> - Run the <a href="#h_44260355833921541321220783"><code>cb-keepalive</code></a> command to reset session timeout.</p>
-<p><strong>Close the session</strong> using the <a href="#h_63487902757971541332115887"><code>cb-session-close</code></a> command.</p>
+<p>You may run multiple Live Response commands on one running session, but note that each session has a timeout. This is the timeout that a sensor should wait between commands. If no command is issued over this timeout the sensor will quit.<br> <strong>To avoid session timeout:</strong><br> - Set a longer timeout when creating a new session.<br> - Run the <a href="#h_44260355833921541321220783"><code>cb-keepalive</code></a> command to reset session timeout.</p>
+<p><strong>Close the session</strong> using the <a href="#h_63487902757971541332115887"><code>cb-session-close</code></a> command.</p>
 <h3>Execute commands without session management</h3>
 <ul>
 <li>Session management is automated.</li>
@@ -107,7 +107,7 @@
 </ul>
 <ol>
 <li>
-<strong>Execute Live Response commands</strong> providing the sensor ID, e.g. !cb-directory-listing path="c:\" sensor=1 wait-timeout=120<br> This will automatically establish a new session with the endpoint, execute the command on the sensor and finally close the session.<br> Command information will be returned once the command status is <em>active</em> or the <code>wait-timeout</code> has expired (in this case, the command status remains <em>pending</em>).<br> In the case of timeout, you may inquire command status and retrieve the command data using <code>cb-command-info</code>.</li>
+<strong>Execute Live Response commands</strong> providing the sensor ID, e.g. !cb-directory-listing path="c:\" sensor=1 wait-timeout=120<br> This will automatically establish a new session with the endpoint, execute the command on the sensor and finally close the session.<br> Command information will be returned once the command status is <em>active</em> or the <code>wait-timeout</code> has expired (in this case, the command status remains <em>pending</em>).<br> In the case of timeout, you may inquire command status and retrieve the command data using <code>cb-command-info</code>.</li>
 </ol>
 <h2>Known Limitations</h2>
 <p><strong>Session Limitations</strong><br> Only one session per sensor is allowed at a given time. An error will occur when trying to open a new session for a sensor with existing active session.</p>
@@ -168,7 +168,7 @@
 </tr>
 </tbody>
 </table>
-<h5>  </h5>
+<h5>  </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -215,9 +215,9 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
 <tr>
@@ -252,7 +252,7 @@
 </tr>
 <tr>
 <td>CbLiveResponse.Commands.OperandObject</td>
-<td> Object argument for the CbLive command.For example, for <em>directory list</em> this is the <code>dir</code> path.<a href="https://github.com/carbonblack/cbapi/tree/master/sensor_apis#command-objects">Click here</a> for more information about the command objects. </td>
+<td> Object argument for the CbLive command.For example, for <em>directory list</em> this is the <code>dir</code> path.<a href="https://github.com/carbonblack/cbapi/tree/master/sensor_apis#command-objects">Click here</a> for more information about the command objects. </td>
 </tr>
 <tr>
 <td style="width: 381px;">CbLiveResponse.Commands.CreateTime</td>
@@ -278,12 +278,12 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-command-cancel command=1 session=348</pre>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
-<h5> </h5>
+<h5> </h5>
 <h3 id="h_7266081226381541320863194">3. Display information for a command</h3>
 <hr>
 <p>Displays the information of the specified command.</p>
@@ -311,7 +311,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -375,14 +375,14 @@
 <td>complete</td>
 <td>1540228071.098885</td>
 <td>1540228071.195328</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>WinHresult</td>
 <td>0</td>
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>CB Response - Processes</h3>
 <table border="2">
 <thead>
@@ -404,7 +404,7 @@
 <td>1535357799</td>
 <td>00000011-0000-0004-01d4-3dde478174d0</td>
 <td>c:\windows\system32\ntoskrnl.exe</td>
-<td> </td>
+<td> </td>
 <td>s-1-5-18</td>
 <td>NT AUTHORITY\SYSTEM</td>
 <td>0</td>
@@ -412,7 +412,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_86986130412521541321056425">4. Delete a file</h3>
 <hr>
 <p>Deletes the specified file from the Carbon Black server.</p>
@@ -440,7 +440,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -462,7 +462,7 @@
 <td>CbLiveResponse.Files.CbFileID</td>
 <td>
 <p>The ID of the file within the Cb Session Storage.</p>
-<p> - use with <code>cb-file-get</code></p>
+<p> - use with <code>cb-file-get</code></p>
 </td>
 </tr>
 <tr>
@@ -475,14 +475,14 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
-<h5>Human Readable Output </h5>
+<h5>Human Readable Output </h5>
 <h3 id="h_84104270518651541321162601">5. Download a file</h3>
 <hr>
 <p>Downloads the specified file from the specified session from the Carbon Black server.</p>
-<p>Before executing this command, push the file to the Carbon Black endpoint. use command 7-hyperlink, and the <em>name=get-file</em> argument to do this.</p>
+<p>Before executing this command, push the file to the Carbon Black endpoint. use command 7-hyperlink, and the <em>name=get-file</em> argument to do this.</p>
 <p>Use cb-command-create with name=get-file to push the file from a path on the endpoint to the Carbon Black server before executing cb-file-get.</p>
 <h5>Base Command</h5>
 <p><code>cb-file-get</code></p>
@@ -508,13 +508,13 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
-<h5> </h5>
+<h5> </h5>
 <h3 id="h_98933204721751541321179584">6. Get a file's metadata</h3>
 <hr>
 <p>Returns information about the specified file in a specified session.</p>
@@ -542,7 +542,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -577,7 +577,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -609,7 +609,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -644,7 +644,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -670,7 +670,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -698,7 +698,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -808,7 +808,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -835,7 +835,7 @@
 </tr>
 <tr>
 <td>CbLiveResponse.Files.Status</td>
-<td>File status (<em>0</em> means there is no error)</td>
+<td>File status (<em>0</em> means there is no error)</td>
 </tr>
 <tr>
 <td>CbLiveResponse.Files.Delete</td>
@@ -843,12 +843,12 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-list-files session=3951</pre>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
-<h5> </h5>
+<h5> </h5>
 <h3 id="h_32320574151981541332064168">11. List Carbon Black sessions</h3>
 <hr>
 <p>Returns a list of the Carbon Black sessions.</p>
@@ -885,7 +885,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -921,7 +921,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-list-sessions status=timeout</pre>
 <h5>Context Example</h5>
@@ -977,7 +977,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1013,7 +1013,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-session-close session=3951</pre>
 <h5>Context Example</h5>
@@ -1079,7 +1079,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1115,7 +1115,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-session-create sensor=13</pre>
 <h5>Context Example</h5>
@@ -1170,7 +1170,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1206,7 +1206,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-session-create-and-wait sensor=17</pre>
 <h5>Context Example</h5>
@@ -1266,7 +1266,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_88417855675911541332795275">15. Get information about a session</h3>
 <hr>
 <p>Displays information about the specified session.</p>
@@ -1289,7 +1289,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1325,7 +1325,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-session-info session=3997</pre>
 <h5>Context Example</h5>
@@ -1400,7 +1400,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1441,7 +1441,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-process-kill pid=972 sensor=17</pre>
 <h5>Context Example</h5>
@@ -1493,13 +1493,13 @@
 <td>1540219865.160948</td>
 <td>1540219865.188614</td>
 <td>972</td>
-<td> </td>
+<td> </td>
 <td>WinHresult</td>
 <td>0</td>
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_85680905287911541333134540">17. List directories</h3>
 <hr>
 <p>Returns a list of directories on the endpoint.</p>
@@ -1542,7 +1542,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1575,7 +1575,7 @@
 </tr>
 <tr>
 <td>CbLiveResponse.Commands.CommandCompletionTime</td>
-<td>The time the command was completed (<em>0</em> if not complete)</td>
+<td>The time the command was completed (<em>0</em> if not complete)</td>
 </tr>
 <tr>
 <td>CbLiveResponse.Commands.OperandObject</td>
@@ -1607,7 +1607,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-directory-listing path="c:\Users\All Users\Desktop\" sensor=17</pre>
 <h5>Context Example</h5>
@@ -1713,11 +1713,11 @@
 <td>c:\Users\All Users\Desktop|</td>
 <td>WinHresult</td>
 <td>0</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>CB Response - Directory Listing</h3>
 <table border="2">
 <thead>
@@ -1739,7 +1739,7 @@
 <td>1534297982</td>
 <td>0</td>
 <td>.</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>READONLY,HIDDEN,DIRECTORY</td>
@@ -1748,7 +1748,7 @@
 <td>1534297982</td>
 <td>0</td>
 <td>..</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>HIDDEN,SYSTEM,ARCHIVE</td>
@@ -1757,7 +1757,7 @@
 <td>1377185877</td>
 <td>174</td>
 <td>desktop.ini</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>ARCHIVE</td>
@@ -1770,7 +1770,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_547321474108831541333344651">18. Run an executable on an endpoint</h3>
 <hr>
 <p>Runs the executable on an endpoint.</p>
@@ -1828,7 +1828,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1877,7 +1877,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -1928,7 +1928,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1989,7 +1989,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-memdump path="c:\Users\All Users\Desktop" sensor=17</pre>
 <h5>Context Example</h5>
@@ -2071,7 +2071,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -2131,11 +2131,11 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-command-create session=337 name="process-list"</pre>
-<pre>!cb-command-create session=337 name="directory-list" object="c:\Users\" <strong>(path)</strong></pre>
-<pre>!cb-command-create session=337 name=kill object=1 <strong>(pid)</strong></pre>
+<pre>!cb-command-create session=337 name="directory-list" object="c:\Users\" <strong>(path)</strong></pre>
+<pre>!cb-command-create session=337 name=kill object=1 <strong>(pid)</strong></pre>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
 <h3 id="h_688812215129761541333716647">21. Create a Live Response command and wait</h3>
@@ -2220,13 +2220,13 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
 <pre>!cb-command-create-and-wait session=337 name="process-list"</pre>
-<pre>!cb-command-create-and-wait session=337 name="directory-list" object="c:\Users\" <strong>(path)</strong></pre>
-<pre>!cb-command-create-and-wait session=337 name=kill object=1 <strong>(pid)</strong></pre>
+<pre>!cb-command-create-and-wait session=337 name="directory-list" object="c:\Users\" <strong>(path)</strong></pre>
+<pre>!cb-command-create-and-wait session=337 name=kill object=1 <strong>(pid)</strong></pre>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
 <h3 id="h_358153233135701541333863539">22. Terminate a process</h3>
@@ -2261,7 +2261,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -2309,7 +2309,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -2350,7 +2350,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-file-delete-from-endpoint sensor="17" path="c:\Users\All Users\Desktop\mooncake.jpg" wait-timeout="20"</pre>
 <h5>Context Example</h5>
@@ -2402,13 +2402,13 @@
 <td>1540224791.197925</td>
 <td>1540224791.225669</td>
 <td>c:\Users\All Users\Desktop\mooncake.jpg</td>
-<td> </td>
+<td> </td>
 <td>WinHresult</td>
 <td>2147942402</td>
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_275333432150541541334039951">24. Enumerate registry values</h3>
 <hr>
 <p>Enumerates the registry values.</p>
@@ -2451,7 +2451,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -2508,7 +2508,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -2554,7 +2554,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -2602,7 +2602,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -2648,7 +2648,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -2689,7 +2689,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -2735,7 +2735,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -2776,7 +2776,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -2822,7 +2822,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -2863,7 +2863,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -2924,7 +2924,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -2965,7 +2965,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -3006,7 +3006,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -3066,7 +3066,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-process-list sensor=1</pre>
 <h5>Context Example</h5>
@@ -3133,14 +3133,14 @@
 <td>complete</td>
 <td>1540219085.939409</td>
 <td>1540219086.030599</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>WinHresult</td>
 <td>0</td>
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>CB Response - Processes</h3>
 <table border="2">
 <thead>
@@ -3162,7 +3162,7 @@
 <td>1535357799</td>
 <td>00000011-0000-0004-01d4-3dde478174d0</td>
 <td>c:\windows\system32\ntoskrnl.exe</td>
-<td> </td>
+<td> </td>
 <td>s-1-5-18</td>
 <td>NT AUTHORITY\SYSTEM</td>
 <td>0</td>
@@ -3170,7 +3170,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_990945715194681541334532882">31. Get a file from an endpoint</h3>
 <hr>
 <p>Retrieves a file from a path on the endpoint.</p>
@@ -3208,7 +3208,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -3284,7 +3284,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cb-get-file-from-endpoint path="c:\Users\All Users\Desktop\mooncake.jpg" sensor=17</pre>
 <h5>Context Example</h5>
@@ -3365,7 +3365,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -3397,7 +3397,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p>!cb-push-file-to-endpoint entry-id=84@583490 path="c:\Users\All Users\Desktop" sensor=17</p>
 <h5>Context Example</h5>
@@ -3469,13 +3469,13 @@
 <td>1540224253.915233</td>
 <td>1540224253.942851</td>
 <td>c:\Users\All Users\Desktop</td>
-<td> </td>
+<td> </td>
 <td>WinHresult</td>
 <td>2147942405</td>
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>CB Response - File Info</h3>
 <table border="2">
 <thead>

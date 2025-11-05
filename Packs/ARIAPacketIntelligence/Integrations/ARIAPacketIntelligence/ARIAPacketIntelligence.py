@@ -1844,7 +1844,7 @@ class ARIA:
         """Adds a rule that blocks packets destined for a specific IP address or range of IP addresses.
 
         Args:
-            target_ip: The IP address and mask of the destination IP address(es), in the format <IP_address>/<mask>.
+            target_ip: The IP address and mask of the destination IP address(es), in the format <IP_address>/<mask>.
                 If the mask is omitted, a value of 32 is used.
             rule_name: The name of the rule to create.
             rcs: Remediation Configuration String.
@@ -1892,7 +1892,7 @@ class ARIA:
             Packets are tagged with the VID specified in the command.
 
         Args:
-            target_ip: The IP address and mask of the destination IP address(es), in the format <IP_address>/<mask>.
+            target_ip: The IP address and mask of the destination IP address(es), in the format <IP_address>/<mask>.
                 If the mask is omitted, a value of 32 is used.
             vlan_id: The VLAN ID your network switch uses to forward packets to the Packet Recorder.
             rule_name: The name of the rule to create.
@@ -1968,7 +1968,7 @@ class ARIA:
             a specific IP address or range of IP addresses is detected.
 
         Args:
-            target_ip: The IP address and mask of the destination IP address(es), in the format <IP_address>/<mask>.
+            target_ip: The IP address and mask of the destination IP address(es), in the format <IP_address>/<mask>.
                 If the mask is omitted, a value of 32 is used.
             rule_name: The name of the rule to create.
             transport_type: The type of notification to generate. Valid values are: email, syslog.
@@ -2010,7 +2010,7 @@ class ARIA:
         """Adds a rule that blocks packets originating from a specific IP address or range of IP addresses.
 
         Args:
-            src_ip: The IP address and mask of the source IP address(es), in the format <IP_address>/<mask>.
+            src_ip: The IP address and mask of the source IP address(es), in the format <IP_address>/<mask>.
                 If the mask is omitted, a value of 32 is used.
             rule_name: The name of the rule to create.
             rcs: Remediation Configuration String.
@@ -2052,13 +2052,13 @@ class ARIA:
         trigger_value: str = None,
         rcs: str = None,
     ) -> dict:
-        """Creates a rule that redirects traffic originating from one or more specific IP addresses
+        """Creates a rule that redirects traffic originating from one or more specific IP addresses
             to the Packet Recorder and generates an alert.
 
             Packets are tagged with the VID specified in the command.
 
         Args:
-            src_ip: The IP address and mask of the source IP address(es), in the format <IP_address>/<mask>.
+            src_ip: The IP address and mask of the source IP address(es), in the format <IP_address>/<mask>.
                 If the mask is omitted, a value of 32 is used.
             vlan_id: The VLAN ID your network switch uses to forward packets to the Packet Recorder.
             rule_name: The name of the rule to create.
@@ -2130,11 +2130,11 @@ class ARIA:
         trigger_value: str,
         rcs: str = None,
     ) -> dict:
-        """Adds a rule that generates an alert when traffic originating from a specific IP address
+        """Adds a rule that generates an alert when traffic originating from a specific IP address
             or range of IP addresses is detected.
 
         Args:
-            src_ip: The IP address and mask of the source IP address(es), in the format <IP_address>/<mask>.
+            src_ip: The IP address and mask of the source IP address(es), in the format <IP_address>/<mask>.
                 If the mask is omitted, a value of 32 is used.
             rule_name: The name of the rule to create.
             transport_type: The type of notification to generate. Valid values are: email, syslog.

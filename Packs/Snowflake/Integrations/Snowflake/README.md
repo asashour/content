@@ -8,9 +8,9 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Snowflake.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -26,14 +26,14 @@
 <li><strong>Trust server certificate (insecure)</strong></li>
 <li><strong>Fetch incidents</strong></li>
 <li><strong>Fetch query to retrieve new incidents. This field is mandatory when ‘Fetches incidents’ is set to true.</strong></li>
-<li><strong>First fetch timestamp ( <time>, e.g., 12 hours, 7 days)</time></strong></li>
+<li><strong>First fetch timestamp ( <time>, e.g., 12 hours, 7 days)</time></strong></li>
 <li><strong>The name of the field/column that contains the datetime object or timestamp for the data being fetched (case sensitive). This field is mandatory when ‘Fetches incidents’ is set to true.</strong></li>
 <li><strong>The name of the field/column in the fetched data from which the name for the Cortex XSOAR incident will be assigned (case sensitive)</strong></li>
 <li><strong>The maximum number of rows to be returned by a fetch</strong></li>
 <li><strong>Incident type</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -48,7 +48,7 @@
 <div class="cl-preview-section">
 <ul>
 <li>
-<p><strong>Account</strong><br> The name of the Snowflake account to connect to without the domain name: snowflakecomputing.com. For example, mycompany.snowflakecomputing.com, enter “mycompany”. For more information, see the <a href="https://docs.snowflake.net/manuals/user-guide/python-connector-api.html#label-account-format-info">Snowflake Computing documentation</a>.</p>
+<p><strong>Account</strong><br> The name of the Snowflake account to connect to without the domain name: snowflakecomputing.com. For example, mycompany.snowflakecomputing.com, enter “mycompany”. For more information, see the <a href="https://docs.snowflake.net/manuals/user-guide/python-connector-api.html#label-account-format-info">Snowflake Computing documentation</a>.</p>
 </li>
 <li>
 <p><strong>Authenticator</strong><br> (Optional) Use this parameter to log in to your Snowflake account using Okta. For the ‘Username’ parameter, enter your ‘&lt;okta_login_name&gt;’. For the ‘Password’ parameter, enter your ‘&lt;okta_password&gt;’. The value entered here should be ‘https://&lt;okta_account_name&gt;.okta.com/’ where all the values between the less than and greater than symbols are replaced with the actual information specific to your Okta account.</p>
@@ -56,9 +56,9 @@
 <li>
 <p><strong>Credentials</strong><br> To use Key Pair authentication, follow these instructions:</p>
 <ol>
-<li>Follow steps 1-4 in the instructions detailed in the <a href="https://docs.snowflake.net/manuals/user-guide/python-connector-example.html#using-key-pair-authentication">Snowflake Computing documentation</a>.</li>
-<li>Follow the instructions under the section titled <strong>Configure Cortex XSOAR Credentials</strong> at this <a href="https://xsoar.pan.dev/docs/reference/articles/managing-credentials">link</a>.</li>
-<li>Use the credentials you configured. Refer to the two images at the bottom of the section titled <strong>Configure an External Credentials Vault</strong>.</li>
+<li>Follow steps 1-4 in the instructions detailed in the <a href="https://docs.snowflake.net/manuals/user-guide/python-connector-example.html#using-key-pair-authentication">Snowflake Computing documentation</a>.</li>
+<li>Follow the instructions under the section titled <strong>Configure Cortex XSOAR Credentials</strong> at this <a href="https://xsoar.pan.dev/docs/reference/articles/managing-credentials">link</a>.</li>
+<li>Use the credentials you configured. Refer to the two images at the bottom of the section titled <strong>Configure an External Credentials Vault</strong>.</li>
 </ol>
 </li>
 </ul>
@@ -141,7 +141,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -180,7 +180,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -403,7 +403,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="make-a-dml-change-in-the-database">2. Make a DML change in the database</h3>
 </div>
@@ -460,7 +460,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>

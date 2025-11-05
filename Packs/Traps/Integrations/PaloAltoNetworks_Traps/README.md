@@ -10,16 +10,16 @@
 <p><strong>NOTE</strong>: This procedure requires Super User privileges.</p>
 <ol>
 <li>Access your Traps TMS UI.</li>
-<li>Click the settings button and select <strong>API Keys</strong>.</li>
-<li>To create new API Key click the <strong>Add</strong> button.</li>
-<li>Copy and save the entire text of your API key as you will not be able to access it again, and the Application ID. </li>
+<li>Click the settings button and select <strong>API Keys</strong>.</li>
+<li>To create new API Key click the <strong>Add</strong> button.</li>
+<li>Copy and save the entire text of your API key as you will not be able to access it again, and the Application ID. </li>
 </ol>
-<p> </p>
+<p> </p>
 <h2>Configure Traps on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Traps.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li><strong>Name</strong></li>
 <li><strong>Fetch incidents</strong></li>
@@ -30,7 +30,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the new instance.</li>
+<li>Click <strong>Test</strong> to validate the new instance.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -72,7 +72,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -155,7 +155,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-get-endpoint-by-id endpoint_id="d3339851f18f470182bf2bf98ad5db4b"</pre>
 <h5>Context Example</h5>
@@ -210,7 +210,7 @@
 <td>2019-10-03T09:06:40.000Z</td>
 <td>Administrator</td>
 <td>EC2AMAZ-8IEUJEN</td>
-<td> </td>
+<td> </td>
 <td>server</td>
 <td>10.0.14393</td>
 <td>windows</td>
@@ -250,7 +250,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -278,7 +278,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-endpoint-files-retrieve endpoint_id="d3339851f18f470182bf2bf98ad5db4b" file_name="C:\\Program Files
         (x86)\\Notepad++\\notepad++.exe" event_id="1cfb8fac7b504dc9894eabb9eb33de73"</pre>
@@ -331,7 +331,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -359,7 +359,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-endpoint-scan endpoint_id="d3339851f18f470182bf2bf98ad5db4b"</pre>
 <h5>Context Example</h5>
@@ -421,10 +421,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There are no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-event-update event_id="53edb3fa9a3b4b83bcf168390a2ec08d" status="new"</pre>
 <h5>Human Readable Output</h5>
@@ -457,10 +457,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There are no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-event-bulk-update-status event_ids="df4e60a62515482f98c8ef37e74363df,cfe4d15aca924bfcb7d2fc629b696bdd"
         status="new"</pre>
@@ -510,7 +510,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -533,7 +533,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p>!traps-hash-blacklist hash_id="1111111111111111111111111111111111111111111111111111111111111111"</p>
 <h5>Context Example</h5>
@@ -568,7 +568,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -591,7 +591,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-hash-blacklist-remove
         hash_id="1111111111111111111111111111111111111111111111111111111111111111"</pre>
@@ -627,7 +627,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -650,7 +650,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-hashes-blacklist-status
         hash_ids="5616ff15b3f5df4e18d28771ccdae19173873009f2318761aa9f9e573b9d9acc,360b12ccfa33c6d2021bf34162b111ffc2f5939b0524b2e045cd682d93318d69"</pre>
@@ -710,7 +710,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -738,7 +738,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-event-quarantine event_id="19903a443a47441a86c92c3aea5abb30"</pre>
 <h5>Context Example</h5>
@@ -792,7 +792,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -820,7 +820,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-endpoint-isolate endpoint_id=d3339851f18f470182bf2bf98ad5db4b</pre>
 <h5>Context Example</h5>
@@ -872,7 +872,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -905,7 +905,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-event-quarantine-result operation_id="e092afa2e08511e9acbf0245d8e950da"</pre>
 <h5>Context Example</h5>
@@ -960,7 +960,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -983,7 +983,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-endpoint-isolate-status operation_id=d4abbbc4e5ba11e9acbf0245d8e950da</pre>
 <h5>Context Example</h5>
@@ -1018,10 +1018,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There are no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-endpoint-files-retrieve-result operation_id="d129d313e5ba11e9acbf0245d8e950da"</pre>
 <h5>Context Example</h5>
@@ -1056,7 +1056,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1094,7 +1094,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!traps-endpoint-scan-result operation_id="d270d8bce5ba11e9acbf0245d8e950da"</pre>
 <h5>Context Example</h5>
@@ -1130,4 +1130,4 @@
 </tr>
 </tbody>
 </table>
-<h2> </h2>
+<h2> </h2>

@@ -1,8 +1,8 @@
 id: RiskSense Get Host Detail - Test
 version: -1
 name: RiskSense Get Host Detail - Test
-description: This playbook uses the RiskSense integration and tests the various scenarios
-  of the "risksense-get-host-detail" command.  
+description: This playbook uses the RiskSense integration and tests the various scenarios
+  of the "risksense-get-host-detail" command.  
 starttaskid: "0"
 tasks:
   "0":

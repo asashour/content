@@ -15,13 +15,13 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for AlienVault USM Anywhere.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g.,<span> </span><a href="https://www.example.com/">https://www.example.com</a>)</strong></li>
+<li><strong>Server URL (e.g.,<span> </span><a href="https://www.example.com/">https://www.example.com</a>)</strong></li>
 <li><strong>Client ID</strong></li>
 <li><strong>Client Secret</strong></li>
 <li><strong>Trust any certificate (insecure)</strong></li>
@@ -30,10 +30,10 @@
 <li><strong>Incident type</strong></li>
 <li><strong>Fetch limit</strong></li>
 <li><strong>Time format</strong></li>
-<li><strong>First fetch timestamp (<span> </span><time>, e.g., 12 hours, 7 days)</time></strong></li>
+<li><strong>First fetch timestamp (<span> </span><time>, e.g., 12 hours, 7 days)</time></strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -319,7 +319,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -428,7 +428,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -591,7 +591,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -623,12 +623,12 @@
 <tbody>
 <tr>
 <td style="width: 158px;">alarm_id</td>
-<td style="width: 511px;">Alarm ID. Can be obtained by running the<span> </span><code>alienvault-search-alarms</code> command.</td>
+<td style="width: 511px;">Alarm ID. Can be obtained by running the<span> </span><code>alienvault-search-alarms</code> command.</td>
 <td style="width: 71px;">Required</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -737,7 +737,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1089,7 +1089,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1156,7 +1156,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1240,7 +1240,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1447,7 +1447,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1479,12 +1479,12 @@
 <tbody>
 <tr>
 <td style="width: 131px;">alarm_id</td>
-<td style="width: 538px;">Alarm ID to get events for. Can be obtained by running the<span> </span><code>alienvault-search-alarms</code><span> </span>command.</td>
+<td style="width: 538px;">Alarm ID to get events for. Can be obtained by running the<span> </span><code>alienvault-search-alarms</code><span> </span>command.</td>
 <td style="width: 71px;">Required</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1568,7 +1568,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">

@@ -18,7 +18,7 @@
 </ol>
 <hr>
 <h2 class="code-line" data-line-start="26" data-line-end="27">Commands</h2>
-<p class="has-line-data" data-line-start="28" data-line-end="30">You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p class="has-line-data" data-line-start="28" data-line-end="30">You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li class="has-line-data" data-line-start="30" data-line-end="31"><a href="#h_1841b53d-16d5-42bd-954b-1012407df8b0" target="_self">Check IP address: ip</a></li>
 <li class="has-line-data" data-line-start="31" data-line-end="32"><a href="#h_4a9b6a96-3203-4228-a8f7-8900956ffc51" target="_self">Check a domain: domain</a></li>
@@ -48,7 +48,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="50" data-line-end="51">Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
 <thead>
@@ -96,7 +96,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="63" data-line-end="64">
 <a id="Command_Example_63"></a>Command Example</h5>
 <pre>  !ip ip=256.256.256.256 using=iDefense_instance_1
@@ -143,7 +143,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_4a9b6a96-3203-4228-a8f7-8900956ffc51" class="code-line" data-line-start="96" data-line-end="97">2. Check a domain</h3>
 <hr>
 <p class="has-line-data" data-line-start="98" data-line-end="99">Checks the reputation of a domain.</p>
@@ -166,7 +166,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="111" data-line-end="112">
 <a id="Context_Output_111"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -215,7 +215,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="124" data-line-end="125">
 <a id="Command_Example_124"></a>Command Example</h5>
 <pre>!domain domain=example.com using=iDefense_instance_1</pre>
@@ -259,12 +259,12 @@
 <td>Suspicious</td>
 <td>example.com</td>
 <td>Cyber Espionage</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h3 id="h_97f7f5ab-f28a-47e1-9d0f-613c9515ce7a" class="code-line" data-line-start="157" data-line-end="158">3. Check a URL </h3>
+<p> </p>
+<h3 id="h_97f7f5ab-f28a-47e1-9d0f-613c9515ce7a" class="code-line" data-line-start="157" data-line-end="158">3. Check a URL </h3>
 <hr>
 <p class="has-line-data" data-line-start="159" data-line-end="160">Checks the reputation of a URL.</p>
 <h5 class="code-line" data-line-start="162" data-line-end="163">Base Command</h5>
@@ -286,7 +286,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="172" data-line-end="173">Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
 <thead>
@@ -334,7 +334,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="185" data-line-end="186">Command Example</h5>
 <pre>  !url url=http://example.com using=iDefense_instance_1
 </pre>
@@ -379,10 +379,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_772bfa15-fd06-4971-ad90-5329199ecc4a" class="code-line" data-line-start="218" data-line-end="219">4. Get threats from the iDefense database</h3>
 <hr>
-<p class="has-line-data" data-line-start="220" data-line-end="221">Returns threat information, such as IP address, URL and domain from the iDefense database. </p>
+<p class="has-line-data" data-line-start="220" data-line-end="221">Returns threat information, such as IP address, URL and domain from the iDefense database. </p>
 <h5 class="code-line" data-line-start="223" data-line-end="224">Base Command</h5>
 <p class="has-line-data" data-line-start="225" data-line-end="226"><code>idefense-general</code></p>
 <h5 class="code-line" data-line-start="226" data-line-end="227">Input</h5>
@@ -402,7 +402,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="233" data-line-end="234">Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
 <thead>
@@ -480,7 +480,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="252" data-line-end="253">
 <a id="Command_Example_252"></a>Command Example</h5>
 <pre>!idefense-general max_result=1</pre>
@@ -532,7 +532,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_590a86dc-c02d-46d8-9c4c-ad3d403bb41f" class="code-line" data-line-start="285" data-line-end="286">5. Get the reputation of an indicator</h3>
 <hr>
 <p class="has-line-data" data-line-start="287" data-line-end="288">Returns the reputation of a specific indicator.</p>
@@ -555,7 +555,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="300" data-line-end="301">
 <a id="Context_Output_300"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 698px;">
@@ -634,7 +634,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="319" data-line-end="320">
 <a id="Command_Example_319"></a>Command Example</h5>
 <pre>!uuid uuid=44a7d565-a260-9oc6-b7f4-2368dc3a4a67 using=iDefense_instance_1</pre>
@@ -678,8 +678,8 @@
 <td>Suspicious</td>
 <td>example.com</td>
 <td>Cyber Espionage</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>

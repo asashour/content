@@ -74,7 +74,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!kafka-print-topics</code></p>
 <h5>Context Example</h5>
@@ -83,7 +83,7 @@
 <p><img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/Kafka_V2_mceclip3.png"></p>
 <h3>2. Publish a message to Kafka</h3>
 <hr>
-<p>Publishes a message to Kafka. </p>
+<p>Publishes a message to Kafka. </p>
 <h5>Base Command</h5>
 <p><code>kafka-publish-msg</code></p>
 <h5>Input</h5>
@@ -113,12 +113,12 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
 <p><code>!kafka-publish-msg topic=test value="test message"</code></p>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <p><img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/Kafka_V2_mceclip4.png"></p>
 <h3>3. Consume a single Kafka message</h3>
@@ -126,7 +126,7 @@
 <p>Consumes a single Kafka message.</p>
 <h5>Base Command</h5>
 <p><code>kafka-consume-msg</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 749px;">
 <thead>
@@ -154,7 +154,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -182,7 +182,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!kafka-consume-msg topic=test offset=latest</code></p>
 <h5>Context Example</h5>
@@ -211,7 +211,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -234,7 +234,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!kafka-fetch-partitions topic=test</code></p>
 <h5>Context Example</h5>

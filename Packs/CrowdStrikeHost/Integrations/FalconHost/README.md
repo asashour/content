@@ -1,12 +1,12 @@
 <!-- HTML_DOC -->
-<h2> </h2>
+<h2> </h2>
 <p>Use the CrowdStrike Falcon Host integration to detect and block malicious activity.</p>
-<p> </p>
+<p> </p>
 <h2>Configure CrowdStrike Falcon Host Integration on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for FalconHost.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -19,7 +19,7 @@
 </li>
 <li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
-<p> </p>
+<p> </p>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook.<br>After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
@@ -90,7 +90,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -124,7 +124,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -183,7 +183,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -217,7 +217,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -291,7 +291,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -335,7 +335,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -351,7 +351,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!cs-device-search limit=2<br>!cs-device-search</code></p>
 <h5>Human Readable Output</h5>
@@ -435,7 +435,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!cs-device-details ids=1e371d976b4549186ed5f09e49e49c12<br>!cs-device-details ids=${FalconHostDevices}<code></code></code></p>
 <h5>Context Example</h5>
@@ -469,7 +469,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -501,7 +501,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -517,7 +517,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!cs-device-ran-on type=sha1 value=f28c592833f234c619917b5c7d8974840a810247<br>!cs-device-ran-on type=domain value=7.tw</code></p>
 <h3 id="h_5200099537791535449799102">10. Get the process ID of an indicator for a device</h3>
@@ -552,7 +552,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -568,7 +568,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_4308472088591535449812936">11. Get process details</h3>
 <hr>
 <p>Retrieves the details of a process, according to process ID, that is running or that previously ran.</p>
@@ -591,7 +591,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h3 id="h_5282539089371535449827674">12. Set resolution status (Deprecated)</h3>
@@ -612,7 +612,7 @@
 <tbody>
 <tr>
 <td style="width: 131px;">ids</td>
-<td style="width: 506px;">The IDs of the detections you want to resolve. Falcon Host API v2: detection ids are in the following format: ldt:[first field]:[second field],  for example, ldt:cf54bb61f92e4d3e75bf4f7c11fc8f74:4295536142.</td>
+<td style="width: 506px;">The IDs of the detections you want to resolve. Falcon Host API v2: detection ids are in the following format: ldt:[first field]:[second field],  for example, ldt:cf54bb61f92e4d3e75bf4f7c11fc8f74:4295536142.</td>
 <td style="width: 71px;">Required</td>
 </tr>
 <tr>
@@ -622,7 +622,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -835,12 +835,12 @@
 </tr>
 <tr>
 <td style="width: 255px;">first_behavior</td>
-<td style="width: 304px;">First Behavior of the detection, e.g., 2017-01-31T22:36:11Z</td>
+<td style="width: 304px;">First Behavior of the detection, e.g., 2017-01-31T22:36:11Z</td>
 <td style="width: 149px;">Optional</td>
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -858,12 +858,12 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h5>Command Example</h5>
 <pre>!cs-detection-search query=".exe"</pre>
 <h5>Human Readable Output</h5>
 <p><a href="../../doc_files/46602938-54508d00-cafa-11e8-8f98-a8ecece76aff.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/46602938-54508d00-cafa-11e8-8f98-a8ecece76aff.png" alt="screen shot 2018-10-08 at 12 12 56" width="750" height="336"></a></p>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_2636367141621538978747829">14. Get detection details (Deprecated)</h3>
 <hr>
 <p>Deprecated. Use the cs-falcon-search-detection command from the CrowdStrike Falcon integration instead.</p>
@@ -887,7 +887,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1075,7 +1075,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cs-detection-details detectionID=${CrowdStrikeHost.Detections.detectionID}</pre>
 <h5>Human Readable Output</h5>

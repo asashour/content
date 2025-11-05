@@ -1,5 +1,5 @@
 <!-- HTML_DOC -->
-<p>Use the Symantec Managed Security Services (Symantec MSS) integration to create Cortex XSOAR incidents from Symantec incidents.</p>
+<p>Use the Symantec Managed Security Services (Symantec MSS) integration to create Cortex XSOAR incidents from Symantec incidents.</p>
 <h2>Prerequisites</h2>
 <ol>
 <li>Export a Production certificate that enables you to access your organization’s information in<br>SWS (<a href="https://api.monitoredsecurity.com/SWS/" rel="nofollow">https://api.monitoredsecurity.com/SWS/</a>) .p12 format.</li>
@@ -12,16 +12,16 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Symantec MSS.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: A textual name for the integration instance.</li>
 <li>
 <strong>Server URL</strong>: URL of Symantec MSS server</li>
 <li>
-<strong>Certificate</strong>: The base64 representation of the exported production certificate</li>
+<strong>Certificate</strong>: The base64 representation of the exported production certificate</li>
 <li>
-<strong>Certificate Passphrase</strong>: The passphrase used to create the .p12 certificate.</li>
+<strong>Certificate Passphrase</strong>: The passphrase used to create the .p12 certificate.</li>
 <li><strong>Use system proxy settings</strong></li>
 <li><strong>Fetch Incidents</strong></li>
 <li>
@@ -29,10 +29,10 @@
 <li><strong>Cortex XSOAR engine</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to to validate that the certificate is authenticated and the SWS server is responsive.</li>
+<li>Click <strong>Test</strong> to to validate that the certificate is authenticated and the SWS server is responsive.</li>
 </ol>
 <h2>Fetched Incidents Data</h2>
-<p>Incidents with the severities of "Emergency" or "Critical" will be fetched. When importing events for the first time, incidents from the last 10 minutes are imported. A maximum of 500 incidents will be created in one import.</p>
+<p>Incidents with the severities of "Emergency" or "Critical" will be fetched. When importing events for the first time, incidents from the last 10 minutes are imported. A maximum of 500 incidents will be created in one import.</p>
 <h2>Use Cases</h2>
 <ul>
 <li>Close an incident, change it's resolution to "Resolved" and assign to a person named "John"<br>Example: "!symantec-mss-update-incident number=123 resolution=Resolved status=Closed assignPerson=John"</li>
@@ -77,7 +77,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>[  
    {  
@@ -134,10 +134,10 @@
    },
    ............................
 ]</pre>
-<p> </p>
+<p> </p>
 <h5>War Room Output</h5>
 <p><img src="../../doc_files/34202907-e1afa1c2-e581-11e7-8bfe-4d53507a5d13.png" width="684" height="130"></p>
-<p class="wysiwyg-indent6 wysiwyg-text-align-left"> </p>
+<p class="wysiwyg-indent6 wysiwyg-text-align-left"> </p>
 <h3 id="h_678957016291530013276887">2. Get incident information</h3>
 <hr>
 <p>Query an incident by number.</p>
@@ -158,7 +158,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>{  
    "Signaturtes":"[{"   NumberBlocked":"0",
@@ -219,10 +219,10 @@
 <p><img src="../../doc_files/34202791-8091b81c-e581-11e7-985e-81d2f6f149e9.png" width="672" height="388"></p>
 <h3 id="h_898299089511530013283952">3. Update an incident</h3>
 <hr>
-<p>Updates an incident's workflow, specified by number. Optional parameters that are not specified are taken from the current workflow. If there are none, an error is thrown, requiring a value for the parameter.</p>
+<p>Updates an incident's workflow, specified by number. Optional parameters that are not specified are taken from the current workflow. If there are none, an error is thrown, requiring a value for the parameter.</p>
 <h5>Base Command</h5>
 <p><code>symantec-mss-update-incident</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -246,7 +246,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>Update status: Updated successfully</pre>
 <h5>War Room Output</h5>

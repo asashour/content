@@ -455,7 +455,7 @@ You can only create campaigns if you have the role ARCHITECT.
 | Name | Local DSN |
 | Description | Local DSN in the intranet |
 | Hostname | 192.168.1.2 |
-| Port | 4567 |
+| Port | 4567 |
 
 ### 9. countercraft-list-providers
 

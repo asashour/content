@@ -40,7 +40,7 @@ tasks:
       id: 88cc8b02-35cd-446e-8d8a-93138161f73d
       version: -1
       name: msg-search-alerts
-      description: List alerts (security issues) within a customer's tenant that Microsoft
+      description: List alerts (security issues) within a customer's tenant that Microsoft
         or partner security solutions have identified.
       script: '|||msg-search-alerts'
       type: regular

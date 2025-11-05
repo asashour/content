@@ -4,13 +4,13 @@
 <h2>
 <a id="Configure_Perch_on_Demisto_5"></a>Configure Perch on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for Perch.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g.,<span> </span>https://api.perch.rocks/)</strong></li>
+<li><strong>Server URL (e.g.,<span> </span>https://api.perch.rocks/)</strong></li>
 <li><strong>API Token</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 <li><strong>Use system proxy</strong></li>
@@ -19,7 +19,7 @@
 <li><strong>Incident Soc Statuses to Fetch</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2>
 <a id="Commands_19"></a>Commands</h2>
@@ -175,7 +175,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_62"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -259,7 +259,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_82"></a>Command Example</h5>
 <pre>!perch-search-alerts page_size=1</pre>
@@ -328,7 +328,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_0d4a3fae-dc89-47dd-94a3-929bf3c206cc">
 <a id="2_Get_information_for_a_community_120"></a>2. Get information for a community</h3>
 <hr>
@@ -354,7 +354,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_133"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -403,7 +403,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_146"></a>Command Example</h5>
 <pre>!perch-get-community id=1</pre>
@@ -451,7 +451,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_c446ffc2-a5c3-4e06-a3b2-3f438b554ae1">
 <a id="3_Get_a_list_of_all_communities_173"></a>3. Get a list of all communities</h3>
 <hr>
@@ -510,7 +510,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_196"></a>Command Example</h5>
 <pre>!perch-list-communities</pre>
@@ -596,7 +596,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_977e5e1e-1356-4ab6-a081-fc612fa29a70">
 <a id="4_Create_an_indicator_245"></a>4. Create an indicator</h3>
 <hr>
@@ -667,7 +667,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_267"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -726,7 +726,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_282"></a>Command Example</h5>
 <pre>!perch-create-indicator communities=8 confidence=LOW description="Sample Alert Generated via Demisto" title="Sample Alert" tlp=WHITE type=Domain value="sample.com"</pre>

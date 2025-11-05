@@ -1342,7 +1342,7 @@ script:
     - name: item-ids
       required: true
       default: true
-      description: The attachment IDs  (result of the ews-get-items command).
+      description: The attachment IDs  (result of the ews-get-items command).
       isArray: true
     - name: target-mailbox
       description: The user email address.

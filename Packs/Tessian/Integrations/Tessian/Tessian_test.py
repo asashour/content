@@ -8,14 +8,14 @@ from Tessian import (
     release_from_quarantine_command,
 )
 
-#  region HELPERS
+#  region HELPERS
 
 
 def create_mock_client():
     return Client(base_url="https://api.example.com", verify=False, headers={"Authentication": "API-Token some_api_key"})
 
 
-#  endregion
+#  endregion
 
 
 def test_list_events_command(mocker):
@@ -23,7 +23,7 @@ def test_list_events_command(mocker):
     Tests the list_events_command function.
     """
 
-    #  Mock the client
+    #  Mock the client
     client = create_mock_client()
     mocker.patch.object(
         client,
@@ -71,7 +71,7 @@ def test_release_from_quarantine_comand(mocker):
     Tests the release_from_quarantine_command function.
     """
 
-    #  Mock the client
+    #  Mock the client
     client = create_mock_client()
     mocker.patch.object(
         client,
@@ -112,7 +112,7 @@ def test_delete_from_quarantine_command(mocker):
     Tests the delete_from_quarantine_command function.
     """
 
-    #  Mock the client
+    #  Mock the client
     client = create_mock_client()
     mocker.patch.object(
         client,
@@ -153,7 +153,7 @@ def test_delete_from_inbox_command(mocker):
     Tests the delete_from_inbox_command function.
     """
 
-    #  Mock the client
+    #  Mock the client
     client = create_mock_client()
     mocker.patch.object(
         client,

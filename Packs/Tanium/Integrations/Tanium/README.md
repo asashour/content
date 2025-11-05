@@ -3,9 +3,9 @@
 <p>This integration was integrated and tested with version 7.0.314 of Tanium v7.0.314 and Pytan v2.2.2.</p>
 <h2>Configure Tanium on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Tanium.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -40,7 +40,7 @@
 <li><a href="#h_85977583321531536234503900">Get all pending actions: tn-get-all-pending-actions</a></li>
 <li><a href="#h_95458532023101536234512462">Get all objects: tn-get-all-objects</a></li>
 </ol>
-<h3> Debug Commands</h3>
+<h3> Debug Commands</h3>
 <ol>
 <li><a href="#h_95205013124651536234522127">Request the server to parse question text: tn-parse-query</a></li>
 </ol>
@@ -67,12 +67,12 @@
 </tr>
 <tr>
 <td style="width: 153px;">index</td>
-<td style="width: 484px;">The index of the parsed question to be asked (as returned by the <em>tn-parse-query </em>command)</td>
+<td style="width: 484px;">The index of the parsed question to be asked (as returned by the <em>tn-parse-query </em>command)</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -90,7 +90,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>  !tn-ask-question question="Get Computer Name from all machines"
 </pre>
@@ -120,7 +120,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_4702385721801536234352417">2. Ask a question about an endpoint</h3>
 <hr>
 <p>Ask a question about a specific endpoint.</p>
@@ -143,7 +143,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -161,7 +161,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-ask-system hostname="Demisto-Computer"</pre>
 <h5>Context Example</h5>
@@ -190,10 +190,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_821282513511536234358842">3. Create and ask a manual question</h3>
 <hr>
-<p>Ask a manual question using human strings, and get the question results. Use the <em>help</em> argument for full details.</p>
+<p>Ask a manual question using human strings, and get the question results. Use the <em>help</em> argument for full details.</p>
 <h5>Base Command</h5>
 <p><code>tn-ask-manual-question</code></p>
 <h5>Input</h5>
@@ -208,7 +208,7 @@
 <tbody>
 <tr>
 <td style="width: 155px;">sensors</td>
-<td style="width: 482px;">A semicolon-separated list of sensors (columns) to include in a question. For detailed information use  the <em>tn-get-sensor</em> command.</td>
+<td style="width: 482px;">A semicolon-separated list of sensors (columns) to include in a question. For detailed information use  the <em>tn-get-sensor</em> command.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -260,7 +260,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -278,7 +278,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-ask-manual-question sensors="Computer Name, opt:max_data_age:60" question_filters="Index Query File Exists{fileMagicNumber=10}, that contains:No;Computer Name, that contains:WIN"</pre>
 <h5>Context Example</h5>
@@ -307,7 +307,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_4182715695201536234365360">4. Deploy a package</h3>
 <hr>
 <p>Deploy a package and get the results.</p>
@@ -360,7 +360,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -383,7 +383,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-deploy-package package="Comply - Remove Selected Hashes - Unix" package_args=hash1</pre>
 <h5>Context Example</h5>
@@ -396,7 +396,7 @@
 </pre>
 <h5>Human Readable Output</h5>
 <p><code>Id of saved action is 1050</code></p>
-<p> </p>
+<p> </p>
 <h3 id="h_4505936596871536234377786">5. Approve pending (saved) actions</h3>
 <hr>
 <p>Approve saved actions.</p>
@@ -419,7 +419,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -447,7 +447,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-approve-pending-action id=1050</pre>
 <h5>Context Example</h5>
@@ -477,7 +477,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_3428607248541536234384276">6. Create a package object</h3>
 <hr>
 <p>Create a package object.</p>
@@ -525,7 +525,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -593,7 +593,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-create-package command="cmd /c echo $1" name=ExamplePackage display_name="Example Package"</pre>
 <h5>Context Example</h5>
@@ -643,7 +643,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h2>Information Commands</h2>
 <h3 id="h_79985657810211536234394171">1. Get sensor information</h3>
 <hr>
@@ -667,7 +667,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -700,7 +700,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-get-sensor name="Index Query File Exists"</pre>
 <h5>Context Example</h5>
@@ -752,7 +752,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Sensor Parameters Details</h3>
 <table style="width: 648px;" border="2">
 <thead>
@@ -769,7 +769,7 @@
 <td style="width: 97px;">directoryPath</td>
 <td style="width: 70px;">Directory Path</td>
 <td style="width: 53px;">Any value</td>
-<td style="width: 272px;">Glob of directory name used for searching,e.g. <em>Windows</em>
+<td style="width: 272px;">Glob of directory name used for searching,e.g. <em>Windows</em>
 </td>
 <td style="width: 140px;">TextInputParameter</td>
 </tr>
@@ -782,7 +782,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_37447380411881536234401296">2. Get a package object</h3>
 <hr>
 <p>Get a package object by name or ID.</p>
@@ -810,7 +810,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -879,7 +879,7 @@
 <tr>
 <td style="width: 299px;">Tanium.Packages.expire_seconds</td>
 <td style="width: 64px;">number</td>
-<td style="width: 345px;">Timeout for action (in seconds)</td>
+<td style="width: 345px;">Timeout for action (in seconds)</td>
 </tr>
 <tr>
 <td style="width: 299px;">Tanium.Packages.files</td>
@@ -888,7 +888,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-get-package name="Set Mac Tanium Client Logging Level"</pre>
 <h5>Context Example</h5>
@@ -942,7 +942,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Package Arguments Details</h3>
 <table style="width: 648px;" border="2">
 <thead>
@@ -964,7 +964,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_84591255713541536234412259">3. Get a saved question</h3>
 <hr>
 <p>Get a saved question by name or ID.</p>
@@ -992,7 +992,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1045,7 +1045,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-get-saved-question id=132</pre>
 <h5>Context Example</h5>
@@ -1094,7 +1094,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_31108262815171536234424514">4. Get an object</h3>
 <hr>
 <p>Send a generic get object request.</p>
@@ -1127,7 +1127,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1154,7 +1154,7 @@
         }
     ]
 }</pre>
-<p> </p>
+<p> </p>
 <h3 id="h_58516095916761536234433283">5. Get all packages</h3>
 <hr>
 <p>Get all Tanium package objects</p>
@@ -1239,7 +1239,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-get-all-packages</pre>
 <h5>Context Example</h5>
@@ -1289,7 +1289,7 @@
 <td style="width: 127px;">Detect Intel for Windows</td>
 <td style="width: 111px;">2001-01-01T00:00:00</td>
 <td style="width: 230px;">cmd /c cscript /nologo run-add-intel-package.vbs 2&gt;&amp;1</td>
-<td style="width: 137px;"> </td>
+<td style="width: 137px;"> </td>
 </tr>
 <tr>
 <td style="width: 27px;">672</td>
@@ -1300,7 +1300,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_27709808918361536234459040">6. Get all saved questions</h3>
 <hr>
 <p>Gets all saved questions.</p>
@@ -1360,7 +1360,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-get-all-saved-questions</pre>
 <h5>Context Example</h5>
@@ -1414,7 +1414,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_47056289319951536234471851">7. Get all saved actions</h3>
 <hr>
 <p>Gets all saved actions.</p>
@@ -1504,7 +1504,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-get-all-saved-actions</pre>
 <h5>Context Example</h5>
@@ -1567,7 +1567,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_85977583321531536234503900">8. Get all pending actions</h3>
 <hr>
 <p>Gets all pending actions.</p>
@@ -1619,7 +1619,7 @@
 <td style="width: 331px;">Tanium.PendingActions.user.id</td>
 <td style="width: 65px;">string</td>
 <td style="width: 312px;">
-<p>ID of the user who created the action</p>
+<p>ID of the user who created the action</p>
 </td>
 </tr>
 <tr>
@@ -1659,7 +1659,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!tn-get-all-pending-actions</pre>
 <h5>Context Example</h5>
@@ -1722,7 +1722,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_95458532023101536234512462">9. Get all objects</h3>
 <hr>
 <p>Gets all objects of the specified type.</p>
@@ -1745,7 +1745,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1772,7 +1772,7 @@
         }
     ]
 }</pre>
-<p> </p>
+<p> </p>
 
 ### tn-get-all-sensors
 
@@ -1842,7 +1842,7 @@ Get detailed information about a given action.
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>

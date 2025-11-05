@@ -1,12 +1,12 @@
 <!-- HTML_DOC -->
 <p>Use the Cisco ISE integration to get endpoint data, and to manage and update endpoints and ANC policies.</p>
-<p> </p>
+<p> </p>
 <h2>Configure Cisco ISE on Cortex XSOAR</h2>
-<p> </p>
+<p> </p>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for Cisco ISE.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -17,12 +17,12 @@
 <li><strong>Trust any certificate (not secure)</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
-<p> </p>
+<p> </p>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
-<p> </p>
+<p> </p>
 <ol>
 <li><a href="#h_5bf25414-e9b3-41fe-a855-1bf7de70d143" target="_self">Get an endpoint ID: cisco-ise-get-endpoint-id</a></li>
 <li><a href="#h_37fa10a6-ffe9-4067-b7be-318ac5d26fa4" target="_self">Get information for an endpoint: cisco-ise-get-endpoint-details</a></li>
@@ -59,7 +59,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -82,7 +82,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-get-endpoint-id macAddress=00:0E:35:D4:D8:51</pre>
 <h5>Human Readable Output</h5>
@@ -93,7 +93,7 @@
 <h5>Base Command</h5>
 <p><code>cisco-ise-get-endpoint-details</code></p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -115,9 +115,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -179,13 +179,13 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> </p>
+<p> </p>
 <pre>!cisco-ise-get-endpoint-details endpointID=327b0120-4ba1-11e8-93bd-000c296ec148</pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
-<p> </p>
+<p> </p>
 <pre>{
     "CiscoISE.Endpoint": {
         "MACAddress": "00:0E:35:D4:D8:51",
@@ -222,7 +222,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_8abfbaec-2876-47c4-b0d2-5d3bfd7854d4">3. Re-authenticate an endpoint</h3>
 <hr>
 <p>Re-authenticates an endpoint (Change of Authorization - CoA).</p>
@@ -245,9 +245,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -269,7 +269,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-reauthenticate-endpoint macAddress=00:0E:35:D4:D8:51</pre>
 <h5>Human Readable Output</h5>
@@ -313,7 +313,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-get-endpoints</pre>
 <h5>Context Example</h5>
@@ -372,14 +372,14 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_b6845c4c-5eb7-4340-af4c-30e7c7349036">5. Update custom attributes of an endpoint</h3>
 <hr>
 <p>Updates the custom attributes of an endpoint.</p>
 <h5>Base Command</h5>
 <p><code>cisco-ise-update-endpoint-custom-attribute</code></p>
 <h5>Input</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -411,7 +411,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -455,7 +455,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -496,7 +496,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-get-groups</pre>
 <h5>Context Example</h5>
@@ -698,7 +698,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_636ec1ff-018e-45b1-8ac1-1fdd1c43cbaa">8. Get all ANC policies</h3>
 <hr>
 <p>Returns all Adaptive Network Control policies.</p>
@@ -733,7 +733,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-get-policies</pre>
 <h5>Context Example</h5>
@@ -914,7 +914,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_4be7bcf4-cba4-4762-beae-54a901e2eedd">9. Get a single ANC policy</h3>
 <hr>
 <p>Returns a single Adaptive Network Control policy.</p>
@@ -937,9 +937,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p> </p>
+<p> </p>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -971,7 +971,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-get-policy policy_name=policy3</pre>
 <h5>Context Example</h5>
@@ -1002,7 +1002,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_a62bd46e-8b18-4f75-9215-2c1305374a47">10. Create an ANC policy</h3>
 <hr>
 <p>Creates an ANC policy.</p>
@@ -1030,7 +1030,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -1053,7 +1053,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-create-policy policy_name=quarantinePolicy policy_actions=QUARANTINE</pre>
 <h5>Context Example</h5>
@@ -1095,7 +1095,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -1118,7 +1118,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-assign-policy mac_address=50080fc0-a07a-11e8-808e-000c295fdd32 policy_name=policy3</pre>
 <h5>Human Readable Output</h5>
@@ -1162,7 +1162,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!cisco-ise-get-blacklist-endpoints</pre>
 <h5>Context Example</h5>

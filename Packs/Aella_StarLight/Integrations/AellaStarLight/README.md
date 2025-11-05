@@ -14,14 +14,14 @@
 <h2>Configure Aella Starlight on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Aella Star Light.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>You should configure the following settings:</li>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>You should configure the following settings:</li>
 </ol>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g. <a href="https://starlight.companyname.com:8889/" rel="nofollow">https://starlight.companyname.com:8889</a>)</strong></li>
+<li><strong>Server URL (e.g. <a href="https://starlight.companyname.com:8889/" rel="nofollow">https://starlight.companyname.com:8889</a>)</strong></li>
 <li><strong>User name</strong></li>
 <li><strong>Fetch incidents</strong></li>
 <li><strong>Incident type</strong></li>
@@ -32,7 +32,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 <ol start="4">
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
@@ -62,7 +62,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>

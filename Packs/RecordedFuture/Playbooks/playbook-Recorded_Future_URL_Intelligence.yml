@@ -369,7 +369,7 @@ outputs:
   description: Recorded Future Related Target Name
   type: string
 - contextPath: RecordedFuture.URL.relatedEntities.RelatedTarget.type
-  description: Recorded Future Related Target Type
+  description: Recorded Future Related Target Type
   type: string
 - contextPath: RecordedFuture.URL.relatedEntities.RelatedThreatActor.count
   description: Recorded Future Related Threat Actor Count
@@ -390,7 +390,7 @@ outputs:
   description: Recorded Future Related Malware ID
   type: string
 - contextPath: RecordedFuture.URL.relatedEntities.RelatedMalware.name
-  description: Recorded Future Related Malware Name
+  description: Recorded Future Related Malware Name
   type: string
 - contextPath: RecordedFuture.URL.relatedEntities.RelatedMalware.type
   description: Recorded Future Related Malware Type

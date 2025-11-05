@@ -6,14 +6,14 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for RSA Archer.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li><strong> <font style="vertical-align: inherit;">Server URL</font> </strong></li>
 <li><strong>Instance name</strong></li>
-<li><strong>Username </strong></li>
-<li><strong>Password </strong></li>
+<li><strong>Username </strong></li>
+<li><strong>Password </strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 <li><strong>Use system proxy settings</strong></li>
 <li><strong>Fetch incidents</strong></li>
@@ -26,7 +26,7 @@
 <li><strong><span>Use European Time format (dd/mm/yyyy) instead of the American one</span></strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <hr>
 <h2>Fetched Incidents Data</h2>
@@ -35,7 +35,7 @@
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
-<li><a href="#h_4037375851529412223838">Create a record: archer-create-record</a></li>
+<li><a href="#h_4037375851529412223838">Create a record: archer-create-record</a></li>
 <li><a href="#h_914233048261529412549945">Update a record: archer-update-record</a></li>
 <li><a href="#h_377947634511529414421607">Get record information: archer-get-record</a></li>
 <li><a href="#h_223017324201529414881226">Get application details or list of all applications: archer-search-applications</a></li>
@@ -45,7 +45,7 @@
 <li><a href="#h_6050463921701529488407195">Map list value name to list value ID: archer-get-field</a></li>
 <li><a href="#h_5870377172201529489370638">Get all reports: archer-get-reports</a></li>
 <li><a href="#h_3865501923301529490045363">Perform statistic search: archer-execute-statistic-search-by-report</a></li>
-<li><a href="#h_3375463583901529490543773">Get search criteria: archer-get-search-options-by-guid</a></li>
+<li><a href="#h_3375463583901529490543773">Get search criteria: archer-get-search-options-by-guid</a></li>
 <li><a href="#h_6267948584551529490882938">Search records by report: archer-search-records-by-report</a></li>
 <li><a href="#h_5690460115251529491112217">Get field mapping by level ID: archer-get-mapping-by-level</a></li>
 <li><a href="#h_3906877896001529492105590">Fetch Archer incidents: archer-manually-fetch-incident</a></li>
@@ -60,7 +60,7 @@
 <p>Creates a new content record in a specified application.</p>
 <h5>Base Command</h5>
 <p><code>archer-create-record</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -83,7 +83,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 664px;" border="2" cellpadding="6">
 <thead>
@@ -103,7 +103,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-create-record applicationId="75" fieldsToValues="{\"Description\":\"Demisto Fraud Referrer \",\"Date/Time Occurred\":\"3/23/2018 7:00 AM\",\"Date/Time Identified\":\"3/23/2018 7:00 AM\",\"Date/Time Reported\":\"3/23/2018 7:00 AM\",\"Executive Summary\":\"test\", \"Incident Report\": \"test incident report from Demisto\"}"</code></p>
 <h5>Raw Output</h5>
@@ -125,7 +125,7 @@
 <p>Updates an existing content record in a specified application.</p>
 <h5>Base Command</h5>
 <p><code>archer-update-record</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -161,10 +161,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-update-record applicationId=433 contentId=227538 fieldsToValues={\"Title\":\"test\"}</code></p>
 <h5>Raw Output</h5>
@@ -174,7 +174,7 @@
 <p>Returns information for a content record in a specified application.</p>
 <h5>Base Command</h5>
 <p><code>archer-get-record</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -201,7 +201,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 656px;" border="2" cellpadding="6">
 <thead>
@@ -257,7 +257,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-get-record applicationId=433 contentId=227538</code></p>
 <h5>Raw Output</h5>
@@ -293,7 +293,7 @@
 <p>Returns details for an application or a list of all applications.</p>
 <h5>Base Command</h5>
 <p><code>archer-search-applications</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -313,7 +313,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -369,7 +369,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-search-applications findById=433</code></p>
 <h5>Raw Output</h5>
@@ -397,7 +397,7 @@
 <p>Search for records within a specified application.</p>
 <h5>Base Command</h5>
 <p><code>archer-search-records</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -415,7 +415,7 @@
 <td style="width: 180px;">fieldsToDisplay</td>
 <td style="width: 460px;">
 <p>Fields to display in the search results, in array format.</p>
-<p>Example: <code>"Title,Incident Summary"</code></p>
+<p>Example: <code>"Title,Incident Summary"</code></p>
 </td>
 </tr>
 <tr>
@@ -450,7 +450,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 656px;" border="2" cellpadding="6">
 <thead>
@@ -474,7 +474,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-search-records applicationId=433 maxResults=1</code></p>
 <h5>Raw Output</h5>
@@ -510,7 +510,7 @@
 <p>Returns all application fields by application ID.</p>
 <h5>Base Command</h5>
 <p><code>archer-get-application-fields</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -526,7 +526,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 656px;" border="2" cellpadding="6">
 <thead>
@@ -542,7 +542,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-get-application-fields applicationId=433</code></p>
 <h5>Raw Output</h5>
@@ -573,7 +573,7 @@
 <p>Deletes an existing record from a specified application.</p>
 <h5>Base Command</h5>
 <p><code>archer-delete-record</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -600,10 +600,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-delete-record applicationId=423 contentId=227542</code></p>
 <h5>Raw Output</h5>
@@ -613,7 +613,7 @@
 <p>Returns mapping from list value name to list value ID.</p>
 <h5>Base Command</h5>
 <p><code>archer-get-field</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -633,10 +633,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-get-field applicationId=433 fieldID=16107</code></p>
 <h5>Raw Output</h5>
@@ -651,13 +651,13 @@
 <p>Returns all reports from Archer.</p>
 <h5>Base Command</h5>
 <p><code>archer-get-reports</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <p>There is no input for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-get-reports</code></p>
 <h5>Raw Output</h5>
@@ -679,7 +679,7 @@
 <p>Performs a statistic search by report GUID.</p>
 <h5>Base Command</h5>
 <p><code>archer-execute-statistic-search-by-report</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -699,7 +699,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 656px;" border="2" cellpadding="6">
 <thead>
@@ -715,7 +715,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-get-application-fields applicationId=433</code></p>
 <h5>Raw Output</h5>
@@ -754,7 +754,7 @@
 <p>Returns search criteria by report GUID.</p>
 <h5>Base Command</h5>
 <p><code>archer-get-search-options-by-guid</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -770,10 +770,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-get-search-options-by-guid reportGuid=246b1d4b294e46c4a4713853456234f7</code></p>
 <h5>Raw Output</h5>
@@ -835,7 +835,7 @@
 <p>Searches records by report GUID.</p>
 <h5>Base Command</h5>
 <p><code>archer-search-records-by-report</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -855,7 +855,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 656px;" border="2" cellpadding="6">
 <thead>
@@ -871,7 +871,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-search-records-by-report reportGuid=365121a3-6145-48ea-8a01-5d000c5c65cf</code></p>
 <h5>Raw Output</h5>
@@ -900,7 +900,7 @@
 <p>Returns mapping of fields by level ID.</p>
 <h5>Base Command</h5>
 <p><code>archer-get-mapping-by-level</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -916,10 +916,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-get-mapping-by-level level=232</code></p>
 <h5>Raw Output</h5>
@@ -940,7 +940,7 @@
 <p>Fetches specific incidents from Archer to the Cortex XSOAR War Room. You can also manually fetch automations.</p>
 <h5>Base Command</h5>
 <p><code>archer-manually-fetch-incident</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -962,10 +962,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-manually-fetch-incident applicationId=433 incidentIds=227536</code></p>
 <h5>Raw Output</h5>
@@ -981,7 +981,7 @@
 <p>Downloads a file from Archer to the Cortex XSOAR War Room context.</p>
 <h5>Base Command</h5>
 <p><code>archer-get-file</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -999,10 +999,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-get-file fileId=3</code></p>
 <h5>Raw Output</h5>
@@ -1012,7 +1012,7 @@
 <p>Uploads a file from Cortex XSOAR to Archer.</p>
 <h5>Base Command</h5>
 <p><code>archer-upload-file</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -1048,10 +1048,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-upload-file applicationId=433 contentId=227610 entryId=61@95</code></p>
 <h5>Raw Output</h5>
@@ -1061,7 +1061,7 @@
 <p>Adds data to the detailed analysis field.</p>
 <h5>Base Command</h5>
 <p><code>archer-add-to-detailed-analysis</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 665px;" border="2" cellpadding="6">
 <thead>
@@ -1097,10 +1097,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!archer-set-detailed-analysis applicationId=433 contentId=227610 value="test string"</code></p>
 <h5>Raw Output</h5>
@@ -1122,12 +1122,12 @@
 <tbody>
 <tr>
 <td style="width: 141px;">userInfo</td>
-<td style="width: 536px;">Username in the form of "Domain\username". For example, userInfo="mydomain\myusername"</td>
+<td style="width: 536px;">Username in the form of "Domain\username". For example, userInfo="mydomain\myusername"</td>
 <td style="width: 63px;">Required</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;">
 <thead>
@@ -1139,7 +1139,7 @@
 <tbody>
 <tr>
 <td>Archer.User.UserId</td>
-<td> User ID of the Archer user</td>
+<td> User ID of the Archer user</td>
 </tr>
 </tbody>
 </table>
@@ -1165,6 +1165,6 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>

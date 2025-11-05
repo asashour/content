@@ -10,9 +10,9 @@
 </ol>
 <h2>Configure Google Cloud Storage on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Google Cloud Storage.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -25,7 +25,7 @@
 </li>
 </ol>
 <ol start="4">
-<li>Click <strong>Test</strong> to validate the new instance.</li>
+<li>Click <strong>Test</strong> to validate the new instance.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -83,7 +83,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-list-buckets</pre>
 <h5>Human Readable Output</h5>
@@ -102,17 +102,17 @@
 <td style="width: 159px;">my-bucket</td>
 <td style="width: 209px;">2019-08-25T11:14:46</td>
 <td style="width: 219px;">2019-08-25T11:14:49</td>
-<td style="width: 108px;"> </td>
+<td style="width: 108px;"> </td>
 </tr>
 <tr>
 <td style="width: 159px;">another-bucket</td>
 <td style="width: 209px;">2019-09-01T15:31:45</td>
 <td style="width: 219px;">2019-09-01T17:52:23</td>
-<td style="width: 108px;"> </td>
+<td style="width: 108px;"> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_3951a5e9-88ad-4f26-b0d4-33bd27beb754">2. Retrieve bucket information</h3>
 <hr>
 <p>Retrieves bucket information.</p>
@@ -135,7 +135,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -168,7 +168,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-get-bucket bucket_name=my-bucket</pre>
 <h5>Human Readable Output</h5>
@@ -187,11 +187,11 @@
 <td style="width: 120px;">my-bucket</td>
 <td style="width: 226px;">2019-08-25T11:14:46</td>
 <td style="width: 233px;">2019-08-25T11:14:49</td>
-<td style="width: 116px;"> </td>
+<td style="width: 116px;"> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_9ea053ca-a54b-4bc1-9ae9-bedb511a7226">3. Create a new bucket</h3>
 <hr>
 <p>Creates a new bucket.</p>
@@ -234,7 +234,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-create-bucket bucket_name=my-bucket bucket_acl=publicRead default_object_acl=authenticatedRead</pre>
 <h5>Human Readable Output</h5>
@@ -266,7 +266,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-delete-bucket bucket_name=my-bucket force=true</pre>
 <h5>Human Readable Output</h5>
@@ -303,7 +303,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -376,7 +376,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-list-bucket-objects bucket_name=my-bucket prefix=some/path/ delimiter=/</pre>
 <h5>Human Readable Output</h5>
@@ -405,13 +405,13 @@
 <td>text/plain</td>
 <td>2019-08-25T11:15:48</td>
 <td>2019-08-25T11:15:48</td>
-<td> </td>
+<td> </td>
 <td>29</td>
 <td>TMPFaqwyxk3L8lVD+4GKXA==</td>
-<td> </td>
+<td> </td>
 <td>0B/wfQ==</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>/some/path/file2.txt</td>
@@ -419,17 +419,17 @@
 <td>text/plain</td>
 <td>2019-09-01T14:08:15</td>
 <td>2019-09-01T14:08:15</td>
-<td> </td>
+<td> </td>
 <td>29</td>
 <td>Ao3wKBgCODPKqSnqx2GGAc==</td>
-<td> </td>
+<td> </td>
 <td>xL/6R5==</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_2389134c-1da8-41b4-bd8e-b2b3f333b47b">6. Retrieve object data into a file</h3>
 <hr>
 <p>Retrieves object data into a file.</p>
@@ -462,7 +462,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-download-file bucket_name=my-bucket object_name=/some/path/file1.txt</pre>
 <h5>Human Readable Output</h5>
@@ -504,7 +504,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-upload-file entry_id=889@a7c34bf4-a552-49b2-83b6-e95590596286 bucket_name=my-bucket object_name=/some/path/my_file.txt object_acl=bucketOwnerRead</pre>
 <h5>Human Readable Output</h5>
@@ -531,7 +531,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -569,7 +569,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-list-bucket-policy bucket_name=my-bucket</pre>
 <h5>Human Readable Output</h5>
@@ -588,7 +588,7 @@
 <tr>
 <td style="width: 109px;">my-bucket</td>
 <td style="width: 232px;">project-owners-12345</td>
-<td style="width: 191px;"> </td>
+<td style="width: 191px;"> </td>
 <td style="width: 78px;">OWNER</td>
 <td style="width: 72px;">owners</td>
 </tr>
@@ -602,13 +602,13 @@
 <tr>
 <td style="width: 109px;">my-bucket</td>
 <td style="width: 232px;">allUsers</td>
-<td style="width: 191px;"> </td>
+<td style="width: 191px;"> </td>
 <td style="width: 78px;">WRITER</td>
-<td style="width: 72px;"> </td>
+<td style="width: 72px;"> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_592411ea-b01a-415c-aaeb-8cac6eeb1e20">9. Add a new entity to a bucket's Access Control List</h3>
 <hr>
 <p>Adds a new entity to a bucket's Access Control List. Note: use the gcs-put-bucket-policy command to update an existing entry.</p>
@@ -642,7 +642,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-create-bucket-policy bucket_name=my-bucket entity=user-alice@company.com role=Writer</pre>
 <h5>Human Readable Output</h5>
@@ -680,7 +680,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-put-bucket-policy bucket_name=my-bucket entity=user-alice@company.com role=Reader</pre>
 <h5>Human Readable Output</h5>
@@ -713,7 +713,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-delete-bucket-policy bucket_name=my-bucket entity=user-alice@company.com</pre>
 <h5>Human Readable Output</h5>
@@ -745,7 +745,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -788,7 +788,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-list-bucket-object-policy bucket_name=my-bucket object_name=/some/path/my_file.txt</pre>
 <h5>Human Readable Output</h5>
@@ -809,9 +809,9 @@
 <td>my-bucket</td>
 <td>/some/path/my_file.txt</td>
 <td>allAuthenticatedUsers</td>
-<td> </td>
+<td> </td>
 <td>READER</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>my-bucket</td>
@@ -823,7 +823,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_4afd8a99-18d7-4728-b00f-7d5a97c6fedc">13. Adds a new entity to an object's Access Control List</h3>
 <hr>
 <p>Adds a new entity to an object's Access Control List. Note: use the gcs-put-bucket-object-policy command to update an existing entry.</p>
@@ -862,7 +862,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-create-bucket-object-policy bucket_name=my-bucket object_name=/some/path/my_file.txt entity=allUsers role=Reader</pre>
 <h5>Human Readable Output</h5>
@@ -905,7 +905,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-put-bucket-object-policy bucket_name=my-bucket object_name=/some/path/my_file.txt entity=allUsers role=Owner</pre>
 <h5>Human Readable Output</h5>
@@ -943,7 +943,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-delete-bucket-object-policy bucket_name=my-bucket object_name=/some/path/my_file.txt entity=allUsers</pre>
 <h5>Human Readable Output</h5>
@@ -986,7 +986,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-copy-file source_bucket_name="my-bucket" destination_bucket_name="another-bucket" source_object_name="/some/path/my_file.txt"</pre>
 <h5>Human Readable Output</h5>
@@ -1021,7 +1021,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>gcs-block-public-access-bucket source_bucket_name="my-bucket" public_access_prevention="enforced"</pre>
 <h5>Human Readable Output</h5>

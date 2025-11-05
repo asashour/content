@@ -228,7 +228,7 @@ tasks:
       description: |-
         Example XDR command query:
         dataset = xdr_data|
-        filter event_type = NETWORK  and
+        filter event_type = NETWORK  and
         lowercase(actor_process_image_name) = "solarwinds.businesslayerhost*.exe" and
         action_external_hostname not contains "solarwinds.com" and action_external_hostname
         != "*.local" | fields causality_actor_process_image_path, actor_process_image_path,

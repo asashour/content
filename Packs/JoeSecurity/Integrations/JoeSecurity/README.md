@@ -23,10 +23,10 @@
 <hr>
 <p>Before you configure the integration, retrieve the API key from your Joe Security environment.</p>
 <ol>
-<li>Use this <a href="https://jbxcloud.joesecurity.org/">link</a> to log in to the Joe Security platform. </li>
+<li>Use this <a href="https://jbxcloud.joesecurity.org/">link</a> to log in to the Joe Security platform. </li>
 <li>Click the button in the top-right corner and select <strong>Settings</strong>.</li>
-<li>In the <strong>API Key</strong> section, select the <strong>I Agree</strong> checkbox. </li>
-<li>Click the <strong>Generate API key</strong> button.</li>
+<li>In the <strong>API Key</strong> section, select the <strong>I Agree</strong> checkbox. </li>
+<li>Click the <strong>Generate API key</strong> button.</li>
 <li>Copy the API key for later use.</li>
 </ol>
 <h2>Configure the Joe Security Integration on Cortex XSOAR</h2>
@@ -34,7 +34,7 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Joe Security.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: A textual name for the integration instance.</li>
@@ -46,7 +46,7 @@
 <li><strong>Cortex XSOAR engine</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
@@ -150,7 +150,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 306px; width: 660px;" border="2" cellpadding="6">
 <tbody>
@@ -233,8 +233,8 @@
 <td style="width: 156px;">DBotScore.Type</td>
 <td style="width: 166px;">String</td>
 <td style="width: 494px;">
-<p><em>url</em> - for URL samples</p>
-<p><em>file </em>- for anything not URL sample</p>
+<p><em>url</em> - for URL samples</p>
+<p><em>file </em>- for anything not URL sample</p>
 </td>
 </tr>
 <tr>
@@ -289,7 +289,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="width: 732px;" border="2" cellpadding="6">
 <thead>
@@ -374,8 +374,8 @@
 <td style="width: 197px;">DBotScore.Type</td>
 <td style="width: 66px;">string</td>
 <td style="width: 435px;">
-<p><em>url</em> - for URL samples</p>
-<p><em>file </em>- for anything not URL sample</p>
+<p><em>url</em> - for URL samples</p>
+<p><em>file </em>- for anything not URL sample</p>
 </td>
 </tr>
 <tr>
@@ -407,7 +407,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Raw Output</h5>
 <p>There is no raw output for this command.</p>
 <h3 id="h_1469370781091529576297072">Get analyses list</h3>
@@ -416,7 +416,7 @@
 <h5>Base Command</h5>
 <p><code>joe-list-analysis</code></p>
 <h5>Input</h5>
-<p>There is no input for this command. </p>
+<p>There is no input for this command. </p>
 <h5>Context Data</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -501,8 +501,8 @@
 <td style="width: 261px;">DBotScore.Type</td>
 <td style="width: 83px;">String</td>
 <td style="width: 364px;">
-<p><em>url</em> - for URL samples</p>
-<p><em>file </em>- for anything not URL sample</p>
+<p><em>url</em> - for URL samples</p>
+<p><em>file </em>- for anything not URL sample</p>
 </td>
 </tr>
 <tr>
@@ -534,7 +534,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Raw Output</h5>
 <p>There is no raw output for this command.</p>
 <h3 id="h_9039961881411529576308915">Submit sample for analysis</h3>
@@ -618,7 +618,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -703,8 +703,8 @@
 <td style="width: 261px;">DBotScore.Type</td>
 <td style="width: 90px;">String</td>
 <td style="width: 357px;">
-<p><em>url</em> - for URL samples</p>
-<p><em>file </em>- for anything not URL sample</p>
+<p><em>url</em> - for URL samples</p>
+<p><em>file </em>- for anything not URL sample</p>
 </td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Raw Output</h5>
 <p>There is no raw output for this command.</p>
 <h3 id="h_898892470261529821002111">Search Analyses</h3>
@@ -768,7 +768,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -853,8 +853,8 @@
 <td style="width: 235px;">DBotScore.Type</td>
 <td style="width: 102px;">String</td>
 <td style="width: 371px;">
-<p><em>url</em> - for URL samples</p>
-<p><em>file </em>- for anything not URL sample</p>
+<p><em>url</em> - for URL samples</p>
+<p><em>file </em>- for anything not URL sample</p>
 </td>
 </tr>
 <tr>
@@ -886,7 +886,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <p>There is no raw output for this command.</p>
 <h3 id="h_828752286601529821180424">Download a report</h3>
@@ -913,12 +913,12 @@
 <td style="width: 166px;">type</td>
 <td style="width: 174px;">Optional</td>
 <td style="width: 585px;">
-<p>Resource type to download, default is <em>html</em></p>
+<p>Resource type to download, default is <em>html</em></p>
 </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -961,7 +961,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <p>There is no raw output for this command.</p>
 <h3 id="h_875909818981529821491017">Download analysis file</h3>
@@ -986,7 +986,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="width: 742px;" border="2" cellpadding="6">
 <thead>
@@ -1035,7 +1035,7 @@
 <tr>
 <td style="width: 123px;">File.Type</td>
 <td style="width: 104px;">String</td>
-<td style="width: 481px;">File type (for example <em>PE</em>)</td>
+<td style="width: 481px;">File type (for example <em>PE</em>)</td>
 </tr>
 <tr>
 <td style="width: 123px;">File MD5</td>
@@ -1049,7 +1049,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <p>There is no raw output for this command.</p>
 <h3 id="h_4635149001851529821635082">Detonate a file</h3>
@@ -1128,7 +1128,7 @@
 </tr>
 </tbody>
 </table>
-<p>  </p>
+<p>  </p>
 <h5>Context Data</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -1213,8 +1213,8 @@
 <td style="width: 260px;">DBotScore.Type</td>
 <td style="width: 88px;">String</td>
 <td style="width: 360px;">
-<p><em>url</em> - for URL samples</p>
-<p><em>file </em>- for anything not URL sample</p>
+<p><em>url</em> - for URL samples</p>
+<p><em>file </em>- for anything not URL sample</p>
 </td>
 </tr>
 <tr>
@@ -1246,7 +1246,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Raw Output</h5>
 <p>There is no raw output for this command.</p>
 <h3 id="h_6515981772361529821644621">Detonate a URL</h3>
@@ -1320,7 +1320,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1405,8 +1405,8 @@
 <td style="width: 210px;">DBotScore.Type</td>
 <td style="width: 100px;">String</td>
 <td style="width: 398px;">
-<p><em>url</em> - for URL samples</p>
-<p><em>file </em>- for anything not URL sample</p>
+<p><em>url</em> - for URL samples</p>
+<p><em>file </em>- for anything not URL sample</p>
 </td>
 </tr>
 <tr>
@@ -1438,6 +1438,6 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <p>There is no raw output for this command.</p>

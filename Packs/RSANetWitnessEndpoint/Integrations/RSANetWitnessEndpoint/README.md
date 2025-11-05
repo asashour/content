@@ -3,13 +3,13 @@
 <hr>
 <p>RSA NetWitness Endpoint provides deep visibility beyond basic endpoint security solutions by monitoring and collecting activity across all of your endpoints—on and off your network.<br>Use this integration to access to information about endpoints, modules, and indicators.</p>
 <p>This integration was integrated and tested with RSA NetWitness Endpoint v4.0.</p>
-<p> </p>
+<p> </p>
 <h2>Configure RSA NetWitness Endpoint on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for RSA NetWitness Endpoint.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -19,7 +19,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URL and credentials.</li>
+<li>Click <strong>Test</strong> to validate the URL and credentials.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
@@ -95,7 +95,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -319,7 +319,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!netwitness-get-machines limit="100" includeMachineData="no" includeMachineIOCs="no" includeMachineModules="no"</pre>
 <h5>Context Example</h5>
@@ -377,7 +377,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>2. Get the GUID for a single machine</h3>
 <hr>
 <p>Get information on a specific machine.</p>
@@ -400,7 +400,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -544,7 +544,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!netwitness-get-machine machineGUID=abc123def456</pre>
 <h5>Context Example</h5>
@@ -643,7 +643,7 @@
 <td>8</td>
 <td>16</td>
 <td>False</td>
-<td> </td>
+<td> </td>
 <td>Not Contained</td>
 <td>True</td>
 <td>USA</td>
@@ -659,15 +659,15 @@
 <td>9/25/2018 1:27:01 PM</td>
 <td>xxx.xxx.xxx.xxx</td>
 <td>Microsoft Windows Server 2012 R2 Datacenter</td>
-<td> </td>
+<td> </td>
 <td>64-bit (x64)</td>
 <td>False</td>
-<td> </td>
+<td> </td>
 <td>4.4.0.6</td>
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>3. List IOCs for a specific machine</h3>
 <hr>
 <p>List IOCs for a specific machine.</p>
@@ -695,7 +695,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -751,7 +751,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -797,7 +797,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -845,7 +845,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!netwitness-get-machine-modules machineGUID= iocScoreGreaterThan="20" limit="50"</pre>
 <h5>Context Example</h5>
@@ -908,7 +908,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>5. Get information for a single machine module</h3>
 <hr>
 <p>Get information for a specific machine module.</p>
@@ -936,7 +936,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1040,7 +1040,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!netwitness-get-machine-module machineGUID= moduleID=</pre>
 <h5>Context Example</h5>
@@ -1176,7 +1176,7 @@
 </thead>
 <tbody>
 <tr>
-<td> </td>
+<td> </td>
 <td>AdobeARMHelper.exe</td>
 <td>C:\Program Files (x86)\Common Files\Adobe\ARM\1.0\Temp\242902160\AdobeARMHelper.exe</td>
 <td>AdobeARMHelper.exe</td>
@@ -1195,8 +1195,8 @@
 <td>1</td>
 <td>1</td>
 <td>0</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>Unknown</td>
 <td>False</td>
 <td>1/1/0001 12:00:00 AM</td>
@@ -1226,20 +1226,20 @@
 <td>Unknown</td>
 <td>None</td>
 <td>True</td>
-<td> </td>
+<td> </td>
 <td>False</td>
 <td>I386</td>
-<td> </td>
-<td> </td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
 <td>Valid: Adobe Systems, Incorporated</td>
 <td>3/21/2018 9:19:15 AM</td>
 <td>413.5 kB</td>
 <td>Neutral</td>
 <td>0</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>Unknown</td>
 <td>False</td>
 <td>True</td>
@@ -1270,7 +1270,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>6. Block list IP addresses</h3>
 <hr>
 <p>Add a list of IP addresses to block list.</p>
@@ -1293,7 +1293,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1324,7 +1324,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3>7. Block list domains</h3>
 <hr>
 <p>Add a list of domain block list.</p>
@@ -1347,7 +1347,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>

@@ -165,7 +165,7 @@ Checks the reputation of the given domain name.
 
 #### Command Example
 
-    domain domain="microsoftfaq.com" using-brand="Anomali ThreatStream v2" 
+    domain domain="microsoftfaq.com" using-brand="Anomali ThreatStream v2" 
 
 ##### Context Example
 
@@ -357,7 +357,7 @@ Checks the reputation of the given email address.
 
 #### Human Readable Output
 
-##### Email reputation for: foo@test.com
+##### Email reputation for: foo@test.com
 
 | Confidence | Source | Type | Status | Modified | Severity | Email |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1720,7 +1720,7 @@ Checks the reputation of the given URL.
 
 #### Human Readable Output
 
-##### URL reputation for: `http://194.147.35.172/mikey.mpsl`
+##### URL reputation for: `http://194.147.35.172/mikey.mpsl`
 
 | Address | Confidence | Source | Type | Status | Modified | Organization | Country | Severity |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

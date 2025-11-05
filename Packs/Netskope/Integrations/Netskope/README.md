@@ -1,6 +1,6 @@
 <!-- HTML_DOC -->
 <p>Use the Netskope integration to manage your Netskope events and alerts.</p>
-<p>This integration was integrated and tested with Netskope v51.</p>
+<p>This integration was integrated and tested with Netskope v51.</p>
 <h2>Prerequisites</h2>
 <p>You need to obtain the following Netskope information.</p>
 <ul>
@@ -11,7 +11,7 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Netskope.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -24,7 +24,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -55,7 +55,7 @@
 <tr>
 <td style="width: 161px;">starttime</td>
 <td style="width: 479px;">Query start time: timestamp or dd-mm-yyyyTHH:MM:SSZ (e.g., 31-12-1999T11:59:59Z)
-<p> </p>
+<p> </p>
 </td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 306px; width: 666px;" border="2" cellpadding="6">
 <tbody>
@@ -154,7 +154,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>{  
    "AccessMethod":"API Connector",
@@ -210,7 +210,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 306px; width: 666px;" border="2" cellpadding="6">
 <tbody>
@@ -244,7 +244,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Raw Output</h5>
 <pre>{  
    "App":"Microsoft Office 365 OneDrive for Business",

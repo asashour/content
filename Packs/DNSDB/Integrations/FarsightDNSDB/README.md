@@ -1,6 +1,6 @@
 This integration uses Farsight Security’s DNSDB solution to interactively lookup rich, historical DNS information – either as playbook tasks or through API calls in the War Room – to access rdata and rrset records.
 
-**To set up Farsight Security DNSDB to work with Cortex XSOAR:**
+**To set up Farsight Security DNSDB to work with Cortex XSOAR:**
 ----------------------------------------------------------------
 
 User will need DNSDB’s API key and service URL for connecting to the Cortex XSOAR server.

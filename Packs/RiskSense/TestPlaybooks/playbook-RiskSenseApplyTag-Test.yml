@@ -1,8 +1,8 @@
 id: RiskSense Apply Tag - Test
 version: -1
 name: RiskSense Apply Tag - Test
-description: This playbook uses the RiskSense integration and tests the various scenarios
-  of the "risksense-apply-tag" command.
+description: This playbook uses the RiskSense integration and tests the various scenarios
+  of the "risksense-apply-tag" command.
 starttaskid: "0"
 tasks:
   "0":

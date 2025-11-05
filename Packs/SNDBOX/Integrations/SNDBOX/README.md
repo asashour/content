@@ -1,5 +1,5 @@
 <!-- HTML_DOC -->
-<h2> </h2>
+<h2> </h2>
 <p>Use the SNDBOX integration to detect and analyze potentially malicious files.</p>
 <h2>SNDBOX Playbook</h2>
 <ul>
@@ -14,17 +14,17 @@
 <p>SNDBOX supports the following file types:</p>
 <ul>
 <li>
-<strong>Microsoft (2003 and earlier):</strong> doc, dot, xls, csv, xlt, xlm, ppt, pot, pps</li>
+<strong>Microsoft (2003 and earlier):</strong> doc, dot, xls, csv, xlt, xlm, ppt, pot, pps</li>
 <li>
-<strong>Microsoft (2007 and later):</strong> docx, docm, dotx, dotm, dotm, xlsx, xlsm, xltx, xltm, xlsb, xla, xlam, iqy, pptx, pptm, potx, ppsx, xml</li>
+<strong>Microsoft (2007 and later):</strong> docx, docm, dotx, dotm, dotm, xlsx, xlsm, xltx, xltm, xlsb, xla, xlam, iqy, pptx, pptm, potx, ppsx, xml</li>
 <li>
-<strong>Other:</strong> pe32, rtf, pdf, vbs, vbe, ps1, js, lnk, html, bat</li>
+<strong>Other:</strong> pe32, rtf, pdf, vbs, vbe, ps1, js, lnk, html, bat</li>
 </ul>
 <h2>Configure SNDBOX on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for SNDBOX.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -36,10 +36,10 @@
 <li><strong>Verbose (show log in case of error)</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_807880410631544531950786">Check SNDBOX status: sndbox-is-online</a></li>
 <li><a href="#h_6555639421231544531955045">Get information for an analysis: sndbox-analysis-info</a></li>
@@ -54,7 +54,7 @@
 <h5>Base Command</h5>
 <p><code>sndbox-is-online</code></p>
 <h5>Input</h5>
-<p>There is no input for this command. </p>
+<p>There is no input for this command. </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h3 id="h_6555639421231544531955045">2. Get information for an analysis</h3>
@@ -79,7 +79,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -182,7 +182,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sndbox-analysis-info analysis_id="65577395-48d8-4d51-bc97-bc2486f49ca0"</code></pre>
 <h5>Context Example</h5>
@@ -216,7 +216,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -309,7 +309,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sndbox-analysis-submit-sample file_id="288@670"</code></pre>
 <h5>Context Example</h5>
@@ -343,7 +343,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -386,7 +386,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sndbox-download-report analysis_id=65577395-48d8-4d51-bc97-bc2486f49ca0 type=json</code></pre>
 <h5>Context Example</h5>
@@ -415,7 +415,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -513,8 +513,8 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
-<h5> </h5>
+<h5> </h5>
+<h5> </h5>
 <h3 id="h_8143433413691544531970764">6. Download the sample file of an analysis</h3>
 <hr>
 <p>Download the sample file of an analysis. For security reasons, the file extension will be .dontrun.</p>
@@ -537,7 +537,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -600,7 +600,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sndbox-download-sample analysis_id=65577395-48d8-4d51-bc97-bc2486f49ca0</code></pre>
 <h5>Context Example</h5>

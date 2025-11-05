@@ -3,21 +3,21 @@
 <p>Use the BlueCat integration to enrich IP addresses and manage response policies.</p>
 <h2>Configure BluecatAddressManager on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for BluecatAddressManager.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li><strong>Incident type</strong></li>
-<li><strong>Server URL (e.g.,<span> </span><a href="https://192.168.0.1/" rel="nofollow">https://192.168.0.1</a>)</strong></li>
+<li><strong>Server URL (e.g.,<span> </span><a href="https://192.168.0.1/" rel="nofollow">https://192.168.0.1</a>)</strong></li>
 <li><strong>Username</strong></li>
 <li><strong>Trust any certificate (insecure)</strong></li>
 <li><strong>Use system proxy</strong></li>
 <li><strong>Configuration Name</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -51,7 +51,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -114,7 +114,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>bluecat-am-query-ip ip="10.0.0.10"</pre>
 <h5>Context Example</h5>
@@ -226,7 +226,7 @@
 <tbody>
 <tr>
 <td style="width: 53px;">100923</td>
-<td style="width: 47px;"> </td>
+<td style="width: 47px;"> </td>
 <td style="width: 38px;">IPv4</td>
 <td style="width: 69px;">10.0.0.10</td>
 <td style="width: 51px;">STATIC</td>
@@ -234,7 +234,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Parents Details:</h3>
 <table style="width: 934px;" border="2">
 <thead>
@@ -332,7 +332,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_859247e3-9b45-4b4b-850e-3295e96c2f98">2. Get all response policies</h3>
 <hr>
 <p>Returns all response policies.</p>
@@ -360,7 +360,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -398,7 +398,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>bluecat-am-get-response-policies start="0" count="30"</pre>
 <h5>Context Example</h5>
@@ -440,7 +440,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_e903027d-e30c-4d2b-8b1c-044ae5068495">3. Search response policies by domain</h3>
 <hr>
 <p>Searches all response policies in which the given domain is included.</p>
@@ -463,7 +463,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -501,7 +501,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>bluecat-am-search-response-policies-by-domain domain="demisto.com"</pre>
 <h5>Human Readable Output</h5>
@@ -533,7 +533,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -567,7 +567,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -596,7 +596,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -644,7 +644,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !bluecat-am-get-range-by-ip ip=10.0.0.11
 </pre>

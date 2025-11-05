@@ -1,18 +1,18 @@
 <!-- HTML_DOC -->
 <p>Use the ThreatX integration to enrich intel and automate enforcement actions on the ThreatX Next Gen WAF.</p>
-<p> </p>
+<p> </p>
 <h2>Use Cases</h2>
 <ul>
 <li>Add and remove CIDR ranges and IP addresses to various block lists or the allow list</li>
 <li>Gather Entity metadata for intel enrichment and DBot scoring</li>
 <li>Set Entity notes for SOC integration or further automation</li>
 </ul>
-<p> </p>
+<p> </p>
 <h2>Configure ThreatX on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for ThreatX.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -27,12 +27,12 @@
 <li><strong>Trust any certificate (not secure)</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
-<p> </p>
+<p> </p>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
-<p> </p>
+<p> </p>
 <ol>
 <li><a href="#h_59c15eb9-7d02-4619-bf4c-928361850aed" target="_self">Temporarily block an IP address or CIDR: threatx-block-ip</a></li>
 <li><a href="#h_4a194e38-057c-458d-9a99-1be7321f3824" target="_self">Unblock an IP address or CIDR: threatx-unblock-ip</a></li>
@@ -44,16 +44,16 @@
 <li><a href="#h_882e9901-cf9e-4022-925f-7fffe952f323" target="_self">Get entity notes: threatx-get-entity-notes</a></li>
 <li><a href="#h_5f86c9a3-44b4-40ab-b81d-8c5ce83a2efe" target="_self">Add a note to an entity: threatx-add-entity-note</a></li>
 </ol>
-<p> </p>
+<p> </p>
 <h3 id="h_59c15eb9-7d02-4619-bf4c-928361850aed">1. Temporarily block an IP address or CIDR</h3>
 <hr>
-<p> </p>
+<p> </p>
 <p>Temporarily blocks an IP address or CIDR.</p>
-<p> </p>
+<p> </p>
 <h5>Base Command</h5>
-<p> </p>
+<p> </p>
 <p><code>threatx-block-ip</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="width: 749px;">
 <thead>
@@ -76,8 +76,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Context Output </h5>
+<p> </p>
+<h5>Context Output </h5>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -94,11 +94,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Command Example </h5>
+<p> </p>
+<h5>Command Example </h5>
 <pre>!threatx-block-ip ip=12.12.12.12
 </pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "IP": [
@@ -108,7 +108,7 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table border="2">
 <thead>
@@ -122,13 +122,13 @@
 </tr>
 </tbody>
 </table>
-<p>  </p>
+<p>  </p>
 <h3 id="h_4a194e38-057c-458d-9a99-1be7321f3824">2. Unblock an IP address or CIDR</h3>
 <hr>
 <p>Unblocks a blocked IP address or CIDR.</p>
 <h5>Base Command</h5>
 <p><code>threatx-unblock-ip</code></p>
-<h5>Input </h5>
+<h5>Input </h5>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -145,7 +145,7 @@
 </tr>
 </tbody>
 </table>
-<p>  </p>
+<p>  </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -163,11 +163,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Command Example </h5>
+<p> </p>
+<h5>Command Example </h5>
 <pre>!threatx-unblock-ip ip=12.12.12.12
 </pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "IP": [
@@ -177,7 +177,7 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table>
 <thead>
@@ -191,10 +191,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h3 id="h_b6f120d1-595a-46a0-b881-c768cb198c85">3. Block list an IP address or CIDR </h3>
+<p> </p>
+<h3 id="h_b6f120d1-595a-46a0-b881-c768cb198c85">3. Block list an IP address or CIDR </h3>
 <hr>
-<p>Adds an IP address or CIDR to the block list. </p>
+<p>Adds an IP address or CIDR to the block list. </p>
 <h5>Base Command</h5>
 <p><code>threatx-blacklist-ip</code></p>
 <h5>Input</h5>
@@ -219,7 +219,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -237,11 +237,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!threatx-blacklist-ip ip=12.12.12.12
 </pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "IP": [
@@ -251,7 +251,7 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table border="2">
 <thead>
@@ -265,7 +265,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_1f19f572-dfb3-46b4-a19d-b3a883af1ddc">4. Remove an IP address or CIDR from the block list</h3>
 <hr>
 <p>Removes an IP address or CIDR from the block list.</p>
@@ -288,8 +288,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Context Output </h5>
+<p> </p>
+<h5>Context Output </h5>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -306,7 +306,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!threatx-unblacklist-ip ip=12.12.12.12
 </pre>
@@ -319,7 +319,7 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table border="2">
 <thead>
@@ -333,10 +333,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h3 id="h_4c6d37d6-b0d3-4cb0-8b4f-1d27f8b0773f">5. Add an IP address or CIDR to allow list</h3>
+<p> </p>
+<h3 id="h_4c6d37d6-b0d3-4cb0-8b4f-1d27f8b0773f">5. Add an IP address or CIDR to allow list</h3>
 <hr>
-<p> Adds an IP address or CIDR to the allow list.</p>
+<p> Adds an IP address or CIDR to the allow list.</p>
 <h5>Base Command</h5>
 <p><code>threatx-whitelist-ip</code></p>
 <h5>Input</h5>
@@ -361,8 +361,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Context Output </h5>
+<p> </p>
+<h5>Context Output </h5>
 <table style="width: 750px;">
 <thead>
 <tr>
@@ -379,11 +379,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Command Example </h5>
+<p> </p>
+<h5>Command Example </h5>
 <pre>!threatx-whitelist-ip ip=12.12.12.12
 </pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "IP": [
@@ -393,7 +393,7 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table border="2">
 <thead>
@@ -407,10 +407,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_3de39027-25e1-47c2-94a1-3273d5a306ea">6. Remove an IP address or CIDR from the allow list</h3>
 <hr>
-<p>Removes an IP address or CIDR from the allow list. </p>
+<p>Removes an IP address or CIDR from the allow list. </p>
 <h5>Base Command</h5>
 <p><code>threatx-unwhitelist-ip</code></p>
 <h5>Input</h5>
@@ -430,8 +430,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Context Output </h5>
+<p> </p>
+<h5>Context Output </h5>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -448,11 +448,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!threatx-unwhitelist-ip ip=12.12.12.12
 </pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "IP": [
@@ -462,7 +462,7 @@
     ]
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table border="2">
 <thead>
@@ -476,7 +476,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_2ef4b677-f78b-4551-9145-62cf54e475c0">7. Get entity information</h3>
 <hr>
 <p>Returns high-level entity information by Entity ID, Entity Name, or Entity IP.</p>
@@ -514,8 +514,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Context Output </h5>
+<p> </p>
+<h5>Context Output </h5>
 <table style="width: 749px;">
 <thead>
 <tr>
@@ -547,11 +547,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Command Example </h5>
+<p> </p>
+<h5>Command Example </h5>
 <pre>!threatx-get-entities timeframe=1-Day entity_name=CynicalGraaf,OveconfidentRas
 </pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Threatx": {
@@ -576,7 +576,7 @@
     }
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table style="width: 595px;" border="2">
 <thead>
@@ -602,10 +602,10 @@
 </tr>
 </tbody>
 </table>
-<p>  </p>
+<p>  </p>
 <h3 id="h_882e9901-cf9e-4022-925f-7fffe952f323">8. Get entity notes</h3>
 <hr>
-<p>Returns the notes attached to an entity by Entity ID. </p>
+<p>Returns the notes attached to an entity by Entity ID. </p>
 <h5>Base Command</h5>
 <p><code>threatx-get-entity-notes</code></p>
 <h5>Input</h5>
@@ -625,7 +625,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -658,11 +658,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5>Command Example </h5>
+<p> </p>
+<h5>Command Example </h5>
 <pre>!threatx-get-entity-notes entity_id=566056709675514809
 </pre>
-<p> </p>
+<p> </p>
 <h5>Context Example</h5>
 <pre>{
     "Threatx": {
@@ -682,7 +682,7 @@
     }
 }
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table border="2">
 <thead>
@@ -720,7 +720,7 @@
 </tr>
 </tbody>
 </table>
-<p>  </p>
+<p>  </p>
 <h3 id="h_5f86c9a3-44b4-40ab-b81d-8c5ce83a2efe">9. Add a note to an entity</h3>
 <hr>
 <p>Adds a new note to an entity.</p>
@@ -748,13 +748,13 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p>There is no context output for this command. </p>
+<p>There is no context output for this command. </p>
 <h5>Command Example</h5>
 <pre>!threatx-add-entity-note entity_id=566056709675514809 message="test note."
 </pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table border="2">
 <thead>

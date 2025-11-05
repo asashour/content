@@ -310,7 +310,7 @@ def main():
                         }
                     },
                 },
-                "search_text": "log = [intel notice psfile_analytics ] cluster src_ip on [log]",  # noqa: RUF001
+                "search_text": "log = [intel notice psfile_analytics ] cluster src_ip on [log]",  # noqa: RUF001
             }
 
             response = requests.post(
@@ -340,7 +340,7 @@ def main():
                         }
                     },
                 },
-                "search_text": "log = [intel notice psfile_analytics ] cluster dest_ip on [log]",  # noqa: RUF001
+                "search_text": "log = [intel notice psfile_analytics ] cluster dest_ip on [log]",  # noqa: RUF001
             }
 
             response = requests.post(

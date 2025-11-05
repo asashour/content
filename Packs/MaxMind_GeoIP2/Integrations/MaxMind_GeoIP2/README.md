@@ -2,9 +2,9 @@
 <p>This integration was integrated and tested with MaxMind GeoIP2 v2.1.</p>
 <h2>Configure MaxMind GeoIP2 on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for MaxMind GeoIP2.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -15,15 +15,15 @@
 <li><strong>Use system proxy</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 <li>
-<strong>Service Version</strong>: Denotes what level of detail for the results. There are three options <code>Country</code>, <code>City</code>, and <code>Insights</code>. Note that each version has a different cost per API call.</li>
+<strong>Service Version</strong>: Denotes what level of detail for the results. There are three options <code>Country</code>, <code>City</code>, and <code>Insights</code>. Note that each version has a different cost per API call.</li>
 <li>
 <strong>Base URL</strong>: The API endpoint.</li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_53137430431546844848711">Check the reputation of an IP address: ip</a></li>
 </ol>
@@ -49,7 +49,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -172,7 +172,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!ip ip="8.8.8.8"</code></p>
 <h5>Context Example</h5>

@@ -32,19 +32,19 @@
 <li>Click <strong>Import CSR</strong> and select the CSR file you created previously.</li>
 <li>Select your certificate and click <strong>Export Certificate</strong>.<br>This generates a CRT file.</li>
 <li>Add your certificate to <a href="https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html" target="_blank" rel="noopener">Restrict Send Certificates</a> and <a href="https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html" target="_blank" rel="noopener">Restrict Receive Certificates</a>.</li>
-<li>In Cortex XSOAR, search for <strong>McAfee Active Response</strong> integration and click <strong>Add instance</strong>.
+<li>In Cortex XSOAR, search for <strong>McAfee Active Response</strong> integration and click <strong>Add instance</strong>.
 <ul>
 <li>
-<strong>Broker CA certificates content</strong> - The content of the <code>brokercerts.crt</code>
+<strong>Broker CA certificates content</strong> - The content of the <code>brokercerts.crt</code>
 </li>
 <li>
-<strong>Client certificates content</strong> - The content of the CRT file you created previously.</li>
+<strong>Client certificates content</strong> - The content of the CRT file you created previously.</li>
 <li>
-<strong>Client private key path</strong> - The content of the private key file you created previously.</li>
+<strong>Client private key path</strong> - The content of the private key file you created previously.</li>
 <li>
-<strong>Brokers urls</strong> - Broker server IP address, port: 8883.</li>
+<strong>Brokers urls</strong> - Broker server IP address, port: 8883.</li>
 <li>
-<strong>Use Load-Balancing Group</strong> - Should be enabled.</li>
+<strong>Use Load-Balancing Group</strong> - Should be enabled.</li>
 </ul>
 </li>
 </ol>
@@ -54,19 +54,19 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for McAfee Active Response.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Broker CA certificates content (see <code>brokercerts.crt</code> in the Deatiled Instructions section)</strong></li>
-<li><strong>Client certificates content (see <code>client.crt</code> in the Deatiled Instructions section)</strong></li>
-<li><strong>Client private key content (see <code>client.key</code> in the Deatiled Instructions section)</strong></li>
-<li><strong>Brokers URLs (CSV list in the form of - [ssl://][:port]) - Get the hostname and port from <code>brokerlist.properties</code> file in the Deatiled Instructions section. Note that the broker should be reachable from Cortex XSOAR server.</strong></li>
+<li><strong>Broker CA certificates content (see <code>brokercerts.crt</code> in the Deatiled Instructions section)</strong></li>
+<li><strong>Client certificates content (see <code>client.crt</code> in the Deatiled Instructions section)</strong></li>
+<li><strong>Client private key content (see <code>client.key</code> in the Deatiled Instructions section)</strong></li>
+<li><strong>Brokers URLs (CSV list in the form of - [ssl://][:port]) - Get the hostname and port from <code>brokerlist.properties</code> file in the Deatiled Instructions section. Note that the broker should be reachable from Cortex XSOAR server.</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -129,12 +129,12 @@
 </tr>
 <tr>
 <td style="width: 132px;">outputs</td>
-<td style="width: 537px;">CSV fields (outputs). Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields command for all collectors’ outputs. If not supplied, all outputs are displayed.</td>
+<td style="width: 537px;">CSV fields (outputs). Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields command for all collectors’ outputs. If not supplied, all outputs are displayed.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 132px;">filter-by</td>
-<td style="width: 537px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
+<td style="width: 537px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -144,14 +144,14 @@
 </tr>
 <tr>
 <td style="width: 132px;">filter-value</td>
-<td style="width: 537px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 537px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -180,7 +180,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td style="width: 132px;">filter-by</td>
-<td style="width: 537px;">Field name (output) of <code>filter_collector</code> to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields.</td>
+<td style="width: 537px;">Field name (output) of <code>filter_collector</code> to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -315,14 +315,14 @@
 </tr>
 <tr>
 <td style="width: 132px;">filter-value</td>
-<td style="width: 537px;">Filtering value of the <code>filter-by</code> field</td>
+<td style="width: 537px;">Filtering value of the <code>filter-by</code> field</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-2">Context Output</h5>
 </div>
@@ -346,7 +346,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-2">Command Example</h5>
 </div>
@@ -422,7 +422,7 @@
 <tbody>
 <tr>
 <td style="width: 144px;">filter-by</td>
-<td style="width: 525px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors’ outputs.</td>
+<td style="width: 525px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors’ outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -432,14 +432,14 @@
 </tr>
 <tr>
 <td style="width: 144px;">filter-value</td>
-<td style="width: 525px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 525px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-3">Context Output</h5>
 </div>
@@ -483,7 +483,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-3">Command Example</h5>
 </div>
@@ -561,7 +561,7 @@
 <tbody>
 <tr>
 <td style="width: 141px;">filter-by</td>
-<td style="width: 528px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
+<td style="width: 528px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -571,14 +571,14 @@
 </tr>
 <tr>
 <td style="width: 141px;">filter-value</td>
-<td style="width: 528px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 528px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-4">Context Output</h5>
 </div>
@@ -662,7 +662,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-4">Command Example</h5>
 </div>
@@ -748,7 +748,7 @@
 <tbody>
 <tr>
 <td style="width: 130px;">filter-by</td>
-<td style="width: 539px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
+<td style="width: 539px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -758,14 +758,14 @@
 </tr>
 <tr>
 <td style="width: 130px;">filter-value</td>
-<td style="width: 539px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 539px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-5">Context Output</h5>
 </div>
@@ -804,7 +804,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-5">Command Example</h5>
 </div>
@@ -840,7 +840,7 @@
 <tbody>
 <tr>
 <td style="width: 155px;">filter-by</td>
-<td style="width: 514px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
+<td style="width: 514px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -850,14 +850,14 @@
 </tr>
 <tr>
 <td style="width: 155px;">filter-value</td>
-<td style="width: 514px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 514px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-6">Context Output</h5>
 </div>
@@ -921,7 +921,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-6">Command Example</h5>
 </div>
@@ -957,7 +957,7 @@
 <tbody>
 <tr>
 <td style="width: 141px;">filter-by</td>
-<td style="width: 528px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
+<td style="width: 528px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -967,14 +967,14 @@
 </tr>
 <tr>
 <td style="width: 141px;">filter-value</td>
-<td style="width: 528px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 528px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-7">Context Output</h5>
 </div>
@@ -1033,7 +1033,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-7">Command Example</h5>
 </div>
@@ -1069,7 +1069,7 @@
 <tbody>
 <tr>
 <td style="width: 135px;">filter-by</td>
-<td style="width: 534px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
+<td style="width: 534px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -1079,14 +1079,14 @@
 </tr>
 <tr>
 <td style="width: 135px;">filter-value</td>
-<td style="width: 534px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 534px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-8">Context Output</h5>
 </div>
@@ -1150,7 +1150,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-8">Command Example</h5>
 </div>
@@ -1240,7 +1240,7 @@
 <tbody>
 <tr>
 <td style="width: 143px;">filter-by</td>
-<td style="width: 526px;">Field name (output) to filter by (e.g. ip_address). Run <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> to view all collectors and fields command for all collectors outputs.</td>
+<td style="width: 526px;">Field name (output) to filter by (e.g. ip_address). Run <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> to view all collectors and fields command for all collectors outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -1250,14 +1250,14 @@
 </tr>
 <tr>
 <td style="width: 143px;">filter-value</td>
-<td style="width: 526px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 526px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-9">Context Output</h5>
 </div>
@@ -1306,7 +1306,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-9">Command Example</h5>
 </div>
@@ -1378,7 +1378,7 @@
 <tbody>
 <tr>
 <td style="width: 136px;">filter-by</td>
-<td style="width: 533px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
+<td style="width: 533px;">Field name (output) to filter by, e.g., ip_address. Run the <a href="#get-a-list-of-collectors" target="_self"><code>mar-collectors-list</code></a> command to view all collectors and fields for all collectors outputs.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -1388,14 +1388,14 @@
 </tr>
 <tr>
 <td style="width: 136px;">filter-value</td>
-<td style="width: 533px;">Filtering value of the <code>filter-by</code> field.</td>
+<td style="width: 533px;">Filtering value of the <code>filter-by</code> field.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-10">Context Output</h5>
 </div>
@@ -1429,7 +1429,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-10">Command Example</h5>
 </div>

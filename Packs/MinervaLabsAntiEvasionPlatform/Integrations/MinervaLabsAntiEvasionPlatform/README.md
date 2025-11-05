@@ -30,13 +30,13 @@
 <div class="cl-preview-section">
 <ol>
 <li>
-<p>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</p>
+<p>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</p>
 </li>
 <li>
 <p>Search for Minerva Labs Anti-Evasion Platform.</p>
 </li>
 <li>
-<p>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.</p>
+<p>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.</p>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -49,7 +49,7 @@
 </ul>
 </li>
 <li>
-<p>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</p>
+<p>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</p>
 </li>
 </ol>
 </div>
@@ -131,7 +131,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -185,7 +185,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -224,7 +224,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -271,7 +271,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -325,7 +325,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -364,7 +364,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -411,7 +411,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -465,7 +465,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -508,7 +508,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -555,7 +555,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -599,7 +599,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -644,7 +644,7 @@
 <td>Default Group</td>
 <td>Windows</td>
 <td>172.16.0.182</td>
-<td> </td>
+<td> </td>
 <td>Administrator</td>
 <td>2019-05-13T09:48:48.6032188</td>
 <td>2.8.0.5173</td>
@@ -656,7 +656,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -734,7 +734,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -775,7 +775,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -843,7 +843,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -882,7 +882,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -919,7 +919,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -939,7 +939,7 @@
 <h5 id="human-readable-output-6">Human Readable Output</h5>
 </div>
 <div class="cl-preview-section">
-<p>Cortex XSOAR outputs:<span> </span><code>"Vaccine '9fef012d-b066-4dc3-a912-8f6613e5bef0' was deleted"</code></p>
+<p>Cortex XSOAR outputs:<span> </span><code>"Vaccine '9fef012d-b066-4dc3-a912-8f6613e5bef0' was deleted"</code></p>
 </div>
 <div class="cl-preview-section">
 <h3 id="get-all-exclusions">8. Get all exclusions</h3>
@@ -1011,7 +1011,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1050,7 +1050,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1092,7 +1092,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1112,7 +1112,7 @@
 <h5 id="human-readable-output-8">Human Readable Output</h5>
 </div>
 <div class="cl-preview-section">
-<p>Cortex XSOAR outputs:<span> </span><code>"Exclusion a2ea76c5-95f5-4f40-88f6-bac40ce6d685 was deleted"</code></p>
+<p>Cortex XSOAR outputs:<span> </span><code>"Exclusion a2ea76c5-95f5-4f40-88f6-bac40ce6d685 was deleted"</code></p>
 </div>
 <div class="cl-preview-section">
 <h3 id="move-all-events-from-archive-to-new-event-state">10. Move all events from Archive to New event state</h3>
@@ -1150,7 +1150,7 @@
 <h5 id="human-readable-output-9">Human Readable Output</h5>
 </div>
 <div class="cl-preview-section">
-<p>Cortex XSOAR outputs:<span> </span><code>"Events were un-archived"</code></p>
+<p>Cortex XSOAR outputs:<span> </span><code>"Events were un-archived"</code></p>
 </div>
 <div class="cl-preview-section">
 <h2 id="known-limitations">Known Limitations</h2>

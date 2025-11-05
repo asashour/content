@@ -1,5 +1,5 @@
 <!-- HTML_DOC -->
-<p> </p>
+<p> </p>
 <h2>Overview</h2>
 <hr>
 <p>Use the Salesforce integration to search, query, and add new objects (tasks, accounts, cases, and so on) to Salesforce directly from Cortex XSOAR.</p>
@@ -7,27 +7,27 @@
 <p>The <em><strong>fetch incident</strong></em> option enables you to monitor the creation of new Salesforce cases and manage them in Cortex XSOAR.</p>
 <h2>Use cases</h2>
 <hr>
-<p><strong>Search for data:</strong> !salesforce-search pattern=”1234”</p>
+<p><strong>Search for data:</strong> !salesforce-search pattern=”1234”</p>
 <p>This command will return all relevant objects containing the string 1234 as a part of their data.</p>
-<p><strong>Querying the data base:</strong> !salesforce-query query=“SELECT Subject,Description FROM User WHERE CreatedDate&gt;2018-01-01T00:00:00Z”</p>
+<p><strong>Querying the data base:</strong> !salesforce-query query=“SELECT Subject,Description FROM User WHERE CreatedDate&gt;2018-01-01T00:00:00Z”</p>
 <p>This command will return the subject and description of all cases that were created in 2018.</p>
-<p><strong>Creating Cases:</strong> !salesforce-add-case status="On Hold" subject="adding case from command add-case" type="Feature Request" priority=Low</p>
+<p><strong>Creating Cases:</strong> !salesforce-add-case status="On Hold" subject="adding case from command add-case" type="Feature Request" priority=Low</p>
 <p>This command will create a new Salesforce case with the given data.</p>
-<p><strong>Submitting Chatter message:</strong> !salesforce-push-comment oid=5003600000Smg4sAAB text="adding comment to case" link="google.com"</p>
+<p><strong>Submitting Chatter message:</strong> !salesforce-push-comment oid=5003600000Smg4sAAB text="adding comment to case" link="google.com"</p>
 <p>This command will add a new comment to the object oid and result with the following comment.<br><a href="../../doc_files/44449362-98450c80-a5f6-11e8-94e0-6a5b31093efb.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/44449362-98450c80-a5f6-11e8-94e0-6a5b31093efb.png" alt="image"></a></p>
 <h2>Configure Salesforce to Work with Cortex XSOAR</h2>
 <hr>
 <ol>
 <li>Add a new connected App in Salesforce. For more information, see the <a href="https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_defining_remote_access_applications.htm">Salesforce documentation</a>.</li>
-<li>If you already have a connected App, navigate to <strong>Setup</strong> &gt; <strong>App Manager</strong> and select the correct App from the list, and click <strong>View</strong>.</li>
-<li>You can find the Consumer Key / Secret under <strong>API (Enable OAuth Settings).</strong><br>For detailed instructions see the <a href="#h_5753070501321535544438325">Credentials walkthrough</a> section.</li>
+<li>If you already have a connected App, navigate to <strong>Setup</strong> &gt; <strong>App Manager</strong> and select the correct App from the list, and click <strong>View</strong>.</li>
+<li>You can find the Consumer Key / Secret under <strong>API (Enable OAuth Settings).</strong><br>For detailed instructions see the <a href="#h_5753070501321535544438325">Credentials walkthrough</a> section.</li>
 </ol>
 <h2>Configure the Salesforce Integration on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers `&` Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers `&` Services</strong>.</li>
 <li>Search for Salesforce.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -46,7 +46,7 @@
 <li><strong>Incident type</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Fetched Incidents Data</h2>
 <hr>
@@ -91,7 +91,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -294,7 +294,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_9372658171001536046400797">2. Perform a query using SOQL</h3>
 <hr>
 <p>Query Salesforce with SOQL</p>
@@ -317,7 +317,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -344,7 +344,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -547,7 +547,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <h5>Context Example</h5>
 <h5>Human Readable Output</h5>
@@ -578,7 +578,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -781,7 +781,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_4613699273761536046418436">5. Create an object</h3>
 <hr>
 <p>Create new object</p>
@@ -809,7 +809,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -1012,7 +1012,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_7581669984651536046423826">6. Add a comment to chatter</h3>
 <hr>
 <p>Add a comment to chatter</p>
@@ -1045,7 +1045,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -1093,7 +1093,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><a href="../../doc_files/44452576-874cc900-a5ff-11e8-9c5b-4ce0f75ae3f9.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/44452576-874cc900-a5ff-11e8-9c5b-4ce0f75ae3f9.png" alt="image"></a></p>
 <h5>Context Example</h5>
@@ -1125,7 +1125,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1193,7 +1193,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><a href="../../doc_files/44452464-43f25a80-a5ff-11e8-918a-7efb4af4ea29.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/44452464-43f25a80-a5ff-11e8-918a-7efb4af4ea29.png" alt="image"></a></p>
 <h5>Context Example</h5>
@@ -1245,7 +1245,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1313,7 +1313,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_4819007717301536046484895">9. Update a case</h3>
 <hr>
 <p>Update case fields</p>
@@ -1371,7 +1371,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -1439,7 +1439,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_1066577298151536046491766">10. Get all cases</h3>
 <hr>
 <p>Get all cases</p>
@@ -1476,7 +1476,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1544,7 +1544,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><a href="../../doc_files/44452804-1bb72b80-a600-11e8-9ab0-85b6fb631091.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/44452804-1bb72b80-a600-11e8-9ab0-85b6fb631091.png" alt="image"></a></p>
 <h3 id="h_2235322109811536046505155">12. Add a comment to a chatter thread</h3>
@@ -1574,7 +1574,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1602,7 +1602,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_33067020410621536046523776">13. Delete a case</h3>
 <hr>
 <p>Delete a specified on a case. All arguments are optional, but you must specify at least one for the command to execute successfully.</p>
@@ -1630,23 +1630,23 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
-<p> </p>
+<h5> </h5>
+<p> </p>
 <h2>Troubleshooting</h2>
 <hr>
 <p><strong>Connection error</strong>:</p>
 <ul>
 <li>
 <p>This error indicates that there is a problem with the credentials or the IP connection to the app (see step 6-7 in Credentials walkthrough below).</p>
- <img src="../../doc_files/integration-Salesforce_mceclip1.png" width="308" height="123"><br><br>
+ <img src="../../doc_files/integration-Salesforce_mceclip1.png" width="308" height="123"><br><br>
 </li>
-<li>This error indicates a problem in the Costumer Key:<br><br> <img src="../../doc_files/integration-Salesforce_mceclip2.png" width="282" height="113"><br><br>
+<li>This error indicates a problem in the Costumer Key:<br><br> <img src="../../doc_files/integration-Salesforce_mceclip2.png" width="282" height="113"><br><br>
 </li>
-<li>This error indicates a problem in the Costumer Secret:<br><br> <img src="../../doc_files/integration-Salesforce_mceclip3.png" width="282" height="111"><br> </li>
+<li>This error indicates a problem in the Costumer Secret:<br><br> <img src="../../doc_files/integration-Salesforce_mceclip3.png" width="282" height="111"><br> </li>
 </ul>
 <h3 id="h_5753070501321535544438325">Credentials walkthrough:</h3>
-<p> 1. Open <strong>Setup</strong>.<br><br> <img src="../../doc_files/integration-Salesforce_mceclip4.png" width="206" height="136"></p>
-<p>2. Go to the App manager on the left side menu (use Quick Find for faster search).<br> <img src="../../doc_files/integration-Salesforce_mceclip5.png" width="238" height="108"></p>
+<p> 1. Open <strong>Setup</strong>.<br><br> <img src="../../doc_files/integration-Salesforce_mceclip4.png" width="206" height="136"></p>
+<p>2. Go to the App manager on the left side menu (use Quick Find for faster search).<br> <img src="../../doc_files/integration-Salesforce_mceclip5.png" width="238" height="108"></p>
 <p>3. Click “New Connected App” on the right side of the screen.</p>
 <p>4. Fill in the form as follows:</p>
 <ul>
@@ -1662,7 +1662,7 @@
 <p>6. In the information page on the APP that you will be forwarded to locate “<strong>API (Enable OAuth Settings)</strong>” and copy the consumer key and secret to the integration instance configuration.</p>
 <p>6. Go to “Manage Connected Apps”.<br><img src="../../doc_files/integration-Salesforce_mceclip6.png" width="165" height="162"></p>
 <p>7. Edit the new application and under “OAuth Policies” enable all IP address.</p>
-<p> <img src="../../doc_files/integration-Salesforce_mceclip7.png" width="486" height="37"> </p>
+<p> <img src="../../doc_files/integration-Salesforce_mceclip7.png" width="486" height="37"> </p>
 ### salesforce-get-casecomment
 
 ***

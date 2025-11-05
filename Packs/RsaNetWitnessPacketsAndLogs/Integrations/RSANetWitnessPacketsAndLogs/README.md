@@ -2,7 +2,7 @@
 <h2>Overview</h2>
 <p>Use the RSA NetWitness Logs and Packets integration to collect and analyze network data.</p>
 <p>This API enables additional low-level functionality for managing various system components accessible on Cortex XSOAR. Each command has several options that analyze and query NetWitness P&amp;L packets, sessions, and logs. You can use the results as tasks in playbooks for automated analysis, or view them in the War Room.</p>
-<p>This integration was integrated and tested with NetWitness v11.1.0.0.</p>
+<p>This integration was integrated and tested with NetWitness v11.1.0.0.</p>
 <hr>
 <h2>Use Cases</h2>
 <ul>
@@ -16,15 +16,15 @@
 <li>Obtain RSA NetWitness credentials.</li>
 <li>Enable the RESTful API that ships with RSA Security Analytics.
 <ul>
-<li>Configure <code>rest/config/enabled</code> to on. This is the default.</li>
-<li>The default port for communication is the default port + 100 (for example, 50105 for a Concentrator). You can change the port by setting the <code>/rest/config/port</code> parameter. SSL is controlled by the setting in <code>/sys/config/ssl</code>.</li>
+<li>Configure <code>rest/config/enabled</code> to on. This is the default.</li>
+<li>The default port for communication is the default port + 100 (for example, 50105 for a Concentrator). You can change the port by setting the <code>/rest/config/port</code> parameter. SSL is controlled by the setting in <code>/sys/config/ssl</code>.</li>
 </ul>
 </li>
 </ul>
 <hr>
-<h2>Configure RSA NetWitness Logs and Packets on Cortex XSOAR</h2>
+<h2>Configure RSA NetWitness Logs and Packets on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings </strong>&gt; <strong>Integrations </strong>&gt; <strong>Servers &amp; Services.</strong>
+<li>Navigate to <strong>Settings </strong>&gt; <strong>Integrations </strong>&gt; <strong>Servers &amp; Services.</strong>
 </li>
 <li>Search for RSA NetWitness Packets and Logs.</li>
 <li>Click <strong>Add instance</strong> to create and configure a new integration.<br>
@@ -35,16 +35,16 @@
 <strong>Appliance IP</strong>/<strong>Hostname</strong>
 </li>
 <li>
-<strong>Appliance Port:</strong> Logs(50102), Packets(50104), Concentrator (50105), Broker (50103)</li>
+<strong>Appliance Port:</strong> Logs(50102), Packets(50104), Concentrator (50105), Broker (50103)</li>
 <li>
-<strong>Credentials:</strong> NetWitness user credentials</li>
+<strong>Credentials:</strong> NetWitness user credentials</li>
 <li>
 <strong>Secure (over HTTPS)</strong> - wheter to send requests over SSL</li>
 <li><strong>Use system proxy settings</strong></li>
 <li><strong>Expiration time</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <hr>
 <h2>Commands</h2>
@@ -134,7 +134,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 43px; width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -148,7 +148,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!netwitness-msearch search="ab" limit="10" flags="sp,ci"</code></p>
 <h5>Raw Output</h5>
@@ -343,7 +343,7 @@
 </tr>
 <tr>
 <td style="width: 97px;">concentratorPort</td>
-<td style="width: 61px;">uint32 </td>
+<td style="width: 61px;">uint32 </td>
 <td style="width: 448px;">
 <p>Port to use with concentratorIP. 50105 (SSL/NON-SSL) for concentrator, 50103 (SSL/NON-SSL) for broker.</p>
 </td>
@@ -357,7 +357,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 43px; width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -371,7 +371,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <hr>
 <h3 id="h_6679255791291529412390790">Query</h3>
 <p>Performs a query against the meta database.</p>
@@ -452,7 +452,7 @@
 </tr>
 <tr>
 <td style="width: 97px;">concentratorPort</td>
-<td style="width: 61px;">uint32 </td>
+<td style="width: 61px;">uint32 </td>
 <td style="width: 448px;">
 <p>Port to use with concentratorIP. 50105 (SSL/NON-SSL) for concentrator, 50103 (SSL/NON-SSL) for broker.</p>
 </td>
@@ -466,7 +466,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 43px; width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -593,9 +593,9 @@
 </pre>
 <h5>War Room Output</h5>
 <p><img src="../../doc_files/38617956-fe7a9a24-3da0-11e8-9a0a-62762a81ff8c.png"></p>
-<p> </p>
+<p> </p>
 <p><strong>More Query Command Examples:</strong></p>
-<p><code>!netwitness-query size="5" query="select*where device.class contains 'Anti Virus'"</code><br><br><code>!netwitness-query size="5" query="select*where sessionid=1831740465537" </code><br><br><br></p>
+<p><code>!netwitness-query size="5" query="select*where device.class contains 'Anti Virus'"</code><br><br><code>!netwitness-query size="5" query="select*where sessionid=1831740465537" </code><br><br><br></p>
 <hr>
 <h3 id="h_5067498991901529412399986">Stream packets</h3>
 <p>Streams packets back based on the input parameters provided.</p>
@@ -649,7 +649,7 @@
 <td style="width: 97px;">time2</td>
 <td style="width: 61px;">date-time</td>
 <td style="width: 448px;">
-<p>Ending time (UTC) for when matching packets are streamed back ("2010-Apr-20 10:00:00")</p>
+<p>Ending time (UTC) for when matching packets are streamed back ("2010-Apr-20 10:00:00")</p>
 </td>
 </tr>
 <tr>
@@ -678,7 +678,7 @@
 </tr>
 <tr>
 <td style="width: 97px;">render</td>
-<td style="width: 61px;">string </td>
+<td style="width: 61px;">string </td>
 <td style="width: 448px;">
 <p>Render type</p>
 <p>Examples: pcap, logs, logs (csv), logs (xml), or logs (json)</p>
@@ -686,14 +686,14 @@
 </tr>
 <tr>
 <td style="width: 97px;">renderToContext</td>
-<td style="width: 61px;">boolean </td>
+<td style="width: 61px;">boolean </td>
 <td style="width: 448px;">
 <p>If renderToContext is set to True and the render type is set to logs (json), the command will not create a file with the output. It will output to the context data.</p>
 </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
 <h5>Command Example</h5>
@@ -752,7 +752,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
 <h5>Command Example</h5>
@@ -907,7 +907,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
 <h5>Command Example</h5>
@@ -933,19 +933,19 @@
 <td style="width: 97px;">flags</td>
 <td style="width: 61px;">string</td>
 <td style="width: 448px;">
-<p>SDK flags - can be a number (bitwise mask) or comma-separated values like default or ignore-cache.</p>
+<p>SDK flags - can be a number (bitwise mask) or comma-separated values like default or ignore-cache.</p>
 </td>
 </tr>
 <tr>
 <td style="width: 97px;">concentratorIP</td>
-<td style="width: 61px;"> string</td>
+<td style="width: 61px;"> string</td>
 <td style="width: 448px;">
 <p>Use the instance that is mapped to this concentrator IP</p>
 </td>
 </tr>
 <tr>
 <td style="width: 97px;">concentratorPort</td>
-<td style="width: 61px;">uint32 </td>
+<td style="width: 61px;">uint32 </td>
 <td style="width: 448px;">
 <p>Port to use with concentratorIP. 50105 (SSL/NON-SSL) for concentrator, 50103 (SSL/NON-SSL) for broker.</p>
 </td>
@@ -959,7 +959,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
 <h5>Command Example</h5>
@@ -1023,7 +1023,7 @@
 </tr>
 <tr>
 <td style="width: 97px;">fieldName</td>
-<td style="width: 61px;"> </td>
+<td style="width: 61px;"> </td>
 <td style="width: 455px;">
 <p>Field to retrieve values for</p>
 </td>
@@ -1065,7 +1065,7 @@
 </tr>
 <tr>
 <td style="width: 97px;">concentratorPort</td>
-<td style="width: 61px;">uint32 </td>
+<td style="width: 61px;">uint32 </td>
 <td style="width: 455px;">
 <p>Port to use with concentratorIP. 50105 (SSL/NON-SSL) for concentrator, 50103 (SSL/NON-SSL) for broker.</p>
 </td>
@@ -1079,7 +1079,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Data</h5>
 <table style="height: 43px; width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -1113,7 +1113,7 @@
 </tr>
 <tr>
 <td style="width: 253px;">NetWitness.Values.username</td>
-<td style="width: 423px;">Includes any available username meta – both source and destination – as defined by the user. This is an optional field, which only appears if configured by the end user.</td>
+<td style="width: 423px;">Includes any available username meta – both source and destination – as defined by the user. This is an optional field, which only appears if configured by the end user.</td>
 </tr>
 <tr>
 <td style="width: 253px;">NetWitness.Values.service</td>
@@ -1141,7 +1141,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!nw-sdk-values size="10" fieldName="client"</code></p>
 <h5>Raw Output</h5>
@@ -1247,7 +1247,7 @@
 <td style="width: 61px;">string</td>
 <td style="width: 448px;">
 <p>Filename to use for NWD type</p>
-<p>Default: <em>sessionid</em>.nwd</p>
+<p>Default: <em>sessionid</em>.nwd</p>
 </td>
 </tr>
 <tr>
@@ -1259,7 +1259,7 @@
 </tr>
 <tr>
 <td style="width: 97px;">concentratorPort</td>
-<td style="width: 61px;">uint32 </td>
+<td style="width: 61px;">uint32 </td>
 <td style="width: 448px;">
 <p>Port to use with concentratorIP. 50105 (SSL/NON-SSL) for concentrator, 50103 (SSL/NON-SSL) for broker.</p>
 </td>
@@ -1273,7 +1273,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Data</h5>
 <p>There is no context data for this command.</p>
 <h5>Command Example</h5>
@@ -1511,7 +1511,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <hr>
 <h2>Troubleshooting</h2>
-<p>When executing the <code>!netwitness-query</code> command and you want to use the <code>sessionid</code> RSA NetWitness meta key as part of the query that is passed to the <code>query</code> argument, please note that for any given session that Decoders, Concentrators, and Brokers appliances all maintain Session IDs which may be different. You can read more about using Session IDs <a href="https://community.rsa.com/docs/DOC-67073">here</a>.</p>
+<p>When executing the <code>!netwitness-query</code> command and you want to use the <code>sessionid</code> RSA NetWitness meta key as part of the query that is passed to the <code>query</code> argument, please note that for any given session that Decoders, Concentrators, and Brokers appliances all maintain Session IDs which may be different. You can read more about using Session IDs <a href="https://community.rsa.com/docs/DOC-67073">here</a>.</p>

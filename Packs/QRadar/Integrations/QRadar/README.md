@@ -12,7 +12,7 @@
 <p>After you configure the QRadar integration, you can use the <em>QRadar - Get offense correlations</em> playbook. This playbook identifies and extracts additional information about QRadar offenses.</p>
 <ul>
 <li>All correlations relevant to the offense.</li>
-<li>Retrieve logs relevant to the correlations. Make sure that in the <strong><em>Should query for the correlations' log</em></strong> task you set the <code>inputs.GetCorrelationLogs</code> parameter to <code>True</code>). The maximum log count is 20.</li>
+<li>Retrieve logs relevant to the correlations. Make sure that in the <strong><em>Should query for the correlations' log</em></strong> task you set the <code>inputs.GetCorrelationLogs</code> parameter to <code>True</code>). The maximum log count is 20.</li>
 </ul>
 <h2>Troubleshooting Performance Issues</h2>
 <p>In some cases, you might encounter performance issues when running QRadar AQL queries from Cortex XSOAR. This issue is caused by QRadar API limitations. We recommend that you test the QRadar API performance by running several cURL scripts.</p>
@@ -24,9 +24,9 @@
 <pre>curl -H "SEC: &lt;API KEY&gt;" -X GET &lt;QRADAR INSTANCE&gt;/api/ariel/searches?&lt;QUERY ID&gt;</pre>
 <h2>Configure QRadar on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for QRadar.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -43,7 +43,7 @@
 <li><strong>Number of addresses to enrich per API call</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2 id="fetch-incidents-">Fetch incidents:</h2>
 <p>You can apply additional (optional) filters for the fetch-incident query using the <code>Query to fetch offenses</code> integration parameter. For more information on how to use the filter syntax, see the <a href="https://www.ibm.com/support/knowledgecenter/en/SS42VS_7.3.3/com.ibm.qradar.doc/c_rest_api_filtering.html">QRadar filter documentation</a> and <a href="https://www.ibm.com/support/knowledgecenter/en/SS42VS_7.3.2/com.ibm.qradar.doc/11.0--siem-offenses-GET.html">QRadar offense documentation</a>.</p>
@@ -51,7 +51,7 @@
 <li>Full Incident Enrichment - Clear this checkbox to disable QRadar offense enrichment performed in fetch-incidents. This might help if you encounter a timeout while fetching new incidents.</li>
 </ul>
 <h2>Commands</h2>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_63925473610281540896013759">Get offenses: qradar-offenses</a></li>
 <li><a href="#h_79018805312601540896231220">Get an offense by offense ID: qradar-offense-by-id</a></li>
@@ -108,7 +108,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;">
 <thead>
@@ -176,7 +176,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Examples</h5>
 <pre>  !qradar-offenses range=0-1 filter="follow_up = false" headers=ID,Magnitude</pre>
 <pre>  !qradar-offenses fields="id,start_time"</pre>
@@ -238,7 +238,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -371,7 +371,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-offense-by-id fields=id,magnitude offense_id=78</pre>
 <pre>!qradar-offense-by-id offense_id=78</pre>
@@ -437,7 +437,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -460,7 +460,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-searches query_expression="SELECT sourceip AS 'MY Source IPs' FROM events"</pre>
 <h5>Context Example</h5>
@@ -502,7 +502,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;">
 <thead>
@@ -525,7 +525,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-get-search search_id=14b1d702-edba-43e7-b01c-36f8da1ed016</pre>
 <h5>Context Example</h5>
@@ -572,12 +572,12 @@
 </tr>
 <tr>
 <td style="width: 145px;">output_path</td>
-<td style="width: 492px;">Replaces the default context output path for the query result <em><strong>(QRadar.Search.Result)</strong></em>.<br> For example, for <code>output_path=QRadar.Correlations</code> the result will be under the key <em><strong>QRadar.Correlations</strong></em> in the context data.</td>
+<td style="width: 492px;">Replaces the default context output path for the query result <em><strong>(QRadar.Search.Result)</strong></em>.<br> For example, for <code>output_path=QRadar.Correlations</code> the result will be under the key <em><strong>QRadar.Correlations</strong></em> in the context data.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -595,7 +595,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-get-search-results search_id=14b1d702-edba-43e7-b01c-36f8da1ed016 range=0-0</pre>
 <h5>Context Example</h5>
@@ -672,7 +672,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -800,7 +800,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-update-offense offense_id=78 protected=false</pre>
 <h5>Context Example</h5>
@@ -875,7 +875,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 745px;">
 <thead>
@@ -933,7 +933,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-get-assets range=0-1</pre>
 <h5>Context Example</h5>
@@ -988,7 +988,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;">
 <thead>
@@ -1121,7 +1121,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-get-asset-by-id asset_id=1001</pre>
 <h5>Context Example</h5>
@@ -1227,7 +1227,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;">
 <thead>
@@ -1250,7 +1250,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-get-closing-reasons include_reserved=false</pre>
 <h5>Context Example</h5>
@@ -1326,7 +1326,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -1359,7 +1359,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-create-note offense_id=78 note_text="Demisto has the best documentation!"</pre>
 <h5>Context Example</h5>
@@ -1413,7 +1413,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -1446,7 +1446,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-get-note offense_id=78 note_id=190 fields=id,create_time</pre>
 <h5>Context Example</h5>
@@ -1495,7 +1495,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -1543,7 +1543,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-get-reference-by-name ref_name=Date date_value=True</pre>
 <h5>Context Example</h5>
@@ -1606,7 +1606,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -1644,7 +1644,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-create-reference-set element_type=DATE ref_name=Date</pre>
 <h5>Context Example</h5>
@@ -1684,7 +1684,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1723,12 +1723,12 @@
 </tr>
 <tr>
 <td style="width: 145px;">date_value</td>
-<td style="width: 492px;">If true, will convert the <em>value</em> argument from the date format <br><em>%Y-%m-%dT%H:%M:%S.%f000Z'</em> (e.g., 2018-11-06T08:56:41.000000Z) to epoch.</td>
+<td style="width: 492px;">If true, will convert the <em>value</em> argument from the date format <br><em>%Y-%m-%dT%H:%M:%S.%f000Z'</em> (e.g., 2018-11-06T08:56:41.000000Z) to epoch.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -1766,10 +1766,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p>These command examples will create the same result in the reference set 'Date'.</p>
-<p>The first example provides a value in time string format instead of an epoch value.<br> Reference set of element type 'DATE' has to be populated with epoch values, however, when the argument <code>date_value</code> is set to <code>True</code>, the integration translates the input to epoch value. So even though the input was provided as a time string, the actual value in the reference set will be populated with the equivalent epoch value.</p>
+<p>The first example provides a value in time string format instead of an epoch value.<br> Reference set of element type 'DATE' has to be populated with epoch values, however, when the argument <code>date_value</code> is set to <code>True</code>, the integration translates the input to epoch value. So even though the input was provided as a time string, the actual value in the reference set will be populated with the equivalent epoch value.</p>
 <pre>!qradar-create-reference-set-value ref_name=Date value=2018-11-27T11:34:23.110000Z date_value=True</pre>
 <pre>!qradar-create-reference-set-value ref_name=Date value=1543318463000</pre>
 <h5>Context Example</h5>
@@ -1819,12 +1819,12 @@
 </tr>
 <tr>
 <td style="width: 132px;">date_value</td>
-<td style="width: 505px;">If true, will convert the <em>value</em> argument from the date format <br><em>%Y-%m-%dT%H:%M:%S.%f000Z'</em> (e.g., 2018-11-06T08:56:41.000000Z) to epoch.</td>
+<td style="width: 505px;">If true, will convert the <em>value</em> argument from the date format <br><em>%Y-%m-%dT%H:%M:%S.%f000Z'</em> (e.g., 2018-11-06T08:56:41.000000Z) to epoch.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -1862,7 +1862,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!qradar-update-reference-set-value ref_name="Documentation Reference" value="Important information" source="Documentation1"</pre>
 <h5>Context Example</h5>
@@ -1907,12 +1907,12 @@
 </tr>
 <tr>
 <td style="width: 151px;">date_value</td>
-<td style="width: 538px;">If true, will convert the <em>value</em> argument from the date format <br><em>%Y-%m-%dT%H:%M:%S.%f000Z'</em> (e.g., 2018-11-06T08:56:41.000000Z) to epoch.</td>
+<td style="width: 538px;">If true, will convert the <em>value</em> argument from the date format <br><em>%Y-%m-%dT%H:%M:%S.%f000Z'</em> (e.g., 2018-11-06T08:56:41.000000Z) to epoch.</td>
 <td style="width: 19px;">Optional</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -1946,14 +1946,14 @@
 <tr>
 <td style="width: 261px;">QRadar.Reference.TimeoutType</td>
 <td style="width: 61px;">string</td>
-<td style="width: 386px;">Reference timeout type (UNKNOWN, FIRST_SEEN, LAST_SEEN)</td>
+<td style="width: 386px;">Reference timeout type (UNKNOWN, FIRST_SEEN, LAST_SEEN)</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p>These command examples will create the same result in the reference set 'Date'.</p>
-<p>The first example provides a value in time string format instead of an epoch value.<br> Reference set of element type 'DATE' has to be populated with epoch values, however, when the argument <code>date_value</code> is set to <code>True</code>, the integration translates the input to epoch value. So even though the input was provided as a time string, the actual value in the reference set will be populated with the equivalent epoch value.</p>
+<p>The first example provides a value in time string format instead of an epoch value.<br> Reference set of element type 'DATE' has to be populated with epoch values, however, when the argument <code>date_value</code> is set to <code>True</code>, the integration translates the input to epoch value. So even though the input was provided as a time string, the actual value in the reference set will be populated with the equivalent epoch value.</p>
 <pre>!qradar-delete-reference-set-value ref_name=Date value=2018-11-27T11:34:23.000000Z date_value=True</pre>
 <pre>!qradar-delete-reference-set-value ref_name=Date value=1543318463000</pre>
 <h5>Context Example</h5>

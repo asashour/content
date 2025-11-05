@@ -19,13 +19,13 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Palo Alto Networks MineMeld.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: A textual name for the integration instance.</li>
 <li><strong> <font style="vertical-align: inherit;">Mine</font> </strong></li>
 <li>
-<strong> <font style="vertical-align: inherit;">meld URL</font> </strong> <font style="vertical-align: inherit;">: The URL of your MineMeld environment.</font>
+<strong> <font style="vertical-align: inherit;">meld URL</font> </strong> <font style="vertical-align: inherit;">: The URL of your MineMeld environment.</font>
 </li>
 <li>
 <strong> <font style="vertical-align: inherit;">Username &amp;</font> <font style="vertical-align: inherit;"> Password</font> </strong> <font style="vertical-align: inherit;">: Your credentials in the MineMeld environment.</font>
@@ -39,7 +39,7 @@
 <li><strong> <font style="vertical-align: inherit;">Use system proxy settings</font></strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details. All commands require the <code>super admin</code> role.</p>
@@ -54,7 +54,7 @@
 <li><a href="#h_6945056004471533030179038">Get URL indicator: url</a></li>
 <li><a href="#h_8427503055071533030188825">Get a list of all the miners: minemeld-get-all-miners-names</a></li>
 </ol>
-<p> </p>
+<p> </p>
 <h3 id="h_99158719451533030125933">1. Add an indicator to a miner</h3>
 <hr>
 <p>Adds a specified indicator to a specified miner. Do not add a single indicator to multiple miners.</p>
@@ -73,14 +73,14 @@
 <tr>
 <td style="width: 168px;">miner</td>
 <td style="width: 122px;">Miner name</td>
-<td style="width: 418px;">To find the miner name, search for <strong>List of Supported</strong> <strong>Nodes</strong> on your MineMeld environment.</td>
+<td style="width: 418px;">To find the miner name, search for <strong>List of Supported</strong> <strong>Nodes</strong> on your MineMeld environment.</td>
 </tr>
 <tr>
 <td style="width: 168px;">indicator</td>
 <td style="width: 122px;">Indicator to add to miner</td>
 <td style="width: 418px;">
 <p>Any type of indicator.</p>
-<p>Examples of valid indicators: </p>
+<p>Examples of valid indicators: </p>
 <ul>
 <li>IP address</li>
 <li>File hash</li>
@@ -97,7 +97,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command example</h5>
@@ -122,14 +122,14 @@
 <tr>
 <td style="width: 142px;">miner</td>
 <td style="width: 72px;">Miner name</td>
-<td style="width: 494px;">To find the miner name, search for <strong>List of Supported</strong> <strong>Nodes</strong> on your MineMeld environment.</td>
+<td style="width: 494px;">To find the miner name, search for <strong>List of Supported</strong> <strong>Nodes</strong> on your MineMeld environment.</td>
 </tr>
 <tr>
 <td style="width: 142px;">indicator</td>
 <td style="width: 72px;">The indicator to remove</td>
 <td style="width: 494px;">
 <p>Any type of indicator.</p>
-<p>Examples of valid indicators: </p>
+<p>Examples of valid indicators: </p>
 <ul>
 <li>IP address</li>
 <li>File hash</li>
@@ -141,14 +141,14 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command example</h5>
 <p><code>!minemeld-remove-from-miner miner=Suspicious indicator=7.7.7.7</code></p>
 <h5>War Room Output</h5>
 <p><img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/PaloAlto_MineMeld_mceclip4.png"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_8831063331321533030138926">3. Get miner details</h3>
 <hr>
 <p>Retrieves information about a specified miner.</p>
@@ -167,11 +167,11 @@
 <tr>
 <td style="width: 206px;">miner</td>
 <td style="width: 120px;">Miner name</td>
-<td style="width: 382px;">To select all miners type <strong><em>miner=</em><em>all</em></strong>.</td>
+<td style="width: 382px;">To select all miners type <strong><em>miner=</em><em>all</em></strong>.</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -215,12 +215,12 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!minemeld-retrieve-miner miner=Suspicious</code></p>
 <h5>War Room Output</h5>
 <h5><img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/PaloAlto_MineMeld_mceclip3.png"></h5>
-<p> </p>
+<p> </p>
 <h3 id="h_5439582361971533030145741">4. Get an indicator within a miner</h3>
 <hr>
 <p>Retrieves information about a specified indicator associated with a specified miner.</p>
@@ -243,7 +243,7 @@
 <td style="width: 262px;">indicator</td>
 <td style="width: 459px;">
 <p>Any type of indicator.</p>
-<p>Examples of valid indicators: </p>
+<p>Examples of valid indicators: </p>
 <ul>
 <li>IP address</li>
 <li>File hash</li>
@@ -255,7 +255,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -295,7 +295,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!minemeld-get-indicator-from-miner miner=Suspicious indicator=7.7.7.7</code></p>
 <h5>War Room Output</h5>
@@ -321,7 +321,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -409,12 +409,12 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!ip ip=7.7.7.7 using-brand="Palo Alto Minemeld"</code></p>
 <h5>War Room Output</h5>
 <h5><img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/PaloAlto_MineMeld_mceclip8.png"></h5>
-<p> </p>
+<p> </p>
 <h3 id="h_7852984883241533030162610">6. Get file indicator</h3>
 <hr>
 <p>Retrieves all occurrences of the specified file, including the context in which it is found.</p>
@@ -436,7 +436,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -532,12 +532,12 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command example</h5>
 <p><code>!file file=9acb44549b41563697bb490144ec6258 using-brand="Palo Alto Minemeld"</code></p>
 <h5>War Room Output</h5>
 <h5><img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/PaloAlto_MineMeld_mceclip6.png"></h5>
-<p> </p>
+<p> </p>
 <h3 id="h_5903761773861533030170543">7. Get domain indicator</h3>
 <hr>
 <p>Retrieves all occurrences of the specified domain, including the context in which it is found.</p>
@@ -559,7 +559,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -647,12 +647,12 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command example</h5>
 <p><code>!domain domain=moogle.com using-brand="Palo Alto Minemeld"</code></p>
 <h5>War Room Output</h5>
 <h5><img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/PaloAlto_MineMeld_mceclip7.png"></h5>
-<p> </p>
+<p> </p>
 <h3 id="h_6945056004471533030179038">8. Get URL indicator</h3>
 <hr>
 <p>Retrieves all occurrences of the specified URL, including the context in which it is found.</p>
@@ -674,7 +674,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -762,12 +762,12 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command example</h5>
 <p><code>!url url=voogle.com/malicious.exe using-brand="Palo Alto Minemeld"</code></p>
 <h5>War Room Output</h5>
 <p><img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/PaloAlto_MineMeld_mceclip5.png"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_8427503055071533030188825">9. Get a list of all the miners</h3>
 <hr>
 <p>Retrieves the names of all the miners, the class of each miner, and how many indicators are associated with each miner.</p>
@@ -802,8 +802,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command example</h5>
 <p>!minemeld-get-all-miners-names</p>
 <h5>War Room Output</h5>
-<pre> <img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/PaloAlto_MineMeld_mceclip1.png"></pre>
+<pre> <img src="https://raw.githubusercontent.com/demisto/content/master/docs/images/Integrations/PaloAlto_MineMeld_mceclip1.png"></pre>

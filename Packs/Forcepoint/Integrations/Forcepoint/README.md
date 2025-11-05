@@ -11,7 +11,7 @@
 <ol>
 <li>Go to ‘Settings &gt; Integrations &gt; Servers &amp; Services’</li>
 <li>Locate ‘Forcepoint ’ by searching for it using the search box on the top of the page.</li>
-<li>Click ‘Add instance’ to create and configure a new integration. You should configure the following settings:<br><strong>Name</strong>: A textual name for the integration instance.<br><strong>Server URL</strong>: API Server URL.<br><strong>Username and Password: </strong>The username and password for accessing the integration.<br><strong>Use system proxy settings: </strong>Specify whether to communicate with the integration with the system proxy server.<br><strong>Do not validate server certificate: </strong>Select to circumvent server certification validation.  You may want to do this in case the server you are connecting to does not have a valid certificate.<strong><br></strong><strong>Forcepoint version 8.5.5 or later: </strong>Select if you have a hotfix/instrumental build that requires using POST requests instead of DELETE requests.<br><strong>Cortex XSOAR engine</strong>: If relevant, select the engine that acts as a proxy to the server. Engines are used when you need to access a remote network segments and there are network devices such as proxies, firewalls, etc. that prevent the Cortex XSOAR server from accessing the remote networks.<br>For more information on Cortex XSOAR engines see:<br><a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/6.13/Cortex-XSOAR-Administrator-Guide/Engines">Cortex XSOAR 6.13 - Engines</a><br> <a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/8/Cortex-XSOAR-Cloud-Documentation/Engines">Cortex XSOAR 8 Cloud- Engines</a><br> <a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/8.7/Cortex-XSOAR-On-prem-Documentation/Engines">Cortex XSOAR 8.7 On-prem - Engines</a>
+<li>Click ‘Add instance’ to create and configure a new integration. You should configure the following settings:<br><strong>Name</strong>: A textual name for the integration instance.<br><strong>Server URL</strong>: API Server URL.<br><strong>Username and Password: </strong>The username and password for accessing the integration.<br><strong>Use system proxy settings: </strong>Specify whether to communicate with the integration with the system proxy server.<br><strong>Do not validate server certificate: </strong>Select to circumvent server certification validation.  You may want to do this in case the server you are connecting to does not have a valid certificate.<strong><br></strong><strong>Forcepoint version 8.5.5 or later: </strong>Select if you have a hotfix/instrumental build that requires using POST requests instead of DELETE requests.<br><strong>Cortex XSOAR engine</strong>: If relevant, select the engine that acts as a proxy to the server. Engines are used when you need to access a remote network segments and there are network devices such as proxies, firewalls, etc. that prevent the Cortex XSOAR server from accessing the remote networks.<br>For more information on Cortex XSOAR engines see:<br><a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/6.13/Cortex-XSOAR-Administrator-Guide/Engines">Cortex XSOAR 6.13 - Engines</a><br> <a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/8/Cortex-XSOAR-Cloud-Documentation/Engines">Cortex XSOAR 8 Cloud- Engines</a><br> <a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/8.7/Cortex-XSOAR-On-prem-Documentation/Engines">Cortex XSOAR 8.7 On-prem - Engines</a>
 </li>
 <li>Press the ‘Test’ button to validate connection.
 </li>
@@ -19,7 +19,7 @@
 </ol>
 <h3>Fetched incidents data:</h3>
 <p>This integration does not fetch incidents.</p>
-<h3> Top Use-cases:</h3>
+<h3> Top Use-cases:</h3>
 <p>Forcepoint integration can be used to create a block list category for URL and IP addresses.</p>
 <p>A possible flow of commands could be:</p>
 <ol>
@@ -51,7 +51,7 @@
 <p>```</p>
 <p>{</p>
 <p>Forcepoint: {</p>
-<p>            ListCategories: [</p>
+<p>            ListCategories: [</p>
 <p>{</p>
 <p>CategoryDescription: Sites that provide information about or that sell or provide curriculum materials or direct instruction; also, learned journals and similar publications.</p>
 <p>CategoryID: 118</p>
@@ -59,7 +59,7 @@
 <p>CategoryOwner: Forcepoint</p>
 <p>CategoryParent: Education</p>
 <p>}</p>
-<p>                        ]</p>
+<p>                        ]</p>
 <p>}</p>
 <p>```</p>
 </td>
@@ -90,8 +90,8 @@
 <p>CategoryParent: Bandwidth</p>
 <p>}</p>
 <p>]</p>
-<p>            }</p>
-<p>            ]</p>
+<p>            }</p>
+<p>            ]</p>
 <p><strong>```</strong></p>
 </td>
 </tr>
@@ -107,7 +107,7 @@
 <tbody>
 <tr>
 <td>
-<p>category name or  ID</p>
+<p>category name or  ID</p>
 </td>
 </tr>
 </tbody>
@@ -119,14 +119,14 @@
 <td>
 <p>{</p>
 <p>Forcepoint: {</p>
-<p>            CategoryDetails: {</p>
-<p>                         CategoryID: 116</p>
-<p>                         CategoryName: Bandwidth</p>
-<p>                         IPs: []  </p>
-<p>                         URLs: []</p>
-<p>                                    }</p>
-<p>                       }</p>
-<p> }</p>
+<p>            CategoryDetails: {</p>
+<p>                         CategoryID: 116</p>
+<p>                         CategoryName: Bandwidth</p>
+<p>                         IPs: []  </p>
+<p>                         URLs: []</p>
+<p>                                    }</p>
+<p>                       }</p>
+<p> }</p>
 </td>
 </tr>
 </tbody>
@@ -138,10 +138,10 @@
 <td>
 <p><strong>```</strong></p>
 <p>{</p>
-<p>       Category ID: 116</p>
-<p>       Category Name: Bandwidth</p>
-<p>       IPs: []  </p>
-<p>       URLs: []</p>
+<p>       Category ID: 116</p>
+<p>       Category Name: Bandwidth</p>
+<p>       IPs: []  </p>
+<p>       URLs: []</p>
 <p>}</p>
 <p><strong>```</strong></p>
 </td>
@@ -168,18 +168,18 @@
 <td>
 <p><strong>```</strong></p>
 <p>{</p>
-<p>            Forcepoint: {</p>
-<p>                        Add Category: {</p>
+<p>            Forcepoint: {</p>
+<p>                        Add Category: {</p>
 <p>Categories:</p>
 <p>[</p>
 <p>{ Category Name: Test category }</p>
-<p>                                                ]</p>
+<p>                                                ]</p>
 <p>}</p>
-<p>                        }</p>
-<p>            }</p>
-<p> </p>
-<p> </p>
-<p>                                   </p>
+<p>                        }</p>
+<p>            }</p>
+<p> </p>
+<p> </p>
+<p>                                   </p>
 <p><strong>```</strong></p>
 </td>
 </tr>
@@ -194,7 +194,7 @@
 <p>{</p>
 <p>Categories: [</p>
 <p>{ Category Name: Test category }</p>
-<p>                        ]</p>
+<p>                        ]</p>
 <p>}</p>
 <p>```</p>
 </td>
@@ -209,7 +209,7 @@
 <tbody>
 <tr>
 <td>
-<p>Category name or  ID , list of URLs and/or list of IP addresses.</p>
+<p>Category name or  ID , list of URLs and/or list of IP addresses.</p>
 </td>
 </tr>
 </tbody>
@@ -220,18 +220,18 @@
 <tr>
 <td>
 <p><strong>```</strong></p>
-<p>            {</p>
-<p>                        Forcepoint: {</p>
-<p>                                    AddAddressToCategory: {</p>
+<p>            {</p>
+<p>                        Forcepoint: {</p>
+<p>                                    AddAddressToCategory: {</p>
 <p>Category ID: 1932</p>
 <p>Category Name:</p>
 <p>Totals: {</p>
 <p>Added IPs: 0</p>
 <p>Added URLs: 1</p>
-<p>                        }</p>
-<p>            }</p>
+<p>                        }</p>
+<p>            }</p>
 <p>}</p>
-<p>            }          </p>
+<p>            }          </p>
 <p><strong>```</strong><strong><br></strong></p>
 </td>
 </tr>
@@ -249,8 +249,8 @@
 <p>Totals: {</p>
 <p>Added IPs: 0</p>
 <p>Added URLs: 1</p>
-<p>                        }</p>
-<p>            }</p>
+<p>                        }</p>
+<p>            }</p>
 <p>```</p>
 </td>
 </tr>
@@ -264,7 +264,7 @@
 <tbody>
 <tr>
 <td>
-<p>category name or  ID , list of URLs and/or list of IP addresses.</p>
+<p>category name or  ID , list of URLs and/or list of IP addresses.</p>
 </td>
 </tr>
 </tbody>
@@ -275,18 +275,18 @@
 <tr>
 <td>
 <p><strong>```</strong></p>
-<p>            {</p>
-<p>                        Forcepoint: {</p>
-<p>                                    AddAddressToCategory: {</p>
+<p>            {</p>
+<p>                        Forcepoint: {</p>
+<p>                                    AddAddressToCategory: {</p>
 <p>Category ID: 1932</p>
 <p>Category Name:</p>
 <p>Totals: {</p>
 <p>Deleted IPs: 0</p>
 <p>Deleted URLs: 1</p>
-<p>                        }</p>
-<p>            }</p>
+<p>                        }</p>
+<p>            }</p>
 <p>}</p>
-<p>            }</p>
+<p>            }</p>
 <p><strong>```</strong></p>
 </td>
 </tr>
@@ -304,8 +304,8 @@
 <p>Totals: {</p>
 <p>Deleted IPs: 0</p>
 <p>Deleted URLs: 1</p>
-<p>                        }</p>
-<p>            }</p>
+<p>                        }</p>
+<p>            }</p>
 <p>```</p>
 </td>
 </tr>
@@ -319,7 +319,7 @@
 <tbody>
 <tr>
 <td>
-<p>List of category names or  IDs</p>
+<p>List of category names or  IDs</p>
 </td>
 </tr>
 </tbody>
@@ -332,17 +332,17 @@
 <p><strong>```</strong></p>
 <p>{</p>
 <p>Forcepoint: {</p>
-<p>            DeletedCategories: [</p>
+<p>            DeletedCategories: [</p>
 <p>{</p>
 <p>CategoryID: 116</p>
 <p>CategoryName: Bandwidth</p>
-<p>IPs: []  </p>
+<p>IPs: []  </p>
 <p>URLs: []</p>
 <p>},</p>
 <p>…</p>
-<p>                                                ]                      </p>
-<p>            }</p>
-<p>            }</p>
+<p>                                                ]                      </p>
+<p>            }</p>
+<p>            }</p>
 <p><strong>```</strong></p>
 </td>
 </tr>
@@ -357,17 +357,17 @@
 <p>{</p>
 <p>Category ID: 116</p>
 <p>Category Name: Bandwidth</p>
-<p>IPs: []  </p>
+<p>IPs: []  </p>
 <p>URLs: []</p>
 <p>},</p>
 <p>…</p>
-<p>            ]</p>
+<p>            ]</p>
 <p><strong>```</strong></p>
 </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Additional info:</h3>
 <p><strong>URL restrictions and clarifications:</strong></p>
 <ul>
@@ -417,4 +417,4 @@
 </ul>
 </li>
 </ul>
-<p> </p>
+<p> </p>

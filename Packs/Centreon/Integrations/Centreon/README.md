@@ -14,17 +14,17 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Centreon.</li>
-<li>Click <strong>Add instance</strong><span class="wysiwyg-color-black"> to create and configure a new integration instance.</span>
+<li>Click <strong>Add instance</strong><span class="wysiwyg-color-black"> to create and configure a new integration instance.</span>
 <ul>
 <li>
-<strong>Name:</strong> a textual name for the integration instance</li>
+<strong>Name:</strong> a textual name for the integration instance</li>
 <li>
 <strong>Server URL</strong> (http://147.75.33.100:20016/)</li>
 <li><strong>Username</strong></li>
 <li>Do not validate server certificate (not secure)</li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <hr>
 <h2>Commands</h2>
@@ -111,7 +111,7 @@
 <ul>
 <li>Ascending: <em>asc</em>
 </li>
-<li>Descending: <em>desc</em>
+<li>Descending: <em>desc</em>
 </li>
 </ul>
 </td>
@@ -126,7 +126,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h4>Context Output</h4>
 <table style="height: 147px; width: 623.333px;" border="2" cellpadding="6">
 <tbody>
@@ -298,7 +298,7 @@
 <ul>
 <li>Ascending: <em>asc</em>
 </li>
-<li>Descending: <em>desc</em>
+<li>Descending: <em>desc</em>
 </li>
 </ul>
 </td>
@@ -313,7 +313,7 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Context Output</h4>
 <table style="height: 102px;" border="2" width="604" cellpadding="6">
 <tbody>
@@ -343,7 +343,7 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Raw Output</h4>
 <pre>{
   "Service": [

@@ -64,7 +64,7 @@ Returns DNS details for a domain
 
 ## Human Readable Output
 
->###  Domain DNS Details for example.com
+>###  Domain DNS Details for example.com
 >
 >|domain|server|CNAME|NS|A|AAAA|
 >|---|---|---|---|---|---|

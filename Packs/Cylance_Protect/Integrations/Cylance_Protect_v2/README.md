@@ -10,13 +10,13 @@
 <li>Enter an Application Name, and select the necessary privileges.</li>
 <li>Click <strong>Save</strong>.</li>
 <li>Record the Application ID and Application Secret for later use. You will not be able to access these later.</li>
-<li>Locate the Tenant ID at the top right side of the Integrations page and record it for later use. </li>
+<li>Locate the Tenant ID at the top right side of the Integrations page and record it for later use. </li>
 </ol>
 <h2>Configure the Cylance Protect v2 Integration on Cortex XSOAR</h2>
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Cylance Protect v2.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: A textual name for the integration instance.</li>
@@ -32,7 +32,7 @@
 <li><strong>Trust any certificate (not secure)</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <h2>Understanding the Cylance Score</h2>
 <p>The Cylance score ranges from -100 to 100, and is translated as follows.</p>
@@ -45,7 +45,7 @@
 <td style="width: 308px;"><strong>Severity Level</strong></td>
 </tr>
 <tr>
-<td style="width: 210px;">-100 to -60 </td>
+<td style="width: 210px;">-100 to -60 </td>
 <td style="width: 190px;">Red</td>
 <td style="width: 308px;">Malicious</td>
 </tr>
@@ -67,7 +67,7 @@
 <li>Produce threat data report of indicators.</li>
 <li>Retrieve and create policies and zones.</li>
 </ul>
-<h2> Commands</h2>
+<h2> Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_2673377171530178254852">List console device resources for a tenant: cylance-protect-get-devices</a></li>
@@ -116,7 +116,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 306px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -174,7 +174,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-devices pageNumber=2 pageSize=75</code></p>
 <h5>Raw Output</h5>
@@ -214,7 +214,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 306px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -296,7 +296,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-devices pageNumber=2 pageSize=75</code></p>
 <h5>Raw Output</h5>
@@ -352,10 +352,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-update-device id=652bbfa9-cf74-4e24-90f7-d01b16429701</code></p>
 <h5>Raw Output</h5>
@@ -370,7 +370,7 @@
 <p>Returns information about threats to devices, including classification, threat score, and more.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-device-threats</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -392,7 +392,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 306px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -430,7 +430,7 @@
 </td>
 </tr>
 <tr>
-<td style="width: 181px;"> File.Name</td>
+<td style="width: 181px;"> File.Name</td>
 <td style="width: 454px;">Threat name</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-device-threats id=6033f7a1-e66c-4aef-9c7d-ed454457d071 pageNumber=2 pageSize=75</code></p>
 <h5>Raw Output</h5>
@@ -479,7 +479,7 @@
 <p>Returns information for console policy resources.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-policies</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -497,7 +497,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 306px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -531,7 +531,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-policies id=6033f7a1-e66c-4aef-9c7d-ed454457d071 pageNumber=2 pageSize=75</code></p>
 <h5>Raw Output</h5>
@@ -549,7 +549,7 @@
 <p>Creates a zone with a policy ID and criticality level.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-create-zone</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -571,10 +571,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-create-zone name=TestingZone3 criticality=High</code></p>
 <h5>Raw Output</h5>
@@ -591,7 +591,7 @@
 <p>Returns information for multiple zones.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-zones</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -609,7 +609,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -658,7 +658,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-zones pageNumber=2 pageItems=10</code></p>
 <h5>Raw Output</h5>
@@ -678,7 +678,7 @@
 <p>Returns information for a single zone.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-zone</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -692,7 +692,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -741,7 +741,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-zone id=f15b2f79-c100-4146-b056-a8005c13b2de</code></p>
 <h5>Raw Output</h5>
@@ -786,10 +786,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-update-zone id=f15b2f79-c100-4146-b056-a8005c13b2de</code></p>
 <h5>Raw Output</h5>
@@ -800,7 +800,7 @@
 <p>Returns information for a threat.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-threat</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -818,7 +818,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -916,7 +916,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-threat sha256=ED01EBFBC9EB5BBEA545AF4D01BF5F1071661840480439C6E5BABE8E080E41AA</code></p>
 <h5>Raw Output</h5>
@@ -946,7 +946,7 @@
 <p>Returns information for a threat device.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-threat-devices</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -960,7 +960,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -1042,7 +1042,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-threat-devices sha256=ED01EBFBC9EB5BBEA545AF4D01BF5F1071661840480439C6E5BABE8E080E41AA</code></p>
 <h5>Raw Output</h5>
@@ -1063,7 +1063,7 @@
 <p>Generates a report for indicators.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-indicators-report</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -1077,7 +1077,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is not context output for this command.</p>
 <h5>Command Example</h5>
@@ -1089,7 +1089,7 @@
 <p>Returns information for threats.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-threats</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -1111,7 +1111,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -1181,7 +1181,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-threats page_size=4</code></p>
 <h5>Raw Output</h5>
@@ -1205,7 +1205,7 @@
 <p>Updates multiple device threats.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-update-device-threats</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -1227,10 +1227,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-update-device-threats threat_id=ED01EBFBC9EB5BBEA545AF4D01BF5F1071661840480439C6E5BABE8E080E41AA</code></p>
 <h5>Raw Output</h5>
@@ -1241,7 +1241,7 @@
 <p>Returns a list for hashes.</p>
 <h5>Base Command</h5>
 <p><code>cylance-protect-get-list</code></p>
-<p> </p>
+<p> </p>
 <h5>Input</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -1273,7 +1273,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="height: 271px; width: 750px;" border="2" cellpadding="6">
 <tbody>
@@ -1339,7 +1339,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cylance-protect-get-list listTypeId=0 page_size=4</code></p>
 <h5>Raw Output</h5>
@@ -1358,7 +1358,7 @@
    "sub_classification":"Ransom"
 }
 </pre>
-<p> </p>
+<p> </p>
 <h3 id="h_607606529821541937915926">16. Download a threat</h3>
 <hr>
 <p>Downloads a threat attached to a specific SHA-256 hash.</p>
@@ -1391,7 +1391,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1464,11 +1464,11 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cylance-protect-download-threat sha256="0f427b33b824110427b2ba7be20740b45ea4da41bc1416dd55771edfb0c18f09" unzip="yes"</pre>
 <h5>Context Example</h5>
-<pre>DBotScore<br>{<br>  "Indicator": "AutoitLocker.exe",<br>  "Score": 3,<br>  "Type": "file",<br>  "Vendor": "Cylance Protect"<br>}<br>File<br>{<br>  "DownloadURL":       "https://cylanceephemeralfilestore.s3.amazonaws.com/0F/42/7B/33/0F427B33B824110427B2BA7BE20740B45EA4DA41BC1416DD55771EDFB0C18F09.zip? Signature=98kI7a19I2q%2BeE7Ef1un4BjSolQ%3D&amp;Expires=1541875473&amp;AWSAccessKeyId=AKIAIAD6JC2YTYVBFRFA",<br>  "MD5": "2FC103D0D52466B63D44444CE12A5901",<br>  "Malicious": {<br>  "Description": "Score determined by get threat command",<br>  "Vendor": "Cylance Protect"<br>},<br>  "Name": "AutoitLocker.exe",<br>  "SHA256": "0F427B33B824110427B2BA7BE20740B45EA4DA41BC1416DD55771EDFB0C18F09",<br>  "Safelisted": false,<br>  "Size": 405345,<br>  "Timestamp": "0001-01-01T00:00:00"<br>}</pre>
+<pre>DBotScore<br>{<br>  "Indicator": "AutoitLocker.exe",<br>  "Score": 3,<br>  "Type": "file",<br>  "Vendor": "Cylance Protect"<br>}<br>File<br>{<br>  "DownloadURL":       "https://cylanceephemeralfilestore.s3.amazonaws.com/0F/42/7B/33/0F427B33B824110427B2BA7BE20740B45EA4DA41BC1416DD55771EDFB0C18F09.zip? Signature=98kI7a19I2q%2BeE7Ef1un4BjSolQ%3D&amp;Expires=1541875473&amp;AWSAccessKeyId=AKIAIAD6JC2YTYVBFRFA",<br>  "MD5": "2FC103D0D52466B63D44444CE12A5901",<br>  "Malicious": {<br>  "Description": "Score determined by get threat command",<br>  "Vendor": "Cylance Protect"<br>},<br>  "Name": "AutoitLocker.exe",<br>  "SHA256": "0F427B33B824110427B2BA7BE20740B45EA4DA41BC1416DD55771EDFB0C18F09",<br>  "Safelisted": false,<br>  "Size": 405345,<br>  "Timestamp": "0001-01-01T00:00:00"<br>}</pre>
 <h5>Human Readable Output</h5>
 <p><a href="../../doc_files/48305021-47292280-e52c-11e8-9ba0-6a579b41ed4e.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/48305021-47292280-e52c-11e8-9ba0-6a579b41ed4e.png" alt="screen shot 2018-11-10 at 20 56 40" width="749" height="370"></a></p>
 <h3 id="h_1161821402141541937920711">17. Add a hash to a list</h3>
@@ -1508,7 +1508,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1536,7 +1536,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cylance-protect-add-hash-to-list sha256="9ACD45F5F3F2C7629E51FE3123D31296EF763F6ABC1F895CDD1BF1AFB9A7453B" listType="GlobalQuarantine"</pre>
 <h5>Human Readable Output</h5>
@@ -1563,12 +1563,12 @@
 </tr>
 <tr>
 <td style="width: 144px;">listType</td>
-<td style="width: 493px;">The list type the threat belongs to (GlobalQuarantine or GlobalSafe) </td>
+<td style="width: 493px;">The list type the threat belongs to (GlobalQuarantine or GlobalSafe) </td>
 <td style="width: 71px;">True</td>
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -1591,7 +1591,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cylance-protect-delete-hash-from-lists sha256="9ACD45F5F3F2C7629E51FE3123D31296EF763F6ABC1F895CDD1BF1AFB9A7453B" listType="GlobalQuarantine"</pre>
 <h5>Human Readable Output</h5>
@@ -1618,7 +1618,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1646,8 +1646,8 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
-<h5> </h5>
+<h5> </h5>
+<h5> </h5>
 <h3 id="h_2255369916021541937938187">20. Delete devices</h3>
 <hr>
 <p>Deletes one or more devices from an organization.</p>
@@ -1675,7 +1675,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1703,11 +1703,11 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!cylance-protect-get-policy-details policyID="7bcb0817-e9c9-444d-96e2-be9b59f429cb"</pre>
 <h5>Context Example</h5>
-<pre>Cylance<br>{<br>  "Policy": {<br>  "ID": "7bcb0817-e9c9-444d-96e2-be9b59f429cb",<br>  "Name": "Test_Policy",<br>  "Timestamp": "2018-03-05T12:29:03.000000+00:00"<br>               }<br>}</pre>
+<pre>Cylance<br>{<br>  "Policy": {<br>  "ID": "7bcb0817-e9c9-444d-96e2-be9b59f429cb",<br>  "Name": "Test_Policy",<br>  "Timestamp": "2018-03-05T12:29:03.000000+00:00"<br>               }<br>}</pre>
 <h5>Human Readable Output</h5>
 <p><a href="../../doc_files/48305037-5d36e300-e52c-11e8-8444-db223ee4b34e.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/48305037-5d36e300-e52c-11e8-8444-db223ee4b34e.png" alt="screen shot 2018-11-10 at 21 02 56" width="595" height="685"></a></p>
 

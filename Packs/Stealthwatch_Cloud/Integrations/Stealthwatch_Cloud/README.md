@@ -13,9 +13,9 @@
 <h2>Configure Cisco Secure Cloud Analytics (Stealthwatch Cloud) on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Stealthwatch Cloud.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -27,11 +27,11 @@
 <li><strong>Incident type</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <hr>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_46121017251544340041243">Get information for an alert: sw-show-alert</a></li>
 <li><a href="#h_146688479731544340044713">Update an alert: sw-update-alert</a></li>
@@ -69,7 +69,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -117,7 +117,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sw-show-alert alertID=275</code></pre>
 <h5>Context Example</h5>
@@ -131,7 +131,7 @@
   "ips_when_created": [],
   "last_modified": "2018-10-02T22:41:07.749868Z",
   "merit": 3,
-  "natural_time": "1 month ago",
+  "natural_time": "1 month ago",
   "obj_created": "2018-07-23T16:34:01.566717Z",
   "priority": 2,
   "publish_time": "2018-07-23T16:34:01.531458+00:00",
@@ -224,7 +224,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -272,7 +272,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sw-update-alert alertID=275 merit=8 tags=test</code></pre>
 <h3 id="h_9254938391391544340048923">3. Get a list of all alerts</h3>
@@ -292,7 +292,7 @@
 <tbody>
 <tr>
 <td style="width: 136px;">status</td>
-<td style="width: 501px;">Filters alerts by status: <em>open</em>, <em>closed</em>, or <em>all</em>. Default is open. The <em>all</em> status enables you to see an individual alert whether it is open or closed.</td>
+<td style="width: 501px;">Filters alerts by status: <em>open</em>, <em>closed</em>, or <em>all</em>. Default is open. The <em>all</em> status enables you to see an individual alert whether it is open or closed.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -322,7 +322,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -370,7 +370,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>{
   "assigned_to": null,
@@ -382,7 +382,7 @@
   "ips_when_created": [],
   "last_modified": "2018-10-02T22:41:07.749868Z",
   "merit": 3,
-  "natural_time": "1 month ago",
+  "natural_time": "1 month ago",
   "obj_created": "2018-07-23T16:34:01.566717Z",
   "priority": 2,
   "publish_time": "2018-07-23T16:34:01.531458+00:00",
@@ -440,7 +440,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -483,7 +483,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sw-block-domain-or-ip domain=test.com</code></pre>
 <h3 id="h_9208148722681544340078867">5. Unblock a domain</h3>
@@ -503,12 +503,12 @@
 <tbody>
 <tr>
 <td style="width: 131px;">id</td>
-<td style="width: 506px;">ID of the domain to remove from the block list. You can find the <em>id</em> by running the <em>sw-list-blocked-domains</em> command.</td>
+<td style="width: 506px;">ID of the domain to remove from the block list. You can find the <em>id</em> by running the <em>sw-list-blocked-domains</em> command.</td>
 <td style="width: 71px;">True</td>
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -545,7 +545,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -573,7 +573,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sw-list-blocked-domains limit=5</code></pre>
 <h3 id="h_8197387423921544340087540">7. Get a list of observations</h3>
@@ -613,7 +613,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table>
 <thead>
@@ -661,7 +661,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sw-list-observations alert=222</code></pre>
 <h5>Context Example</h5>
@@ -735,7 +735,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -788,6 +788,6 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!sw-list-sessions startTime="2018-10-30T12:00:00Z" endTime="2018-11-01T12:00:00Z"</code></pre>

@@ -2,9 +2,9 @@
 <p>Use urlscan.io integration to perform scans on suspected urls and see their reputation.</p>
 <h2>Configure urlscan.io on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for urlscan.io.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -20,10 +20,10 @@
 <li><strong>User Agent</strong>: User Agent used during scans with this integration.</li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_66414687541541575058084">Search for indicators: urlscan-search</a></li>
 <li><a href="#h_872696191351541575062805">(Deprecated) Submit a URL: urlscan-submit</a></li>
@@ -57,7 +57,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -109,7 +109,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!urlscan-search searchParameter=8.8.8.8</code></p>
 <p><code>!urlscan-search searchType=advanced searchParameter="filename:logo.png AND date:>now-24h"</code></p>
@@ -157,7 +157,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -229,7 +229,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!urlscan-submit url=http://www.github.com/</code></p>
 <h3 id="h_704691117651541575066607">3. Submit a URL (specify using urlscan.io)</h3>
@@ -264,8 +264,8 @@
 </tr>
 <tr>
 <td style="width: 166px;">retries</td>
-<td style="width: 446px;">Number of retries if the API rate limit is reached. This argument is optional, but if you specify this argument, you need to specify the wait argument.</td>
-<td style="width: 96px;"> Optional</td>
+<td style="width: 446px;">Number of retries if the API rate limit is reached. This argument is optional, but if you specify this argument, you need to specify the wait argument.</td>
+<td style="width: 96px;"> Optional</td>
 </tr>
 <tr>
 <td style="width: 166px;">wait</td>
@@ -289,7 +289,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -364,23 +364,23 @@
 <td style="width: 454px;">Redirected URLs from the URL scanned</td>
 </tr>
 <tr>
-<td style="width: 267px;">URLScan.EffectiveURL </td>
+<td style="width: 267px;">URLScan.EffectiveURL </td>
 <td style="width: 454px;">Effective URL of the original URL</td>
 </tr>
 <tr>
-<td style="width: 267px;">URL.ASN </td>
+<td style="width: 267px;">URL.ASN </td>
 <td style="width: 454px;">The URL ASN.</td>
 </tr>
 <tr>
-<td style="width: 267px;">URL.FeedRelatedIndicators.value </td>
+<td style="width: 267px;">URL.FeedRelatedIndicators.value </td>
 <td style="width: 454px;">Indicators that are associated with the URL.</td>
 </tr>
 <tr>
-<td style="width: 267px;">URL.FeedRelatedIndicators.type </td>
+<td style="width: 267px;">URL.FeedRelatedIndicators.type </td>
 <td style="width: 454px;">The type of the indicators that are associated with the URL.</td>
 </tr>
 <tr>
-<td style="width: 267px;">URL.Geo.Country </td>
+<td style="width: 267px;">URL.Geo.Country </td>
 <td style="width: 454px;">The URL country.</td>
 </tr>
 <tr>
@@ -393,7 +393,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
-<p><code>!url url=http://www.github.com/ using="urlscan.io"</code></p>
-<p> </p>
+<p><code>!url url=http://www.github.com/ using="urlscan.io"</code></p>
+<p> </p>

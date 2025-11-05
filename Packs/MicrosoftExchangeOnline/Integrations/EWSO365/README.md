@@ -27,9 +27,9 @@ The EWS integration can be used for the following use cases.
 
 * Delete email items from a mailbox.  
     First, make sure you obtain the email item ID. The item ID can be obtained with one of the integration’s search commands.  
-    Use the `ews-delete-items`<span> command </span>to delete one or more items from the target mailbox in a single action.  
+    Use the `ews-delete-items`<span> command </span>to delete one or more items from the target mailbox in a single action.  
     A less common use case is to remove emails that were marked as malicious from a user’s mailbox.  
-    You can delete the items permanently (hard delete) or delete the items (soft delete), so they can be recovered by running the `ews-recover-messages` command.
+    You can delete the items permanently (hard delete) or delete the items (soft delete), so they can be recovered by running the `ews-recover-messages` command.
 
 ## Architecture
 
@@ -57,7 +57,7 @@ In order to function as expected, the service account should have:
 **Impersonation rights** (deprecated) - In order to perform actions on the target mailbox of other users, the _service account_ must be part of the `ApplicationImpersonation` role. For more information and instructions on how to set up the permission, see [Microsoft Documentation](https://learn.microsoft.com/en-us/exchange/client-developer/exchange-web-services/impersonation-and-ews-in-exchange).
 Most commands require this permission to function correctly. This permission is specified in each relevant command's Permission section. For more information, see [Microsoft Documentation](https://learn.microsoft.com/en-us/exchange/client-developer/exchange-web-services/impersonation-and-ews-in-exchange).
 
-**eDiscovery** permissions to the Exchange Server. For users to be able to use Exchange Server In-Place eDiscovery, they must be added to the Discovery Management role group. Members of the Discovery Management role group have Full Access mailbox permissions to the default discovery mailbox, which is called Discovery Search Mailbox, including access to sensitive message content. For more information, see the [Microsoft documentation](https://technet.microsoft.com/en-us/library/dd298059(v=exchg.160).aspx).
+**eDiscovery** permissions to the Exchange Server. For users to be able to use Exchange Server In-Place eDiscovery, they must be added to the Discovery Management role group. Members of the Discovery Management role group have Full Access mailbox permissions to the default discovery mailbox, which is called Discovery Search Mailbox, including access to sensitive message content. For more information, see the [Microsoft documentation](https://technet.microsoft.com/en-us/library/dd298059(v=exchg.160).aspx).
 The need for this permission is specified in each relevant command's Permission section.
 
 **full_access_as_app** - The _application used for authentication_ requires this permission to gain access to the Exchange Web Services.
@@ -295,7 +295,7 @@ Get a list of searchable mailboxes.
 
 #### Permissions
 
-Requires eDiscovery permissions to the Exchange Server. For more information see the [Microsoft documentation](https://technet.microsoft.com/en-us/library/dd298059(v=exchg.160).aspx).
+Requires eDiscovery permissions to the Exchange Server. For more information see the [Microsoft documentation](https://technet.microsoft.com/en-us/library/dd298059(v=exchg.160).aspx).
 
 #### Limitations
 
@@ -1016,7 +1016,7 @@ No known limitations.
 |limit|Maximum number of items to return.|Optional|
 |target-mailbox|The mailbox on which to apply the command.|Optional|
 |is-public|Whether the folder is a public folder. Default is 'False'.|Optional|
-|get-internal-items|If the email item contains another email as an attachment (EML or MSG file), whether to retrieve the EML/MSG file attachment. Can be "yes" or "no". Default is "no".|Optional|
+|get-internal-items|If the email item contains another email as an attachment (EML or MSG file), whether to retrieve the EML/MSG file attachment. Can be "yes" or "no". Default is "no".|Optional|
 
 #### Outputs
 

@@ -28,9 +28,9 @@ For more details about the authentication used in this integration, see [Microso
 
 ## Configure Azure Security Center v2 on Cortex XSOAR
 
-1. Navigate to **Settings** > **Integrations**   > **Servers & Services**.
+1. Navigate to **Settings** > **Integrations**   > **Servers & Services**.
 2. Search for Azure Security Center v2.
-3. Click **Add instance** to create and configure a new integration instance.
+3. Click **Add instance** to create and configure a new integration instance.
     * **Name**: a textual name for the integration instance.
     * **Microsoft Azure Management URL**
     * **ID (received from the admin consent - see Detailed Instructions (?)**
@@ -39,7 +39,7 @@ For more details about the authentication used in this integration, see [Microso
     * **Trust any certificate (not secure)**
     * **Use system proxy settings**
     * **Default subscription ID to use**
-4. Click **Test** to validate the new instance.
+4. Click **Test** to validate the new instance.
 
 ## Commands
 

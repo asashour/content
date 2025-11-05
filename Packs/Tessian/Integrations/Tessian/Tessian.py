@@ -69,18 +69,18 @@ def format_url(url: str) -> str:
     We want to be working with a url that looks like this: https://domain.tessian.com
     """
 
-    #  Remove leading http/https, we do this so that we can add the https:// prefix in the return
+    #  Remove leading http/https, we do this so that we can add the https:// prefix in the return
     if url.startswith("http://"):
         # We should never have insecure portals, but just in case the customer enters their url
         # with http:// for whatever reason, we'll strip it to add a secure prefix
         url = url[7:]
     elif url.startswith("https://"):
-        #  Just strip this so that we can ensure it's not there for the rest of the logic.
+        #  Just strip this so that we can ensure it's not there for the rest of the logic.
         url = url[8:]
 
     # Remove trailing slashes
     if "/" in url:
-        #  We will disregard everything after the trailing slash to obtain the portal URL.
+        #  We will disregard everything after the trailing slash to obtain the portal URL.
         # This should cover customers who enter their api url by mistake.
         url = url.split("/")[0]
 
@@ -236,7 +236,7 @@ def delete_from_inbox_command(client: Client, args: dict[str, Any]) -> CommandRe
     )
 
 
-def test_module(client: Client) -> str:  #  pragma: no cover
+def test_module(client: Client) -> str:  #  pragma: no cover
     """
     Tests API connectivity and authentication'
     Returning 'ok' indicates that connection to the service is successful.
@@ -262,7 +262,7 @@ def test_module(client: Client) -> str:  #  pragma: no cover
 """ MAIN FUNCTION """
 
 
-def main() -> None:  #  pragma: no cover
+def main() -> None:  #  pragma: no cover
     """main function, parses params and runs command functions
 
     :return:

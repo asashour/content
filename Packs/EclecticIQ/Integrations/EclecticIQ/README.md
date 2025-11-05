@@ -16,13 +16,13 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for integration-EclecticIQ_Platform.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g. <a href="https://192.168.0.1/">https://192.168.0.1</a>)</strong></li>
+<li><strong>Server URL (e.g. <a href="https://192.168.0.1/">https://192.168.0.1</a>)</strong></li>
 <li><strong>Username</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 <li><strong>Use system proxy</strong></li>
@@ -33,7 +33,7 @@
 <li><strong>Domain threshold. Minimum maliciousness confidence level to consider the domain malicious: High, Medium, Low, Safe, Unknown</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -88,7 +88,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -167,7 +167,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -232,7 +232,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-the-reputation-of-a-url-observable">2. Get the reputation of a URL observable</h3>
 </div>
@@ -270,7 +270,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>
@@ -349,7 +349,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-1">Command Example</h5>
 </div>
@@ -408,18 +408,18 @@
 <h3 id="openphish-database---url-query">OpenPhish Database - URL Query</h3>
 </div>
 <div class="cl-preview-section">
-<h4 id="no-matches-for-url-httpchstarkeco.com">No matches for URL <a href="http://chstarkeco.com/">http://chstarkeco.com</a>
+<h4 id="no-matches-for-url-httpchstarkeco.com">No matches for URL <a href="http://chstarkeco.com/">http://chstarkeco.com</a>
 </h4>
 </div>
 <div class="cl-preview-section">
 <h3 id="phishtank-database---url-query">PhishTank Database - URL Query</h3>
 </div>
 <div class="cl-preview-section">
-<h4 id="no-matches-for-url-httpchstarkeco.com-1">No matches for URL <a href="http://chstarkeco.com/">http://chstarkeco.com</a>
+<h4 id="no-matches-for-url-httpchstarkeco.com-1">No matches for URL <a href="http://chstarkeco.com/">http://chstarkeco.com</a>
 </h4>
 </div>
 <div class="cl-preview-section">
-<h3 id="eclecticiq-url-reputation---httpchstarkeco.com">EclecticIQ URL reputation - <a href="http://chstarkeco.com/">http://chstarkeco.com</a>
+<h3 id="eclecticiq-url-reputation---httpchstarkeco.com">EclecticIQ URL reputation - <a href="http://chstarkeco.com/">http://chstarkeco.com</a>
 </h3>
 </div>
 <div class="cl-preview-section">
@@ -446,7 +446,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-the-reputation-of-a-file-observable">3. Get the reputation of a file observable</h3>
 </div>
@@ -483,7 +483,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-2">Context Output</h5>
 </div>
@@ -592,7 +592,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-2">Command Example</h5>
 </div>
@@ -635,7 +635,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-3">Context Output</h5>
 </div>
@@ -724,7 +724,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-3">Command Example</h5>
 </div>
@@ -795,7 +795,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="sources">Sources</h3>
 </div>
@@ -817,7 +817,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="exposure">Exposure</h3>
 </div>
@@ -845,7 +845,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-the-reputation-of-an-email-observable-email">5. Get the reputation of an email observable: email</h3>
 </div>
@@ -882,7 +882,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-4">Context Output</h5>
 </div>
@@ -961,7 +961,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-4">Command Example</h5>
 </div>
@@ -1010,7 +1010,7 @@
 <h5 id="human-readable-output-4">Human Readable Output</h5>
 </div>
 <div class="cl-preview-section">
-<h3 id="eclecticiq-email-reputation---disco-teamstealthemail.com">EclecticIQ Email reputation - <a href="mailto:disco-team@stealthemail.com">disco-team@stealthemail.com</a>
+<h3 id="eclecticiq-email-reputation---disco-teamstealthemail.com">EclecticIQ Email reputation - <a href="mailto:disco-team@stealthemail.com">disco-team@stealthemail.com</a>
 </h3>
 </div>
 <div class="cl-preview-section">
@@ -1044,7 +1044,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h3 id="get-the-reputation-of-a-domain-observable">6. Get the reputation of a domain observable</h3>
 </div>
@@ -1082,7 +1082,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-5">Context Output</h5>
 </div>
@@ -1161,7 +1161,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-5">Command Example</h5>
 </div>
@@ -1200,7 +1200,7 @@
 <h5 id="human-readable-output-5">Human Readable Output</h5>
 </div>
 <div class="cl-preview-section">
-<h3 id="eclecticiq-domain-reputation---gooc.om">EclecticIQ Domain reputation - gooc.om
+<h3 id="eclecticiq-domain-reputation---gooc.om">EclecticIQ Domain reputation - gooc.om
 </h3>
 </div>
 <div class="cl-preview-section">

@@ -16,9 +16,9 @@ For more details about the authentication used in this integration, see <a href=
 </ul>
 <h2>Configure O365 Outlook Calendar on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for O365 Outlook Calendar.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -33,7 +33,7 @@ For more details about the authentication used in this integration, see <a href=
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the new instance.</li>
+<li>Click <strong>Test</strong> to validate the new instance.</li>
 </ol>
 
 <h2>Commands</h2>
@@ -84,7 +84,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;" border="2" cellpadding="6">
 <thead>
@@ -132,7 +132,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!msgraph-calendar-list-calendars user=someemail@domain.com</pre>
 <h5>Context Example</h5>
@@ -236,7 +236,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -284,7 +284,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!msgraph-calendar-get-calendar</pre>
 <h5>Human Readable Output</h5>
@@ -335,7 +335,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;" border="2" cellpadding="6">
 <thead>
@@ -403,7 +403,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!msgraph-calendar-list-events</pre>
 <h5>Human Readable Output</h5>
@@ -434,7 +434,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;" border="2" cellpadding="6">
 <thead>
@@ -498,7 +498,7 @@ For more details about the authentication used in this integration, see <a href=
 <tr>
 <td style="width: 368px;">MSGraphCalendar.Event.ResponseStatus.response</td>
 <td style="width: 75px;">Unknown</td>
-<td style="width: 273px;">Indicates the response type sent in response to an event message.</td>
+<td style="width: 273px;">Indicates the response type sent in response to an event message.</td>
 </tr>
 <tr>
 <td style="width: 368px;">MSGraphCalendar.Event.Importance</td>
@@ -582,7 +582,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!msgraph-calendar-get-event user="someemail@domain.com" event_id=Some_ID</pre>
 <h5>Context Example</h5>
@@ -698,7 +698,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 <tr>
 <td style="width: 179px;">time_zone</td>
-<td style="width: 464px;">Represents a time zone. For example, 'Pacific Standard Time'. Follow this <a href="https://docs.microsoft.com/en-us/graph/api/resources/datetimetimezone?view=graph-rest-1.0" target="_self">link</a> for more information.</td>
+<td style="width: 464px;">Represents a time zone. For example, 'Pacific Standard Time'. Follow this <a href="https://docs.microsoft.com/en-us/graph/api/resources/datetimetimezone?view=graph-rest-1.0" target="_self">link</a> for more information.</td>
 <td style="width: 73px;">Optional</td>
 </tr>
 <tr>
@@ -708,7 +708,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;" border="2" cellpadding="6">
 <thead>
@@ -856,7 +856,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!msgraph-calendar-create-event user="someemail@domain.com" calendar_id="Calendar" attendees="someemail@domain.com" body="This event was created by MSGraph integration" subject="test - delete" location="Tel Aviv" end="2022-12-11T17:30:00" start="2022-12-11T17:00:00" time_zone="Asia/Jerusalem"</pre>
 <h5>Context Example</h5>
@@ -1043,7 +1043,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;" border="2" cellpadding="6">
 <thead>
@@ -1192,7 +1192,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!msgraph-calendar-update-event user="someemail@domain.com" event_id=Some_ID subject="updated"</pre>
 <h5>Context Example</h5>
@@ -1320,7 +1320,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1469,7 +1469,7 @@ For more details about the authentication used in this integration, see <a href=
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!msgraph-calendar-delete-event user="someemail@domain.com" event_id=Some_ID</pre>
 <h5>Context Example</h5>

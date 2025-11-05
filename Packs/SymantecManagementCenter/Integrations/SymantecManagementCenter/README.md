@@ -23,19 +23,19 @@
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Symantec Management Center.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>Server URL (e.g.: https://192.168.0.1:8082)</strong></li>
+<li><strong>Server URL (e.g.: https://192.168.0.1:8082)</strong></li>
 <li><strong>Credentials</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -131,7 +131,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -175,7 +175,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -229,7 +229,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -266,7 +266,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -355,7 +355,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -431,7 +431,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -468,7 +468,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -522,7 +522,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -615,7 +615,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -652,7 +652,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -711,7 +711,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1018,7 +1018,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1055,7 +1055,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1109,7 +1109,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1167,7 +1167,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1234,7 +1234,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1293,7 +1293,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1360,7 +1360,7 @@
 <td>admin</td>
 <td>true</td>
 <td>test_ip_list</td>
-<td> </td>
+<td> </td>
 <td>true</td>
 </tr>
 <tr>
@@ -1375,7 +1375,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1417,7 +1417,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1516,7 +1516,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1662,7 +1662,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1729,7 +1729,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1768,7 +1768,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1817,7 +1817,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1874,7 +1874,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1903,7 +1903,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1952,7 +1952,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -1994,7 +1994,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -2055,7 +2055,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -2099,7 +2099,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -2161,12 +2161,12 @@
 <td>EDAD4D73-95E7-4C11-84EB-D0C73D28D50A</td>
 <td>Tenant</td>
 <td>1234</td>
-<td> </td>
+<td> </td>
 <td>false</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -2228,7 +2228,7 @@
 </tr>
 <tr>
 <td>url</td>
-<td>CSV list of URLs to add, for example: “www.google.com, www.github.com”.</td>
+<td>CSV list of URLs to add, for example: “www.google.com, www.github.com”.</td>
 <td>Optional</td>
 </tr>
 <tr>
@@ -2248,7 +2248,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -2334,7 +2334,7 @@
 </tr>
 <tr>
 <td style="width: 146px;">url</td>
-<td style="width: 523px;">CSV list of URLs to delete, for example: “www.google.com, www.github.com”.</td>
+<td style="width: 523px;">CSV list of URLs to delete, for example: “www.google.com, www.github.com”.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -2344,7 +2344,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -2431,7 +2431,7 @@
 </tr>
 <tr>
 <td style="width: 146px;">url</td>
-<td style="width: 523px;">CSV list of URLs to update, for example: “www.google.com, www.github.com”.</td>
+<td style="width: 523px;">CSV list of URLs to update, for example: “www.google.com, www.github.com”.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -2451,7 +2451,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 </div>
 </div>
 <div class="cl-preview-section">
@@ -2494,7 +2494,7 @@
 </ul>
 <p>The API does not support running requests in parallel. An error will be thrown.</p>
 </div>
-<div class="cl-preview-section"> </div>
+<div class="cl-preview-section"> </div>
 <div class="cl-preview-section">
 <h2 id="troubleshooting">Troubleshooting</h2>
 </div>
@@ -2502,13 +2502,13 @@
 <p>You may encounter the following errors while running Symantec MC commands:</p>
 </div>
 <div class="cl-preview-section">
-<p><strong>HTTP 404 Not Found</strong> - The requested resource was not found. You can try to list the existing resources and search again.</p>
+<p><strong>HTTP 404 Not Found</strong> - The requested resource was not found. You can try to list the existing resources and search again.</p>
 </div>
 <div class="cl-preview-section">
-<p><strong>HTTP 400 Bad Request</strong> - An incorrect request was sent to Symantec MC. Verify that you are sending the arguments correctly.</p>
+<p><strong>HTTP 400 Bad Request</strong> - An incorrect request was sent to Symantec MC. Verify that you are sending the arguments correctly.</p>
 </div>
 <div class="cl-preview-section">
-<p><strong>HTTP 500 Internal Server Error</strong> - Error in Symantec MC. Could occur if requests are made in parallel.</p>
+<p><strong>HTTP 500 Internal Server Error</strong> - Error in Symantec MC. Could occur if requests are made in parallel.</p>
 </div>
 <div class="cl-preview-section">
 </div>

@@ -6,11 +6,11 @@
 <li>Get extensive reports on interactions between files, domains, URLs, IP addresses, and hashes.</li>
 <li>Investigate activity of recognized malware.</li>
 </ul>
-<h2>Configure Virus Total - Private API on Cortex XSOAR</h2>
+<h2>Configure Virus Total - Private API on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Virus Total - Private API.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance</li>
@@ -31,10 +31,10 @@
 <li>
 <strong>Preferred Vendors Threshold</strong>: The minimum number of highly trusted vendors required to consider a domain IP, URL, or file as malicious.</li>
 <li>
-<strong>fullResponseGlobal</strong>: Determines whether to return all results, which can number in the thousands. If <strong>true</strong>, returns all results and overrides the <em>fullResponse</em> and <em>long</em> arguments (if they are set to <strong>false</strong>) in a command. If <strong>false</strong>, the <em>fullResponse</em> and <em>long</em> arguments in the command determines how results are returned.</li>
+<strong>fullResponseGlobal</strong>: Determines whether to return all results, which can number in the thousands. If <strong>true</strong>, returns all results and overrides the <em>fullResponse</em> and <em>long</em> arguments (if they are set to <strong>false</strong>) in a command. If <strong>false</strong>, the <em>fullResponse</em> and <em>long</em> arguments in the command determines how results are returned.</li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate URLs and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -76,7 +76,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -128,7 +128,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!vt-private-check-file-behaviour resource="2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae" threshold=20</pre>
 <h5>Context Example</h5>
@@ -238,7 +238,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>IPs that the hash communicates with are:</h3>
 <table>
 <thead>
@@ -276,7 +276,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Domains that the hash communicates with are:</h3>
 <table>
 <thead>
@@ -305,7 +305,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Files that are related the hash</h3>
 <table>
 <thead>
@@ -334,7 +334,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Registry Keys that are related to the hash</h3>
 <table>
 <thead>
@@ -381,7 +381,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Opened mutexes that are related to the hash</h3>
 <table>
 <thead>
@@ -398,7 +398,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_18551445133181530695739961">2. Get domain report</h3>
 <hr>
 <p>Generates a report about a specific domain.</p>
@@ -427,7 +427,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 747px;">
 <thead>
@@ -467,7 +467,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!vt-private-get-domain-report domain=demisto.com</pre>
 <h5>Context Example</h5>
@@ -1348,7 +1348,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Latest detected files that were downloaded from google.com</h3>
 <p><strong>No entries.</strong></p>
 <h3>google.com has been resolved to the following IP addresses:</h3>
@@ -1562,9 +1562,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Whois analysis:</h3>
-<p>Domain Name: GOOGLE.COM<br> Registry Domain ID: 2138514_DOMAIN_COM-VRSN<br> Registrar WHOIS Server: whois.markmonitor.com<br> Registrar URL: <a href="http://www.markmonitor.com/" rel="nofollow">http://www.markmonitor.com</a><br> Updated Date: 2018-02-21T18:36:40Z<br> Creation Date: 1997-09-15T04:00:00Z<br> Registry Expiry Date: 2020-09-14T04:00:00Z<br> Registrar: MarkMonitor Inc.<br> Registrar IANA ID: 292<br> Registrar Abuse Contact Email: <a href="mailto:abusecomplaints@markmonitor.com">abusecomplaints@markmonitor.com</a><br> Registrar Abuse Contact Phone: +1.2083895740<br> Domain Status: clientDeleteProhibited <a href="https://icann.org/epp#clientDeleteProhibited" rel="nofollow">https://icann.org/epp#clientDeleteProhibited</a><br> Domain Status: clientTransferProhibited <a href="https://icann.org/epp#clientTransferProhibited" rel="nofollow">https://icann.org/epp#clientTransferProhibited</a><br> Domain Status: clientUpdateProhibited <a href="https://icann.org/epp#clientUpdateProhibited" rel="nofollow">https://icann.org/epp#clientUpdateProhibited</a><br> Domain Status: serverDeleteProhibited <a href="https://icann.org/epp#serverDeleteProhibited" rel="nofollow">https://icann.org/epp#serverDeleteProhibited</a><br> Domain Status: serverTransferProhibited <a href="https://icann.org/epp#serverTransferProhibited" rel="nofollow">https://icann.org/epp#serverTransferProhibited</a><br> Domain Status: serverUpdateProhibited <a href="https://icann.org/epp#serverUpdateProhibited" rel="nofollow">https://icann.org/epp#serverUpdateProhibited</a><br> Name Server: NS1.GOOGLE.COM<br> Name Server: NS2.GOOGLE.COM<br> Name Server: NS3.GOOGLE.COM<br> Name Server: NS4.GOOGLE.COM<br> DNSSEC: unsigned<br> Domain Name: google.com<br> Updated Date: 2018-02-21T10:45:07-0800<br> Creation Date: 1997-09-15T00:00:00-0700<br> Registrar Registration Expiration Date: 2020-09-13T21:00:00-0700<br> Registrar: MarkMonitor, Inc.<br> Domain Status: clientUpdateProhibited (<a href="https://www.icann.org/epp#clientUpdateProhibited" rel="nofollow">https://www.icann.org/epp#clientUpdateProhibited</a>)<br> Domain Status: clientTransferProhibited (<a href="https://www.icann.org/epp#clientTransferProhibited" rel="nofollow">https://www.icann.org/epp#clientTransferProhibited</a>)<br> Domain Status: clientDeleteProhibited (<a href="https://www.icann.org/epp#clientDeleteProhibited" rel="nofollow">https://www.icann.org/epp#clientDeleteProhibited</a>)<br> Domain Status: serverUpdateProhibited (<a href="https://www.icann.org/epp#serverUpdateProhibited" rel="nofollow">https://www.icann.org/epp#serverUpdateProhibited</a>)<br> Domain Status: serverTransferProhibited (<a href="https://www.icann.org/epp#serverTransferProhibited" rel="nofollow">https://www.icann.org/epp#serverTransferProhibited</a>)<br> Domain Status: serverDeleteProhibited (<a href="https://www.icann.org/epp#serverDeleteProhibited" rel="nofollow">https://www.icann.org/epp#serverDeleteProhibited</a>)<br> Registrant Country: US<br> Admin Organization: Google LLC<br> Admin State/Province: CA<br> Admin Country: US<br> Tech Organization: Google LLC<br> Tech State/Province: CA<br> Tech Country: US<br> Name Server: ns3.google.com<br> Name Server: ns2.google.com<br> Name Server: ns4.google.com<br> Name Server: ns1.google.com</p>
+<p>Domain Name: GOOGLE.COM<br> Registry Domain ID: 2138514_DOMAIN_COM-VRSN<br> Registrar WHOIS Server: whois.markmonitor.com<br> Registrar URL: <a href="http://www.markmonitor.com/" rel="nofollow">http://www.markmonitor.com</a><br> Updated Date: 2018-02-21T18:36:40Z<br> Creation Date: 1997-09-15T04:00:00Z<br> Registry Expiry Date: 2020-09-14T04:00:00Z<br> Registrar: MarkMonitor Inc.<br> Registrar IANA ID: 292<br> Registrar Abuse Contact Email: <a href="mailto:abusecomplaints@markmonitor.com">abusecomplaints@markmonitor.com</a><br> Registrar Abuse Contact Phone: +1.2083895740<br> Domain Status: clientDeleteProhibited <a href="https://icann.org/epp#clientDeleteProhibited" rel="nofollow">https://icann.org/epp#clientDeleteProhibited</a><br> Domain Status: clientTransferProhibited <a href="https://icann.org/epp#clientTransferProhibited" rel="nofollow">https://icann.org/epp#clientTransferProhibited</a><br> Domain Status: clientUpdateProhibited <a href="https://icann.org/epp#clientUpdateProhibited" rel="nofollow">https://icann.org/epp#clientUpdateProhibited</a><br> Domain Status: serverDeleteProhibited <a href="https://icann.org/epp#serverDeleteProhibited" rel="nofollow">https://icann.org/epp#serverDeleteProhibited</a><br> Domain Status: serverTransferProhibited <a href="https://icann.org/epp#serverTransferProhibited" rel="nofollow">https://icann.org/epp#serverTransferProhibited</a><br> Domain Status: serverUpdateProhibited <a href="https://icann.org/epp#serverUpdateProhibited" rel="nofollow">https://icann.org/epp#serverUpdateProhibited</a><br> Name Server: NS1.GOOGLE.COM<br> Name Server: NS2.GOOGLE.COM<br> Name Server: NS3.GOOGLE.COM<br> Name Server: NS4.GOOGLE.COM<br> DNSSEC: unsigned<br> Domain Name: google.com<br> Updated Date: 2018-02-21T10:45:07-0800<br> Creation Date: 1997-09-15T00:00:00-0700<br> Registrar Registration Expiration Date: 2020-09-13T21:00:00-0700<br> Registrar: MarkMonitor, Inc.<br> Domain Status: clientUpdateProhibited (<a href="https://www.icann.org/epp#clientUpdateProhibited" rel="nofollow">https://www.icann.org/epp#clientUpdateProhibited</a>)<br> Domain Status: clientTransferProhibited (<a href="https://www.icann.org/epp#clientTransferProhibited" rel="nofollow">https://www.icann.org/epp#clientTransferProhibited</a>)<br> Domain Status: clientDeleteProhibited (<a href="https://www.icann.org/epp#clientDeleteProhibited" rel="nofollow">https://www.icann.org/epp#clientDeleteProhibited</a>)<br> Domain Status: serverUpdateProhibited (<a href="https://www.icann.org/epp#serverUpdateProhibited" rel="nofollow">https://www.icann.org/epp#serverUpdateProhibited</a>)<br> Domain Status: serverTransferProhibited (<a href="https://www.icann.org/epp#serverTransferProhibited" rel="nofollow">https://www.icann.org/epp#serverTransferProhibited</a>)<br> Domain Status: serverDeleteProhibited (<a href="https://www.icann.org/epp#serverDeleteProhibited" rel="nofollow">https://www.icann.org/epp#serverDeleteProhibited</a>)<br> Registrant Country: US<br> Admin Organization: Google LLC<br> Admin State/Province: CA<br> Admin Country: US<br> Tech Organization: Google LLC<br> Tech State/Province: CA<br> Tech Country: US<br> Name Server: ns3.google.com<br> Name Server: ns2.google.com<br> Name Server: ns4.google.com<br> Name Server: ns1.google.com</p>
 <h3>Observed subdomains</h3>
 <table>
 <thead>
@@ -1725,10 +1725,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_65752050558221530710946829">3. Get malicious file report</h3>
 <hr>
-<p>Retrieves metadata for a malicious file. </p>
+<p>Retrieves metadata for a malicious file. </p>
 <h5>Base Command</h5>
 <p><code>vt-private-get-file-report</code></p>
 <h5>Input</h5>
@@ -1745,7 +1745,7 @@
 <td style="width: 585px;">MD5/SHA-1/SHA-256 hash of file to retrieve the most recent antivirus report for.<br> It is also possible to specify a scan_id (SHA-256-timestamp as returned by the scan API) to access a specific report.</td>
 </tr>
 <tr>
-<td style="width: 136px;">allInfo </td>
+<td style="width: 136px;">allInfo </td>
 <td style="width: 585px;">Virus Total metadata, signature information, structural information, and more.<br> Can be viewed with <code>raw-response=true</code>.</td>
 </tr>
 <tr>
@@ -1758,7 +1758,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -1822,7 +1822,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!vt-private-get-file-report resource=2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae allInfo=true longFormat=true</pre>
 <h5>Context Example</h5>
@@ -1871,7 +1871,7 @@
 </pre>
 <h5>Human Readable Output</h5>
 <h3>VirusTotal Hash Reputation for: 2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae</h3>
-<p>Scan ID: <strong>2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae-1529842805</strong><br> Scan date: <strong>2018-06-24 12:20:05</strong><br> Detections / Total: <strong>58/68</strong><br> VT Link: <a href="https://www.virustotal.com/file/2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae/analysis/1529842805/" rel="nofollow">2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae</a><br> MD5: <strong>fedeb68e5bc9a1627b32504da4d7475a</strong><br> SHA1: <strong>9ad524ddd2fb551490187bf3d506449f31e20423</strong><br> SHA256: <strong>2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae</strong></p>
+<p>Scan ID: <strong>2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae-1529842805</strong><br> Scan date: <strong>2018-06-24 12:20:05</strong><br> Detections / Total: <strong>58/68</strong><br> VT Link: <a href="https://www.virustotal.com/file/2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae/analysis/1529842805/" rel="nofollow">2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae</a><br> MD5: <strong>fedeb68e5bc9a1627b32504da4d7475a</strong><br> SHA1: <strong>9ad524ddd2fb551490187bf3d506449f31e20423</strong><br> SHA256: <strong>2d8bb37078ff9efd02d9361975c9e625ae56bd8a8a65d50fc568341bc88392ae</strong></p>
 <h3>Scans</h3>
 <table style="width: 742px;">
 <thead>
@@ -1885,484 +1885,484 @@
 </thead>
 <tbody>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">ALYac</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Trojan.Slingup.A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">AVG</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32:RmnDrp</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">AVware</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Ramnit.b (v)</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Ad-Aware</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Trojan.Slingup.A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">AegisLab</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32.Nimnul.tp20</td>
 <td style="width: 40px;">20180622</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">AhnLab-V3</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32/Ramnit.J</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Antiy-AVL</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus/Win32.Nimnul.a</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Arcabit</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Trojan.Slingup.A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Avast</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32:RmnDrp</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Avira</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32/Ramnit.C</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Baidu</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32.Virus.Nimnul.a</td>
 <td style="width: 40px;">20180622</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Bkav</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32.Tmgrtext.PE</td>
 <td style="width: 40px;">20180623</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">CAT-QuickHeal</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32.Ramnit.BA</td>
 <td style="width: 40px;">20180623</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">CMC</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Ramit.1!O</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">ClamAV</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win.Trojan.Ramnit-1847</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Comodo</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Ramnit.K</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">CrowdStrike</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">malicious_confidence_100% (W)</td>
 <td style="width: 40px;">20180530</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Cybereason</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">malicious.e5bc9a</td>
 <td style="width: 40px;">20180225</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Cylance</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Unsafe</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Cyren</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32/Ramnit.B!Generic</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">DrWeb</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32.Rmnet.8</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">ESET-NOD32</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32/Ramnit.H</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Emsisoft</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Trojan.Slingup.A (B)</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Endgame</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">malicious (high confidence)</td>
 <td style="width: 40px;">20180612</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">F-Prot</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32/Ramnit.B!Generic</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Fortinet</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32/Ramnit.A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">GData</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32.Virus.Nimnul.A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Ikarus</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Backdoor.Win32.Slingup</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Invincea</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">heuristic</td>
 <td style="width: 40px;">20180601</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Jiangmin</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32/IRCNite.wi</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">K7AntiVirus</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus ( 002fe95d1 )</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">K7GW</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus ( 002fe95d1 )</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Kaspersky</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Nimnul.a</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Kingsoft</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32.Ramnit.lx.30720</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">MAX</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">malware (ai score=88)</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">McAfee</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32/Ramnit.a</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">McAfee-GW-Edition</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">BehavesLike.Win32.Ramnit.dh</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">MicroWorld-eScan</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Trojan.Slingup.A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Microsoft</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus:Win32/Ramnit.P</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">NANO-Antivirus</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Nimnul.bmnup</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Panda</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32/Nimnul.A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Qihoo-360</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Ramnit.A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Rising</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Malware.Heuristic!ET#98% (RDM+:cmRtazo2yjxeYhdDtLZXcAxee5+7)</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">SentinelOne</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">static engine - malicious</td>
 <td style="width: 40px;">20180618</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Sophos</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32/Ramnit-A</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Symantec</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">W32.Ramnit.B!inf</td>
 <td style="width: 40px;">20180623</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">TACHYON</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus/W32.Ramnit</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Tencent</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Nimnul.e</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">TotalDefense</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32/Ramnit.C</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">TrendMicro</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">PE_RAMNIT.DEN</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">TrendMicro-HouseCall</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">PE_RAMNIT.DEN</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">VBA32</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Nimnul.b</td>
 <td style="width: 40px;">20180622</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">VIPRE</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Ramnit.b (v)</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">ViRobot</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32.Nimnul.A</td>
 <td style="width: 40px;">20180623</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Yandex</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32.Nimnul.Gen.2</td>
 <td style="width: 40px;">20180622</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Zillya</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Nimnul.Win32.1</td>
 <td style="width: 40px;">20180622</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">ZoneAlarm</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Virus.Win32.Nimnul.a</td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Zoner</td>
 <td style="width: 10px;">true</td>
 <td style="width: 393px;">Win32.Ramnit.H</td>
 <td style="width: 40px;">20180623</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Alibaba</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180622</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Avast-Mobile</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180623</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Babable</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180406</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">F-Secure</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Malwarebytes</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Paloalto</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">SUPERAntiSpyware</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">TheHacker</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">Webroot</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180624</td>
 </tr>
 <tr>
-<td style="width: 16px;"> </td>
+<td style="width: 16px;"> </td>
 <td style="width: 277px;">eGambit</td>
 <td style="width: 10px;">false</td>
-<td style="width: 393px;"> </td>
+<td style="width: 393px;"> </td>
 <td style="width: 40px;">20180624</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_69328637159591530710957914">4. Get URL report</h3>
 <hr>
 <p>Generates a report about a specific URL.</p>
@@ -2421,7 +2421,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -2510,7 +2510,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -3490,11 +3490,11 @@
 <h5 id="human-readable-output">Human Readable Output</h5>
 </div>
 <div class="cl-preview-section">
-<h2 id="virustotal-url-report-for-httpsctgold.in.netg5popjunk.namejonk.com">VirusTotal URL report for: <a href="https://ctgold.in.net/G5?POP!=junk.name@jonk.com">https://ctgold.in.net/G5?POP!=junk.name@jonk.com</a>
+<h2 id="virustotal-url-report-for-httpsctgold.in.netg5popjunk.namejonk.com">VirusTotal URL report for: <a href="https://ctgold.in.net/G5?POP!=junk.name@jonk.com">https://ctgold.in.net/G5?POP!=junk.name@jonk.com</a>
 </h2>
 </div>
 <div class="cl-preview-section">
-<p>Scan ID: <strong>899b8b5d10d3e3b6b20ff94075b9b8d8db771cd24097e2cdd71457e69f4ad705-1552987965</strong><br> Scan date: <strong>2019-03-19 09:32:45</strong><br> Detections / Total: <strong>6/67</strong><br> VT Link: <a href="https://www.virustotal.com/url/899b8b5d10d3e3b6b20ff94075b9b8d8db771cd24097e2cdd71457e69f4ad705/analysis/1552987965/">https://ctgold.in.net/G5?POP!=junk.name@jonk.com</a></p>
+<p>Scan ID: <strong>899b8b5d10d3e3b6b20ff94075b9b8d8db771cd24097e2cdd71457e69f4ad705-1552987965</strong><br> Scan date: <strong>2019-03-19 09:32:45</strong><br> Detections / Total: <strong>6/67</strong><br> VT Link: <a href="https://www.virustotal.com/url/899b8b5d10d3e3b6b20ff94075b9b8d8db771cd24097e2cdd71457e69f4ad705/analysis/1552987965/">https://ctgold.in.net/G5?POP!=junk.name@jonk.com</a></p>
 </div>
 <div class="cl-preview-section">
 <h3 id="scans">Scans</h3>
@@ -3513,485 +3513,485 @@
 </thead>
 <tbody>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">CRDF</td>
 <td style="width: 71px;">true</td>
 <td style="width: 66px;">malicious site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">CyRadar</td>
 <td style="width: 71px;">true</td>
 <td style="width: 66px;">malicious site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Forcepoint ThreatSeeker</td>
 <td style="width: 71px;">true</td>
 <td style="width: 66px;">phishing site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Google Safebrowsing</td>
 <td style="width: 71px;">true</td>
 <td style="width: 66px;">phishing site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Kaspersky</td>
 <td style="width: 71px;">true</td>
 <td style="width: 66px;">phishing site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Sophos</td>
 <td style="width: 71px;">true</td>
 <td style="width: 66px;">malicious site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">ADMINUSLabs</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">AegisLab WebGuard</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">AlienVault</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Antiy-AVL</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">AutoShun</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Avira</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Baidu-International</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">BitDefender</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Blueliv</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">C-SIRT</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">CLEAN MX</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Certly</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Comodo Site Inspector</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">CyberCrime</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">DNS8</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Dr.Web</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">ESET</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Emsisoft</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Fortinet</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">FraudScore</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">FraudSense</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">G-Data</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">K7AntiVirus</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
 <td style="width: 204px;"><a href="http://malc0de.com/database/index.php?search=ctgold.in.net">http://malc0de.com/database/index.php?search=ctgold.in.net</a></td>
 <td style="width: 259px;">Malc0de Database</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Malekal</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Malware Domain Blocklist</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
 <td style="width: 204px;"><a href="http://www.malwaredomainlist.com/mdl.php?search=ctgold.in.net">http://www.malwaredomainlist.com/mdl.php?search=ctgold.in.net</a></td>
 <td style="width: 259px;">MalwareDomainList</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">MalwarePatrol</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Malwarebytes hpHosts</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Malwared</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Netcraft</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">NotMining</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Nucleon</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">OpenPhish</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Opera</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">PhishLabs</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Phishtank</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Quttera</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Rising</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">SCUMWARE.org</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">SecureBrain</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Spam404</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">StopBadware</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Sucuri SiteCheck</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Tencent</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">ThreatHive</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Trustwave</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">URLQuery</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">VX Vault</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Virusdie External Site Scan</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Web Security Guard</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
 <td style="width: 204px;"><a href="http://yandex.com/infected?l10n=en&amp;url=https://ctgold.in.net/G5?POP!=junk.name@jonk.com">http://yandex.com/infected?l10n=en&amp;url=https://ctgold.in.net/G5?POP!=junk.name@jonk.com</a></td>
 <td style="width: 259px;">Yandex Safebrowsing</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">ZCloudsec</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">ZDB Zeus</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">ZeroCERT</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">Zerofox</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
 <td style="width: 204px;"><a href="https://zeustracker.abuse.ch/monitor.php?host=ctgold.in.net">https://zeustracker.abuse.ch/monitor.php?host=ctgold.in.net</a></td>
 <td style="width: 259px;">ZeusTracker</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">desenmascara.me</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
-<td style="width: 259px;">malwares.com URL checker</td>
+<td style="width: 204px;"> </td>
+<td style="width: 259px;">malwares.com URL checker</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">securolytics</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 204px;"> </td>
+<td style="width: 204px;"> </td>
 <td style="width: 259px;">zvelo</td>
 <td style="width: 71px;">false</td>
 <td style="width: 66px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
-<h2 id="virustotal-url-report-for-www.google.com">VirusTotal URL report for: <a href="http://www.google.com/">www.google.com</a>
+<h2 id="virustotal-url-report-for-www.google.com">VirusTotal URL report for: <a href="http://www.google.com/">www.google.com</a>
 </h2>
 </div>
 <div class="cl-preview-section">
-<p>Scan ID: <strong>dd014af5ed6b38d9130e3f466f850e46d21b951199d53a18ef29ee9341614eaf-1552987806</strong><br> Scan date: <strong>2019-03-19 09:30:06</strong><br> Detections / Total: <strong>0/66</strong><br> VT Link: <a href="https://www.virustotal.com/url/dd014af5ed6b38d9130e3f466f850e46d21b951199d53a18ef29ee9341614eaf/analysis/1552987806/">www.google.com</a></p>
+<p>Scan ID: <strong>dd014af5ed6b38d9130e3f466f850e46d21b951199d53a18ef29ee9341614eaf-1552987806</strong><br> Scan date: <strong>2019-03-19 09:30:06</strong><br> Detections / Total: <strong>0/66</strong><br> VT Link: <a href="https://www.virustotal.com/url/dd014af5ed6b38d9130e3f466f850e46d21b951199d53a18ef29ee9341614eaf/analysis/1552987806/">www.google.com</a></p>
 </div>
 <div class="cl-preview-section">
 <h3 id="scans-1">Scans</h3>
@@ -4010,472 +4010,472 @@
 </thead>
 <tbody>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">ADMINUSLabs</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">AegisLab WebGuard</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">AlienVault</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Antiy-AVL</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">AutoShun</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Avira</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Baidu-International</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">BitDefender</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Blueliv</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">C-SIRT</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">CLEAN MX</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Certly</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Comodo Site Inspector</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">CyRadar</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">CyberCrime</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">DNS8</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Dr.Web</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">ESET</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Emsisoft</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Forcepoint ThreatSeeker</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Fortinet</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">FraudScore</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">FraudSense</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">G-Data</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Google Safebrowsing</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">K7AntiVirus</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Kaspersky</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
 <td style="width: 330px;"><a href="http://malc0de.com/database/index.php?search=www.google.com">http://malc0de.com/database/index.php?search=www.google.com</a></td>
 <td style="width: 133px;">Malc0de Database</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Malekal</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Malware Domain Blocklist</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
 <td style="width: 330px;"><a href="http://www.malwaredomainlist.com/mdl.php?search=www.google.com">http://www.malwaredomainlist.com/mdl.php?search=www.google.com</a></td>
 <td style="width: 133px;">MalwareDomainList</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">MalwarePatrol</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Malwarebytes hpHosts</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Malwared</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Netcraft</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">NotMining</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Nucleon</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">OpenPhish</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Opera</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">PhishLabs</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Phishtank</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Quttera</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Rising</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">SCUMWARE.org</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">SecureBrain</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Sophos</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Spam404</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">StopBadware</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Sucuri SiteCheck</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Tencent</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">ThreatHive</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Trustwave</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">URLQuery</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">unrated site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">VX Vault</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Virusdie External Site Scan</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Web Security Guard</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
 <td style="width: 330px;"><a href="http://yandex.com/infected?l10n=en&amp;url=http://www.google.com/">http://yandex.com/infected?l10n=en&amp;url=http://www.google.com/</a></td>
 <td style="width: 133px;">Yandex Safebrowsing</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">ZCloudsec</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">ZDB Zeus</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">ZeroCERT</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">Zerofox</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
 <td style="width: 330px;"><a href="https://zeustracker.abuse.ch/monitor.php?host=www.google.com">https://zeustracker.abuse.ch/monitor.php?host=www.google.com</a></td>
 <td style="width: 133px;">ZeusTracker</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">desenmascara.me</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
-<td style="width: 133px;">malwares.com URL checker</td>
+<td style="width: 330px;"> </td>
+<td style="width: 133px;">malwares.com URL checker</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">securolytics</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 <tr>
-<td style="width: 330px;"> </td>
+<td style="width: 330px;"> </td>
 <td style="width: 133px;">zvelo</td>
 <td style="width: 71px;">false</td>
 <td style="width: 55px;">clean site</td>
-<td style="width: 56px;"> </td>
+<td style="width: 56px;"> </td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <h3 id="h_2661925843991533461800180">5. Get IP address report</h3>
 <hr>
 <p>Generates a report about a specific IP address.</p>
@@ -4505,7 +4505,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 745px;">
 <thead>
@@ -4589,9 +4589,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<pre>!vt-private-get-ip-report ip=8.8.8.8 fullResponse="false"</pre>
+<pre>!vt-private-get-ip-report ip=8.8.8.8 fullResponse="false"</pre>
 <h5>Context Example</h5>
 <pre>{
   "ASN": "15169",
@@ -4655,11 +4655,11 @@
 </tr>
 <tr>
 <td style="width: 152px;">fullResponse</td>
-<td style="width: 569px;">Return all results. This can number in the thousands, so we recommend not using in playbooks. Default is <code>false</code>.</td>
+<td style="width: 569px;">Return all results. This can number in the thousands, so we recommend not using in playbooks. Default is <code>false</code>.</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -4679,7 +4679,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!vt-private-search-file query="type:peexe size:90kb+ positives:5+ behaviour:'taskkill'"</pre>
 <h5>Context Example</h5>
@@ -4822,7 +4822,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_81696018363741530710990114">7. Return hashes for a specific IP address</h3>
 <hr>
 <p>Returns information about the hashes that communicate with a specific IP address.</p>
@@ -4843,11 +4843,11 @@
 </tr>
 <tr>
 <td style="width: 131px;">fullResponse</td>
-<td style="width: 590px;">Return all results. This can number in the thousands, so we recommend not using in playbooks. Default is <code>false</code>.</td>
+<td style="width: 590px;">Return all results. This can number in the thousands, so we recommend not using in playbooks. Default is <code>false</code>.</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -4887,7 +4887,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!vt-private-hash-communication hash="ba5d0f897e89ff70cffb3e95e4d54ea152d6a273a95bdff2224a224c90c0d16e" fullResponse="false"</pre>
 <h5>Context Example</h5>
@@ -4962,7 +4962,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>IPs that the hash communicates with are:</h3>
 <table>
 <thead>
@@ -4991,7 +4991,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_49009414365071530711001039">8. Download a file</h3>
 <hr>
 <p>Downloads a file according to file hash.</p>
@@ -5012,9 +5012,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p>There is no context output for this command. </p>
+<p>There is no context output for this command. </p>
 <h5>Command Example</h5>
 <pre>!vt-private-download-file hash=ba5d0f897e89ff70cffb3e95e4d54ea152d6a273a95bdff2224a224c90c0d16e</pre>
 <h5>Context Example</h5>

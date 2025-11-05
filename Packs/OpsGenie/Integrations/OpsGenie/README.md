@@ -29,7 +29,7 @@
 <li>After completing the test successfully, press the ‘Done’ button.</li>
 </ol>
 <h3>Fetched incidents data:</h3>
-<p>This integration does not fetch incidents </p>
+<p>This integration does not fetch incidents </p>
 <h3>
 Use-cases:</h3>
 <ul>
@@ -55,13 +55,13 @@ Use-cases:</h3>
 </div>
 <p>Example of commands:</p>
 <ul>
-<li style="font-family: courier;"><strong>!opsgenie-get-on-call schedule="OnCAll" </strong></li>
+<li style="font-family: courier;"><strong>!opsgenie-get-on-call schedule="OnCAll" </strong></li>
 <li style="font-family: courier;"><strong>!opsgenie-get-on-call schedule="OnCAll" date=2018-01-01</strong></li>
 <li style="font-family: courier;"><strong>!opsgenie-get-user email@company.com</strong></li>
 </ul>
 <p>Example of commands with outputs:</p>
 <ul>
-<li style="font-family: courier;"><strong>!opsgenie-get-on-call schedule="SOC"  </strong></li>
+<li style="font-family: courier;"><strong>!opsgenie-get-on-call schedule="SOC"  </strong></li>
 </ul>
 <p class="wysiwyg-indent6">War room output:</p>
 <table style="margin-left: 70px;">
@@ -88,14 +88,14 @@ Use-cases:</h3>
 <tbody>
 <tr>
 <td>
-<p>root:[] 1 item<br>0:{} 3 items<br>id:&lt;ID&gt;<br>name:john@company.com<br>type:user </p>
+<p>root:[] 1 item<br>0:{} 3 items<br>id:&lt;ID&gt;<br>name:john@company.com<br>type:user </p>
 </td>
 </tr>
 </tbody>
 </table>
 <ul>
 <li>
-<strong>!opsgenie-get-on-call schedule="SOC"  date="2018-01-01"</strong>
+<strong>!opsgenie-get-on-call schedule="SOC"  date="2018-01-01"</strong>
 <p>War room output:</p>
 </li>
 </ul>
@@ -123,20 +123,20 @@ Use-cases:</h3>
 <tbody>
 <tr>
 <td>
-<p>root:[] 1 item<br>0:{} 3 items<br>id:&lt;ID&gt;<br>name:jane@company.com<br>type:user </p>
+<p>root:[] 1 item<br>0:{} 3 items<br>id:&lt;ID&gt;<br>name:jane@company.com<br>type:user </p>
 </td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li style="font-family: courier;"><strong>!opsgenie-get-user userID="john@company.com"  </strong></li>
+<li style="font-family: courier;"><strong>!opsgenie-get-user userID="john@company.com"  </strong></li>
 </ul>
 <p class="wysiwyg-indent6">War room output:</p>
 <table style="margin-left: 70px;">
 <tbody>
 <tr>
 <td>
-<p>OpsGenie      User Info<br>Key              Value<br>createdAt      2017-10-08T05:27:28.535Z<br>fullName       Gilad Shriki<br>id                 6297fa63-7816-4cd6-93e4-404a9ab6a3cf<br>locale           en_US<br>role.id          Owner<br>role.name     Owner<br>timeZone      Israel<br>username     shriki@demisto.com<br>verified         true</p>
+<p>OpsGenie      User Info<br>Key              Value<br>createdAt      2017-10-08T05:27:28.535Z<br>fullName       Gilad Shriki<br>id                 6297fa63-7816-4cd6-93e4-404a9ab6a3cf<br>locale           en_US<br>role.id          Owner<br>role.name     Owner<br>timeZone      Israel<br>username     shriki@demisto.com<br>verified         true</p>
 </td>
 </tr>
 </tbody>
@@ -167,4 +167,4 @@ Use-cases:</h3>
 <li>Make sure API Key is enabled in the OpsGenie interface, and it is copies correctly</li>
 <li>Make sure API Key is created with a user that has access to the relevant on call schedules.</li>
 </ul>
-<div class="row top-padded"> </div>
+<div class="row top-padded"> </div>

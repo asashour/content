@@ -3,22 +3,22 @@
 <p>Closing the gap on traditional solutions, training, and talent with next-generation anti-phishing platform powered by AI &amp; Computer Vision.</p>
 </div>
 <div class="cl-preview-section">
-<h2 id="configure-phish.ai-on-demisto">Configure Phish.AI on Cortex XSOAR</h2>
+<h2 id="configure-phish.ai-on-demisto">Configure Phish.AI on Cortex XSOAR</h2>
 </div>
 <div class="cl-preview-section">
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
-<li>Search for Phish.AI.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Search for Phish.AI.</li>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
 <li>
-<strong>Private API Key (Optional)</strong> get it from My Profile on your Phish.AI Web URL</li>
+<strong>Private API Key (Optional)</strong> get it from My Profile on your Phish.AI Web URL</li>
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 </div>
 <div class="cl-preview-section">
@@ -70,7 +70,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output">Context Output</h5>
 </div>
@@ -149,7 +149,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example">Command Example</h5>
 </div>
@@ -189,14 +189,14 @@
 <tbody>
 <tr>
 <td style="width: 236px;">scan_id</td>
-<td style="width: 468px;">The scan ID of the URL to check the status of. You must replace the <em>url</em> argument with the <em>scan_id</em> argument in automations and playbooks. Backward compatibility is not supported.</td>
+<td style="width: 468px;">The scan ID of the URL to check the status of. You must replace the <em>url</em> argument with the <em>scan_id</em> argument in automations and playbooks. Backward compatibility is not supported.</td>
 <td style="width: 36px;">Required</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-1">Context Output</h5>
 </div>
@@ -230,7 +230,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="command-example-1">Command Example</h5>
 </div>
@@ -277,7 +277,7 @@
 </table>
 </div>
 </div>
-<p> </p>
+<p> </p>
 <div class="cl-preview-section">
 <h5 id="context-output-2">Context Output</h5>
 </div>

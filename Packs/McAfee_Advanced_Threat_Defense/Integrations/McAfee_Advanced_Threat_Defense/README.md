@@ -21,9 +21,9 @@
 <h2>Configure McAfee Advanced Threat Defense on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for McAfee Advanced Threat Defense.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -34,12 +34,12 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
-<h2> </h2>
+<h2> </h2>
 <h2>Commands</h2>
 <hr>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_53523308371535891435690">Upload a file: atd-file-upload</a></li>
 <li><a href="#h_302118921961535891441834">Retrieve taskIDs: atd-get-task-ids</a></li>
@@ -130,7 +130,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -193,7 +193,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!atd-file-upload submitType=1 analyzeAgain=1 filePriorityQ=run_now messageId="test the url of demisto" url="<a href="https://demisto.com/" rel="nofollow">https://demisto.com</a>"!atd-check-status jobId=[220,34]</code><br><code></code></p>
 <h5>Context Example</h5>
@@ -208,7 +208,7 @@
 }</pre>
 <h5>Human Readable Output</h5>
 <p><img src="../../doc_files/40610544-7cbb0438-627b-11e8-9842-77cec02258c9.png" width="657" height="336"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_302118921961535891441834">2. Retrieve taskIds</h3>
 <hr>
 <p>fetches the list of task id's associated with a job id</p>
@@ -231,7 +231,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -254,7 +254,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!atd-get-taskids jobId=${ATD.Task.jobId}M</code><br><code>!atd-get-taskids jobId=[220,34]</code></p>
 <h5>Context Example</h5>
@@ -274,7 +274,7 @@
 </pre>
 <h5>Human Readable Output</h5>
 <p><img src="../../doc_files/40295195-22d87fb2-5ce1-11e8-970a-6cf5056b56de.png" width="652" height="173"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_5983918091841535891447978">3. Download an analysis report</h3>
 <hr>
 <p>Downloads the analysis report for a specific task.</p>
@@ -324,7 +324,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -437,7 +437,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!atd-get-report taskId=391 type=json</code></p>
 <h5>Context Example</h5>
@@ -546,10 +546,10 @@
 </pre>
 <h5>Human Readable Output</h5>
 <p><img src="../../doc_files/40611388-ce82cef6-627e-11e8-97d5-c41379e1e6b4.png" width="658" height="293"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_7996401532701535891458065">4. Get a list of analyzer profiles</h3>
 <hr>
-<p>Displays a list of analyzer profiles. Only the analyzer profiles that the user has access to are displayed.</p>
+<p>Displays a list of analyzer profiles. Only the analyzer profiles that the user has access to are displayed.</p>
 <h5>Base Command</h5>
 <p><code>atd-list-analyzer-profiles</code></p>
 <h5>Input</h5>
@@ -596,7 +596,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!atd-list-analyzer-profiles</code><code></code></p>
 <h5>Context Example</h5>
@@ -612,7 +612,7 @@
 </pre>
 <h5>Human Readable Output</h5>
 <p><img src="../../doc_files/40305260-6b07b0f2-5d02-11e8-8c6a-1ade6c796ef4.png" width="707" height="258"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_4045512523551535891464726">5. Get a list of all users</h3>
 <hr>
 <p>Displays profile information for all McAfee Advanced Threat Defense users.</p>
@@ -635,7 +635,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -668,7 +668,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!atd-list-user</code><br><code>!atd-list-user userType="NSP"</code></p>
 <h5>Context Example</h5>
@@ -688,7 +688,7 @@
 </pre>
 <h5>Human Readable Output</h5>
 <p><img src="../../doc_files/40305663-1b4031a0-5d04-11e8-8860-dcb5ddfb2654.png" width="706" height="227"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_880142004391535891472428">6. Retrieve session details.</h3>
 <hr>
 <p>Returns details for the current session.</p>
@@ -696,7 +696,7 @@
 <p><code>atd-login</code></p>
 <h5>Input</h5>
 <p>There are no arguments for this command.</p>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -729,7 +729,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!atd-login</code></p>
 <h5>Context Example</h5>
@@ -739,7 +739,7 @@
 </pre>
 <h5>Human Readable Output</h5>
 <p><img src="../../doc_files/40306682-4b9ef512-5d08-11e8-900e-088899639569.png" width="709" height="222"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_8231456545221535891479906">7. Detonate a file (deprecated)</h3>
 <hr>
 <p>Deprecated, use the <strong>McAfee ATD Detonate File</strong> playbook.</p>
@@ -782,7 +782,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -910,7 +910,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!detonate-file upload=${File.EntryID} format=json timeout=240 threshold = 4</code></p>
 <h5>Context Example</h5>
@@ -946,7 +946,7 @@
 </pre>
 <h5>Human Readable Output</h5>
 <p><img src="../../doc_files/40612912-138722f8-6285-11e8-81d8-f912aefc07d7.png" width="712" height="544"></p>
-<p> </p>
+<p> </p>
 <h3 id="h_5978331416041535891488436">8. Detonate a URL (deprecated)</h3>
 <hr>
 <p>Deprecated, use the <strong>McAfee ATD Detonate URL</strong> playbook.</p>
@@ -984,7 +984,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -1112,7 +1112,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!atd!detonate-url url="<a href="https://mcafee.com/" rel="nofollow">https://mcafee.com</a>" format=jsonlist-user</code></p>
 <h5>Context Example</h5>
@@ -1246,7 +1246,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1294,7 +1294,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Examples</h5>
 <p><code>!atd-check-status taskId=${ATD.Task.taskId}</code><br><code>!atd-check-status jobId=[220,34]</code></p>
 <h5>Context Example</h5>

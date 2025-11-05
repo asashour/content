@@ -1109,9 +1109,9 @@ Searches records by report GUID.
 
 >|Description|Id|Procedure Name|Threat Category|Tracking ID|
 >|---|---|---|---|---|
->| <p> test_procedure_0</p> | 227528 | test_procedure_0 | Malware | 227528 |
->| <p> test_procedure_1</p> | 227529 | test_procedure_1 | Malware | 227529 |
->| <p>test_procedure_2 </p> | 227531 | test_procedure_2 | Malware | 227531 |
+>| <p> test_procedure_0</p> | 227528 | test_procedure_0 | Malware | 227528 |
+>| <p> test_procedure_1</p> | 227529 | test_procedure_1 | Malware | 227529 |
+>| <p>test_procedure_2 </p> | 227531 | test_procedure_2 | Malware | 227531 |
 >| <p>test_procedure_3</p> | 227532 | test_procedure_3 | Malware | 227532 |
 
 ### archer-print-cache

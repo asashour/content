@@ -1,11 +1,11 @@
 <!-- HTML_DOC -->
 <p>IronDefense gives users the ability to rate alerts, update alert statuses, add comments to alerts, and to report observed bad activity.</p>
-<p> </p>
+<p> </p>
 <h2>Configure IronDefense on XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for IronDefense.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -15,7 +15,7 @@
 <li><strong>Request Timeout (Sec)</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the new instance.</li>
+<li>Click <strong>Test</strong> to validate the new instance.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -67,10 +67,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There are no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h3 id="irondefense-comment-alert">2. Add a comment to an alert</h3>
 <hr>
 <p>Adds a comment to an IronDefense alert.</p>
@@ -103,10 +103,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There are no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h3 id="irondefense-set-alert-status">3. Set the status of an alert</h3>
 <hr>
 <p>Sets the status of an IronDefense alert.</p>
@@ -144,11 +144,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There are no context output for this command.</p>
-<p> </p>
-<h3 id="irondefense-report-observed-bad-activity">4. Submit an observed bad endpoint to create Threat Intelligence Rules (TIR)</h3>
+<p> </p>
+<h3 id="irondefense-report-observed-bad-activity">4. Submit an observed bad endpoint to create Threat Intelligence Rules (TIR)</h3>
 <hr>
 <p>Submits an observed bad endpoint to IronDefense to create Threat Intelligence Rules (TIR).</p>
 <h5>Base Command</h5>
@@ -195,10 +195,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There are no context output for this command.</p>
-<p> <span style="font-size: 1.5em;"> </span></p>
+<p> <span style="font-size: 1.5em;"> </span></p>
 
 ### irondefense-get-event
 

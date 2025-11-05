@@ -3,19 +3,19 @@
 <hr>
 <p>Use the SCADAfence integration to manage alerts and assets.</p>
 <p>This integration was integrated and tested with SCADAfence CNM v.</p>
-<h2> </h2>
+<h2> </h2>
 <h2>Use cases</h2>
 <hr>
 <ol>
 <li>Fetch alerts from SCADAfence</li>
 </ol>
-<h2> </h2>
+<h2> </h2>
 <h2>Configure the SCADAfence CNM Integration on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for SCADAfence CNM.</li>
-<li>Click _<strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click _<strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -28,9 +28,9 @@
 <li><strong>Required severity levels for alerts separated by comma, from [Information,Warning,Threat,Severe,Critical]. For ex.: Warning, Threat</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
-<h2> </h2>
+<h2> </h2>
 <h2>Fetched Incidents Data</h2>
 <hr>
 <pre>[
@@ -45,7 +45,7 @@
     }
 ]
 </pre>
-<h2> </h2>
+<h2> </h2>
 <h2>Commands</h2>
 <hr>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook.<br>After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -85,7 +85,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <pre><code>[
     {
@@ -135,7 +135,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!scadafence-getAlerts severity=Critical</code></pre>
 <h5>Human Readable Output</h5>
@@ -164,7 +164,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_598010968831536054057134">2. Get asset data</h3>
 <hr>
 <p>Fetches asset data from SCADAfence CNM.</p>
@@ -197,7 +197,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="2" cellpadding="6">
 <thead>
@@ -215,7 +215,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!scadafence-getAsset ip=10.10.10.10</code></p>
 <h5>Context Example</h5>
@@ -253,7 +253,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>scadafence-getAsset ip=10.10.10.10</code></pre>
 <h5>Human Readable Output</h5>
@@ -294,7 +294,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_2254461141531536054062511">3. Set the status of an alert</h3>
 <hr>
 <p>Sets the status of a specified alert.</p>
@@ -322,7 +322,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <h3>Setting status for alert 5bcf0e1a106e0c000f5448b6 to 'Resolved':</h3>
 <table style="width: 70px;" border="2">
@@ -337,7 +337,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!scadafence-setAlertStatus alertId=5b600cecfeb8001f1cc5d2ea alertStatus=InProgress</code></pre>
 <h5>Human Readable Output</h5>
@@ -354,7 +354,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h3 id="h_3245436082181536054068568">4. Get asset connection data</h3>
 <hr>
 <p>Fetches asset connections data according to one or more parameters.</p>
@@ -387,7 +387,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <pre><code>[
     {
@@ -468,7 +468,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!scadafence-getAssetConnections ipAddress=3.3.3.3</code></pre>
 <h5>Context Example</h5>
@@ -529,10 +529,10 @@
 <tr>
 <td>TCP</td>
 <td>1.1.1.1</td>
-<td> </td>
+<td> </td>
 <td>08:00:06:01:00:02</td>
 <td>9691680</td>
-<td> </td>
+<td> </td>
 <td>DEST</td>
 </tr>
 <tr>
@@ -541,30 +541,30 @@
 <td>t20102173</td>
 <td>00:80:80:8E:8F:F0</td>
 <td>101410609</td>
-<td> </td>
+<td> </td>
 <td>DEST</td>
 </tr>
 <tr>
 <td>UDP</td>
 <td>3.3.3.3</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>24768</td>
-<td> </td>
+<td> </td>
 <td>SRC</td>
 </tr>
 <tr>
 <td>UDP</td>
 <td>4.4.4.4</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>816</td>
 <td>5355</td>
 <td>SRC</td>
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_4323121422861536054073929">5. Get asset network activity data</h3>
 <hr>
 <p>Fetches asset network activity data according to one or more parameters.</p>
@@ -597,8 +597,8 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
-<h5> </h5>
+<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <pre><code>{
     "TCP": {
@@ -642,7 +642,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!scadafence-getAssetTraffic ipAddress=3.3.3.3</code></pre>
 <h5>Context Example</h5>
@@ -677,7 +677,7 @@
 </tr>
 </tbody>
 </table>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_181184278621541923404372">6. Create an alert</h3>
 <hr>
 <p>Creates an alert in SCADAfence CNM.</p>
@@ -720,7 +720,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -743,7 +743,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!scadafence-createAlert alertIsActive=True description=test_alert ipAddress=10.0.0.6 severity=Information remediationText="test alert"</pre>
 <h5>Context Example</h5>
@@ -762,7 +762,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Human Readable Output</h5>
 <h3>Create alert:</h3>
 <table border="2">
@@ -779,7 +779,7 @@
 </tr>
 </tbody>
 </table>
-<h2> </h2>
+<h2> </h2>
 <h3 id="h_5094126331561541923409511">7. Get all connections</h3>
 <hr>
 <p>Fetches all connections from SCADAfence CNM.</p>
@@ -849,7 +849,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!scadafence-getAllConnections</pre>
 <h5>Context Example</h5>
@@ -891,7 +891,7 @@
     "traffic": 23936
   }
 ]</pre>
-<p> </p>
+<p> </p>
 <h5>Human Readable Output</h5>
 <table border="2">
 <thead>
@@ -912,8 +912,8 @@
 <tr>
 <td>50153</td>
 <td>TCP</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>1.1.1.1</td>
 <td>234840</td>
 <td>F4:54:33:A9:13:23</td>
@@ -924,8 +924,8 @@
 <tr>
 <td>50154</td>
 <td>TCP</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>1.1.1.1</td>
 <td>151722</td>
 <td>F4:54:33:A9:0E:60</td>
@@ -936,8 +936,8 @@
 <tr>
 <td>50108</td>
 <td>TCP</td>
-<td> </td>
-<td> </td>
+<td> </td>
+<td> </td>
 <td>1.1.1.1</td>
 <td>23936</td>
 <td>F4:54:33:A8:33:93</td>

@@ -1,6 +1,6 @@
 <!-- HTML_DOC -->
 <p>Deprecated. Use the CrowdStrike Falcon Intelligence v2 integration instead.</p>
-<p>This integration was integrated and tested with CrowdStrike Falcon Intel v2.</p>
+<p>This integration was integrated and tested with CrowdStrike Falcon Intel v2.</p>
 <h2>Use Cases</h2>
 <ul>
 <li>Search files, URLs, domains, and IP addresses, for malware.</li>
@@ -8,9 +8,9 @@
 </ul>
 <h2>Configure CrowdStrike Falcon Intelligence v2 on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Falcon Intel v2.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: A textual name for the integration instance.</li>
@@ -19,13 +19,13 @@
 <li><strong>API ID</strong></li>
 <li><strong>API Key</strong></li>
 <li>
-<strong>Threshold</strong>: Minimum malicious confidence from Falcon Intel to consider the indicator malicious (low, medium, or high). Default is high.</li>
+<strong>Threshold</strong>: Minimum malicious confidence from Falcon Intel to consider the indicator malicious (low, medium, or high). Default is high.</li>
 <li><strong>Use system proxy settings</strong></li>
 <li><strong>Allow self-signed SSL certificates</strong></li>
 <li><strong>Indicator API V2</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and token.</li>
+<li>Click <strong>Test</strong> to validate the URLs and token.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -52,12 +52,12 @@
 <td><strong>Description</strong></td>
 </tr>
 <tr>
-<td>file </td>
+<td>file </td>
 <td>MD5, SHA-1, or SHA-256 hash of the file to check</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -103,7 +103,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!file file=369c8fc6532ba547d7ef5985bb5e880a using-brand="FalconIntel V2"</code></p>
 <h5>Raw Output</h5>
@@ -153,7 +153,7 @@ Vendor:CrowdStrike
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -191,7 +191,7 @@ Vendor:CrowdStrike
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!url url="http://8.8.8.8/google.doc" using="FalconIntel V2_instance_1"</code></p>
 <h5>Raw Output</h5>
@@ -223,7 +223,7 @@ Data:http://8.8.8.8/google.doc
 Malicious:{} 2 items
 Description:High confidence
 Vendor:CrowdStrike
- </pre>
+ </pre>
 <hr>
 <h3 id="h_5808759781361531206490489">3. Check Domain for malware</h3>
 <p>Returns malware report for specified domain.</p>
@@ -237,12 +237,12 @@ Vendor:CrowdStrike
 <td><strong>Description</strong></td>
 </tr>
 <tr>
-<td>domain </td>
+<td>domain </td>
 <td>Domain to check</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -280,7 +280,7 @@ Vendor:CrowdStrike
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!domain domain="dns02.hpupdat.net" using="FalconIntel V2_instance_1"</code></p>
 <h5>Raw Output</h5>
@@ -299,7 +299,7 @@ Domain
 },
 "Name": "dns02.hpupdat.net"
 }
- </pre>
+ </pre>
 <h5>Context Example</h5>
 <pre>
 DBotScore:[] 4 items 3:{} 4 items
@@ -326,12 +326,12 @@ Name:dns02.hpupdat.net
 <td><strong>Description</strong></td>
 </tr>
 <tr>
-<td>ip </td>
+<td>ip </td>
 <td>IP address to check</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -369,7 +369,7 @@ Name:dns02.hpupdat.net
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>ip ip="4.4.4.4" using="FalconIntel V2_instance_1"</code></p>
 <h5>Raw Output</h5>
@@ -379,13 +379,13 @@ Name:dns02.hpupdat.net
    "Score": 1,
    "Type": "ip",
    "Vendor": "CrowdStrike"
-} </pre>
+} </pre>
 <h5>Context Example</h5>
 <pre>DBotScore:{} 4 items
 Indicator:4.4.4.4
 Score:1
 Type:ip
-Vendor:CrowdStrike </pre>
+Vendor:CrowdStrike </pre>
 <hr>
 <h3 id="h_3748526322631531206511556">5. Search for actors</h3>
 <p>Searches for actors.</p>
@@ -478,7 +478,7 @@ Vendor:CrowdStrike </pre>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -571,7 +571,7 @@ Vendor:CrowdStrike </pre>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 750px;" border="6" cellpadding="2">
 <tbody>
@@ -717,11 +717,11 @@ Vendor:CrowdStrike </pre>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!cs-indicators filter=match parameter=indicator value="panda"</code></p>
 <h5>Raw Output</h5>
-<pre> DBotScore
+<pre> DBotScore
 [  
    {  
       "Indicator":"nadazpanda.publicvm.com",
@@ -1074,7 +1074,7 @@ KillChains:[] 1 item
 0:Delivery
 Malicious:{} 2 items
 Description:High confidence
-Vendor:CrowdStrike </pre>
+Vendor:CrowdStrike </pre>
 <hr>
 <h3 id="h_3309100193861531206534035">7. Search summary and ID of Intelligence Reports</h3>
 <p>Searches for summary and ID of Intelligence Reports.</p>
@@ -1176,9 +1176,9 @@ Vendor:CrowdStrike </pre>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
-<p>There is no context output. </p>
+<p>There is no context output. </p>
 <h5>Command Example</h5>
 <p><code>!cs-reports actor=panda limit=10</code></p>
 <h5>Raw Output</h5>
@@ -1203,7 +1203,7 @@ Vendor:CrowdStrike </pre>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>

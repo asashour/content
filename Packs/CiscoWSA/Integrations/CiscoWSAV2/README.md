@@ -903,9 +903,9 @@ Update the Protocols and User Agents policy for access policy.
 | --- | --- | --- |
 | policy_name | Policy name to update. | Required |
 | settings_status | Settings status for the Protocols and User Agents. Possible values are: custom, use_global, disable. Default is custom. | Optional |
-| block_custom_user_agents | Comma-separated list of custom user agents to block, in regular expression format.<br/>Pattern examples:<br/>All Firefox versions: "Mozilla/.*Gecko/.* Firefox/" <br/>Firefox versions 1.5.x: "Mozilla/.*Gecko/.* Firefox/1\.5" <br/>All Internet Explorer versions: "Mozilla/.*compatible; MSIE"<br/>Internet Explorer version 5.5: "Mozilla/.*compatible; MSIE 5\.5"<br/>Specific user agent: Mozilla/4.0 (compatible; MSIE 5.5;): "Mozilla/4.0 \(compatible; MSIE 5.5;\)"<br/>Relevant while settings_status is custom. | Optional |
-| allow_connect_ports | Comma-separated list of HTTP connect ports.<br/>HTTP CONNECT enables applications to tunnel outbound traffic over HTTP,<br/>unless the protocol is blocked above.<br/>Traffic tunneled through HTTP CONNECT will not be scanned,<br/>except for SSL ports (specified on Security Services &gt; HTTPS Proxy)<br/>e.g. 1-65535,20,21.<br/>Relevant while settings_status is custom. | Optional |
-| block_protocols | Block network protocols. Relevant while settings_status is custom. Possible values are: ftp, http. | Optional |
+| block_custom_user_agents | Comma-separated list of custom user agents to block, in regular expression format.<br/>Pattern examples:<br/>All Firefox versions: "Mozilla/.*Gecko/.* Firefox/" <br/>Firefox versions 1.5.x: "Mozilla/.*Gecko/.* Firefox/1\.5" <br/>All Internet Explorer versions: "Mozilla/.*compatible; MSIE"<br/>Internet Explorer version 5.5: "Mozilla/.*compatible; MSIE 5\.5"<br/>Specific user agent: Mozilla/4.0 (compatible; MSIE 5.5;): "Mozilla/4.0 \(compatible; MSIE 5.5;\)"<br/>Relevant while settings_status is custom. | Optional |
+| allow_connect_ports | Comma-separated list of HTTP connect ports.<br/>HTTP CONNECT enables applications to tunnel outbound traffic over HTTP,<br/>unless the protocol is blocked above.<br/>Traffic tunneled through HTTP CONNECT will not be scanned,<br/>except for SSL ports (specified on Security Services &gt; HTTPS Proxy)<br/>e.g. 1-65535,20,21.<br/>Relevant while settings_status is custom. | Optional |
+| block_protocols | Block network protocols. Relevant while settings_status is custom. Possible values are: ftp, http. | Optional |
 
 #### Context Output
 
@@ -1041,7 +1041,7 @@ Update the anti-malware policy for access policy.
 | file_reputation_filtering_status | File Reputation Filters will identify transactions containing known malicious or high-risk files.<br/>Files that are unknown may be forwarded to the cloud for file analysis. Possible values are: enable, disable. | Optional |
 | file_reputation_action | File Reputation action. Possible values are: monitor, block. | Optional |
 | anti_malware_scanning_status | Anti-Malware scanning status. Possible values are: enable, disable. | Optional |
-| suspect_user_agent_scanning | Suspect user agent scanning action.<br/>Required while anti_malware_scanning_status is enabled.<br/>Not relevant while anti_malware_scanning_status is disabled. Possible values are: block, scan, none. | Optional |
+| suspect_user_agent_scanning | Suspect user agent scanning action.<br/>Required while anti_malware_scanning_status is enabled.<br/>Not relevant while anti_malware_scanning_status is disabled. Possible values are: block, scan, none. | Optional |
 | block_malware_categories | Comma-separated list of malware categories to block. Required while anti_malware_scanning_status is enabled. Not relevant while anti_malware_scanning_status is disabled. Possible values are: Adware, Browser Helper Object, Commercial System Monitor, Dialer, Generic Spyware, Hijacker, Other Malware, Phishing URL, PUA, System Monitor, Trojan Downloader, Trojan Horse, Trojan Phisher, Virus, Worm. | Optional |
 | block_other_categories | Comma-separated list of other categories to block. Required while anti_malware_scanning_status is enabled. Not relevant while anti_malware_scanning_status is disabled. Possible values are: Encrypted File, Outbreak Heuristics, Unscannable. | Optional |
 
@@ -1070,7 +1070,7 @@ Delete access policy.
 
 | **Argument Name** | **Description** | **Required** |
 | --- | --- | --- |
-| policy_names | Comma-separated list of policy names to delete. | Required |
+| policy_names | Comma-separated list of policy names to delete. | Required |
 
 #### Context Output
 
@@ -1098,7 +1098,7 @@ Domain maps are DNS mappings of domain to IP addresses.
 
 | **Argument Name** | **Description** | **Required** |
 | --- | --- | --- |
-| domain_names | Comma-separated list of domain names to retrieve. | Optional |
+| domain_names | Comma-separated list of domain names to retrieve. | Optional |
 | ip_addresses | Comma-separated list of IP addresses to search for.<br/>This argument will retrieve the domain map record if one of the IP addresses specified is mapped to the domain. . | Optional |
 | page | The page number of the results to retrieve.<br/>Minimum value is 1. | Optional |
 | page_size | The number of results per page. The maximum value is 100. | Optional |

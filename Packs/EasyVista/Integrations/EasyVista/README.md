@@ -11,25 +11,25 @@
 <hr>
 <h2>Configure EasyVista on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for EasyVista.</li>
-<li>Click <strong>Add instance</strong><span class="wysiwyg-color-black"> to create and configure a new integration instance.</span>
+<li>Click <strong>Add instance</strong><span class="wysiwyg-color-black"> to create and configure a new integration instance.</span>
 <ul>
 <li>
-<strong>Name:</strong> a textual name for the integration instance</li>
+<strong>Name:</strong> a textual name for the integration instance</li>
 <li>
-<strong>Server URL</strong> (example: https://your_company.easyvista.com)</li>
+<strong>Server URL</strong> (example: https://your_company.easyvista.com)</li>
 <li><strong>Username</strong></li>
 <li><strong>Do not validate server certificate (not secure)</strong></li>
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <hr>
 <h2>Commands</h2>
 <ul>
-<li><a href="#h_78777276751528718297700">Search: easy-vista-search</a></li>
+<li><a href="#h_78777276751528718297700">Search: easy-vista-search</a></li>
 </ul>
 <hr>
 <h3 id="h_78777276751528718297700">Search: easy-vista-search</h3>
@@ -70,8 +70,8 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
-<h5> Context Output</h5>
+<p> </p>
+<h5> Context Output</h5>
 <table style="height: 84px; width: 779px;" border="6" cellpadding="2">
 <tbody>
 <tr>
@@ -196,9 +196,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
-<p> <code>!easy-vista-search asset=requestor attribute=last_name value="Morley, Gaby"</code></p>
+<p> <code>!easy-vista-search asset=requestor attribute=last_name value="Morley, Gaby"</code></p>
 <p>or</p>
 <p><code>!easy-vista-search request=requestor.last_name:"Morley, Gaby"</code></p>
 <h5>Raw Output</h5>

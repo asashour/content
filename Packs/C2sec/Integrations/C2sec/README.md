@@ -4,25 +4,25 @@
 <a id="C2sec_irisk_Playbook_2"></a>C2sec irisk Playbooks</h2>
 <ul>
 <li>
-<strong>C2SEC-Domain Scan</strong><span> </span>- scans domains and waits for the full response from the C2sec irisk service.</li>
+<strong>C2SEC-Domain Scan</strong><span> </span>- scans domains and waits for the full response from the C2sec irisk service.</li>
 </ul>
 <h2>
 <a id="Configure_C2sec_irisk_on_Demisto_6"></a>Configure C2sec irisk on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li>Search for C2sec irisk.</li>
-<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li>Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li><strong>API URL (e.g.<span> </span><a href="https://api.c2sec.com/api">https://api.c2sec.com/api</a>)</strong></li>
+<li><strong>API URL (e.g.<span> </span><a href="https://api.c2sec.com/api">https://api.c2sec.com/api</a>)</strong></li>
 <li><strong>API Key</strong></li>
 <li><strong>Default domain name</strong></li>
 <li><strong>Trust any certificate (not secure)</strong></li>
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li>Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2>
 <a id="Commands_20"></a>Commands</h2>
@@ -64,7 +64,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_41"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -88,7 +88,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_49"></a>Command Example</h5>
 <pre>!irisk-add-domain newscan=false domain=demisto.com</pre>
@@ -120,7 +120,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_69"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -159,7 +159,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_80"></a>Command Example</h5>
 <pre>!irisk-get-scan-status id=1247</pre>
@@ -191,7 +191,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_100"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -220,7 +220,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_109"></a>Command Example</h5>
 <pre>!irisk-rescan-domain domain=demisto.com</pre>
@@ -257,7 +257,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_130"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -311,7 +311,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_144"></a>Command Example</h5>
 <pre>!irisk-get-domain-issues domain=google.com</pre>
@@ -348,7 +348,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Context_Output_164"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -452,7 +452,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>
 <a id="Command_Example_188"></a>Command Example</h5>
 <pre>!irisk-get-scan-results component=application domain=demisto.com</pre>

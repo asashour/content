@@ -5,14 +5,14 @@
 <p class="has-line-data" data-line-start="4" data-line-end="5">This section includes information required for configuring an integration instance.</p>
 <h3 class="code-line" data-line-start="6" data-line-end="7">
 <a id="Prerequisites__Connect_to_McAfee_Threat_Intelligence_Exchange_TIE_using_the_DXL_TIE_Client_6"></a>Prerequisites - Connect to McAfee Threat Intelligence Exchange (TIE) using the DXL TIE Client</h3>
-<p class="has-line-data" data-line-start="7" data-line-end="8">To connect the McAfee TIE using the DXL TIE client, you need to create certificates and configure DXL. For more information, see the<span> </span><a href="https://opendxl.github.io/opendxl-client-python/pydoc/index.html">OpenDXL documentation</a>. After you complete this configuration, you will have the following files:</p>
+<p class="has-line-data" data-line-start="7" data-line-end="8">To connect the McAfee TIE using the DXL TIE client, you need to create certificates and configure DXL. For more information, see the<span> </span><a href="https://opendxl.github.io/opendxl-client-python/pydoc/index.html">OpenDXL documentation</a>. After you complete this configuration, you will have the following files:</p>
 <ul>
-<li class="has-line-data" data-line-start="8" data-line-end="9">Broker CA certificates (<code>brokercerts.crt</code><span> </span>file)</li>
-<li class="has-line-data" data-line-start="9" data-line-end="10">Client certificate (<code>client.crt</code><span> </span>file)</li>
-<li class="has-line-data" data-line-start="10" data-line-end="11">Client private key (<code>client.key</code><span> </span>file)</li>
+<li class="has-line-data" data-line-start="8" data-line-end="9">Broker CA certificates (<code>brokercerts.crt</code><span> </span>file)</li>
+<li class="has-line-data" data-line-start="9" data-line-end="10">Client certificate (<code>client.crt</code><span> </span>file)</li>
+<li class="has-line-data" data-line-start="10" data-line-end="11">Client private key (<code>client.key</code><span> </span>file)</li>
 <li class="has-line-data" data-line-start="11" data-line-end="13">Broker list properties file (‘brokerlist.properties’ file)</li>
 </ul>
-<p class="has-line-data" data-line-start="13" data-line-end="14">To use the<span> </span><strong>tie-set-file-reputation</strong><span> </span>command, you need to authorize the client (Cortex XSOAR) to run the command. Follow the instructions in the<span> </span><a href="https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html">OpenDXL documentation</a>. In step #4, instead of selecting<span> </span><strong>Active Response Server API</strong>, select<span> </span><strong>TIE Server Set Enterprise Reputation</strong>.</p>
+<p class="has-line-data" data-line-start="13" data-line-end="14">To use the<span> </span><strong>tie-set-file-reputation</strong><span> </span>command, you need to authorize the client (Cortex XSOAR) to run the command. Follow the instructions in the<span> </span><a href="https://opendxl.github.io/opendxl-client-python/pydoc/marsendauth.html">OpenDXL documentation</a>. In step #4, instead of selecting<span> </span><strong>Active Response Server API</strong>, select<span> </span><strong>TIE Server Set Enterprise Reputation</strong>.</p>
 <h3 class="code-line" data-line-start="15" data-line-end="16">
 <a id="Dependencies_Python_packages_15"></a>Dependencies (Python packages)</h3>
 <p class="has-line-data" data-line-start="16" data-line-end="17">You don’t need to install the packages, they are included in the Docker image.</p>
@@ -23,19 +23,19 @@
 <h2 class="code-line" data-line-start="20" data-line-end="21">
 <a id="Configure_McAfee_Threat_Intelligence_Exchange_on_Demisto_20"></a>Configure McAfee Threat Intelligence Exchange on Cortex XSOAR</h2>
 <ol>
-<li class="has-line-data" data-line-start="21" data-line-end="22">Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
+<li class="has-line-data" data-line-start="21" data-line-end="22">Navigate to<span> </span><strong>Settings</strong><span> </span>&gt;<span> </span><strong>Integrations</strong><span> </span>&gt;<span> </span><strong>Servers &amp; Services</strong>.</li>
 <li class="has-line-data" data-line-start="22" data-line-end="23">Search for McAfee Threat Intelligence Exchange.</li>
-<li class="has-line-data" data-line-start="23" data-line-end="29">Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
+<li class="has-line-data" data-line-start="23" data-line-end="29">Click<span> </span><strong>Add instance</strong><span> </span>to create and configure a new integration instance.
 <ul>
 <li class="has-line-data" data-line-start="24" data-line-end="25">
 <strong>Name</strong>: a textual name for the integration instance.</li>
-<li class="has-line-data" data-line-start="25" data-line-end="26"><strong>Broker CA certificates content (see<span> </span><code>brokercerts.crt</code><span> </span>in Detailed Instructions)</strong></li>
-<li class="has-line-data" data-line-start="26" data-line-end="27"><strong>Client certificates content (see<span> </span><code>client.crt</code><span> </span>in Detailed Instructions)</strong></li>
+<li class="has-line-data" data-line-start="25" data-line-end="26"><strong>Broker CA certificates content (see<span> </span><code>brokercerts.crt</code><span> </span>in Detailed Instructions)</strong></li>
+<li class="has-line-data" data-line-start="26" data-line-end="27"><strong>Client certificates content (see<span> </span><code>client.crt</code><span> </span>in Detailed Instructions)</strong></li>
 <li class="has-line-data" data-line-start="27" data-line-end="28"><strong>Client private key path (e.g., /usr/config/client.key)</strong></li>
-<li class="has-line-data" data-line-start="28" data-line-end="29"><strong>A CSV list of broker URLs in the format: [ssl://]&lt;hostname&gt;[:port]) Get the hostname and port from the<span> </span><code>brokerlist.properties</code><span> </span>file (in instructions). The broker should be reachable from Cortex XSOAR server.</strong></li>
+<li class="has-line-data" data-line-start="28" data-line-end="29"><strong>A CSV list of broker URLs in the format: [ssl://]&lt;hostname&gt;[:port]) Get the hostname and port from the<span> </span><code>brokerlist.properties</code><span> </span>file (in instructions). The broker should be reachable from Cortex XSOAR server.</strong></li>
 </ul>
 </li>
-<li class="has-line-data" data-line-start="29" data-line-end="31">Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
+<li class="has-line-data" data-line-start="29" data-line-end="31">Click<span> </span><strong>Test</strong><span> </span>to validate the URLs, token, and connection.</li>
 </ol>
 <h2 class="code-line" data-line-start="31" data-line-end="32">
 <a id="Commands_31"></a>Commands</h2>
@@ -70,7 +70,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="49" data-line-end="50">
 <a id="Context_Output_49"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -129,7 +129,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="63" data-line-end="64">
 <a id="Command_Example_63"></a>Command Example</h5>
 <pre>!file file=3d720dc2b8b0ff23f616aa850447e702eb89047e</pre>
@@ -176,7 +176,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="86" data-line-end="87">
 <a id="Context_Output_86"></a>Context Output</h5>
 <p class="has-line-data" data-line-start="88" data-line-end="89">There is no context output for this command.</p>
@@ -212,7 +212,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="112" data-line-end="113">
 <a id="Context_Output_112"></a>Context Output</h5>
 <table class="table table-striped table-bordered" style="width: 749px;">
@@ -251,7 +251,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5 class="code-line" data-line-start="123" data-line-end="124">
 <a id="Command_Example_123"></a>Command Example</h5>
 <pre>!tie-file-references file=3d720dc2b8b0ff23f616aa850447e702eb89047e

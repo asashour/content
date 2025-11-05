@@ -1,9 +1,9 @@
 <!-- HTML_DOC -->
 <h2>Configure Google Resource Manager on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Google Resource Manager.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -16,7 +16,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook.<br>After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -57,7 +57,7 @@
 </tr>
 <tr>
 <td style="width: 178px;">label_keys</td>
-<td style="width: 491px;">The label keys associated with this Project. Label keys must be between 1 and 63 characters long and conform to the following regular expression: <code>[a-z]([-a-z0-9]*[a-z0-9])?</code>. You can associate a maximum of 256 labels with a given resource.</td>
+<td style="width: 491px;">The label keys associated with this Project. Label keys must be between 1 and 63 characters long and conform to the following regular expression: <code>[a-z]([-a-z0-9]*[a-z0-9])?</code>. You can associate a maximum of 256 labels with a given resource.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -77,7 +77,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -130,7 +130,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>grm-create-project project_id=faramir-111 parent_id=690006273490 parent_type=organization name="Faramir"</code></p>
 <h5>Context Example</h5>
@@ -170,12 +170,12 @@
 <td>110336878499</td>
 <td>faramir-111</td>
 <td>ACTIVE</td>
-<td> </td>
+<td> </td>
 <td>2019-01-15T12:30:21.267Z</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_142730261761548576992423">2. Getting information for a project</h3>
 <hr>
 <p>Retrieves the Project by the specified project_id, e.g., my-project-123.</p>
@@ -198,7 +198,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -251,7 +251,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>grm-get-project project_id=faramir-111</code></p>
 <h5>Context Example</h5>
@@ -291,12 +291,12 @@
 <td>110336878499</td>
 <td>faramir-111</td>
 <td>ACTIVE</td>
-<td> </td>
+<td> </td>
 <td>2019-01-15T12:30:21.267Z</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_7622305761481548576997112">3. Get a list of all projects</h3>
 <hr>
 <p>Lists projects that are visible to the user and satisfies the specified filter. Projects are returned in an unspecified order.</p>
@@ -336,11 +336,11 @@
 <code>labels.color:red</code>: The project's label color has the value red.</li>
 </ul>
 </td>
-<td style="width: 71px;">Optional </td>
+<td style="width: 71px;">Optional </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -393,7 +393,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>grm-list-projects filter="id:faramir*"</code></p>
 <h5>Context Example</h5>
@@ -447,7 +447,7 @@
 <td>877118493152</td>
 <td>faramir-222</td>
 <td>ACTIVE</td>
-<td> </td>
+<td> </td>
 <td>2019-01-20T07:42:58.155Z</td>
 </tr>
 <tr>
@@ -456,12 +456,12 @@
 <td>110336878499</td>
 <td>faramir-111</td>
 <td>ACTIVE</td>
-<td> </td>
+<td> </td>
 <td>2019-01-15T12:30:21.267Z</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_3587048592191548577003536">4. Update a project</h3>
 <hr>
 <p>Updates the attributes of the Project identified by the specified project_id. Currently the only fields that can be updated are the project name and labels.</p>
@@ -489,7 +489,7 @@
 </tr>
 <tr>
 <td style="width: 145px;">parent_id</td>
-<td style="width: 524px;">The ID of the parent resource. Organizations' Name output is in the format <code>organizations/12345</code> where the numbers after the forward slash are the ID of the organization. To find Organization IDs available to assign as a parent resource try running the grm-search-organization command.</td>
+<td style="width: 524px;">The ID of the parent resource. Organizations' Name output is in the format <code>organizations/12345</code> where the numbers after the forward slash are the ID of the organization. To find Organization IDs available to assign as a parent resource try running the grm-search-organization command.</td>
 <td style="width: 71px;">Required</td>
 </tr>
 <tr>
@@ -499,7 +499,7 @@
 </tr>
 <tr>
 <td style="width: 145px;">label_keys</td>
-<td style="width: 524px;">The label keys to associate with this Project. Label keys must be between 1 and 63 characters long and conform to the following regular expression: <code>[a-z]([-a-z0-9]*[a-z0-9])?</code> You can associate a maximum of 256 labels with a given resource.</td>
+<td style="width: 524px;">The label keys to associate with this Project. Label keys must be between 1 and 63 characters long and conform to the following regular expression: <code>[a-z]([-a-z0-9]*[a-z0-9])?</code> You can associate a maximum of 256 labels with a given resource.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -509,7 +509,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -562,7 +562,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>grm-update-project project_id=faramir-111 parent_id=690006273490 parent_type=organization name="Faramir-Updated"</code></p>
 <h5>Context Example</h5>
@@ -602,12 +602,12 @@
 <td>110336878499</td>
 <td>faramir-111</td>
 <td>ACTIVE</td>
-<td> </td>
+<td> </td>
 <td>2019-01-15T12:30:21.267Z</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_8592298922891548577010544">5. Search organization resources</h3>
 <hr>
 <p>Searches Organization resources that are visible to the user and satisfies the specified filter. Organizations are returned in an unspecified order. New Organizations do not necessarily appear at the end of the results.</p>
@@ -640,7 +640,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;">
 <thead>
@@ -673,7 +673,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>grm-search-organizations</code></p>
 <h5>Context Example</h5>
@@ -710,7 +710,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_6871832833581548577016880">6. Get information for an organization</h3>
 <hr>
 <p>Returns an Organization resource identified by the specified resource name.</p>
@@ -733,7 +733,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -766,7 +766,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>grm-get-organization name=organizations/690006273490</code></p>
 <h5>Context Example</h5>
@@ -801,7 +801,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_2968228454261548577021815">7. Delete an organization</h3>
 <hr>
 <p>Marks the Project identified by the specified project_id to be deleted, e.g., my-project-123.</p>
@@ -824,7 +824,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -877,7 +877,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>grm-delete-project project_id=faramir-111</code></p>
 <h5>Context Example</h5>
@@ -917,12 +917,12 @@
 <td>110336878499</td>
 <td>faramir-111</td>
 <td>DELETE_REQUESTED</td>
-<td> </td>
+<td> </td>
 <td>2019-01-15T12:30:21.267Z</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_8986470554931548577028217">8. Restore a project</h3>
 <hr>
 <p>Restores the Project identified by the specified project_id, e.g., my-project-123.</p>
@@ -945,7 +945,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -998,7 +998,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>grm-undelete-project project_id=faramir-111</code></p>
 <h5>Context Example</h5>
@@ -1038,7 +1038,7 @@
 <td>110336878499</td>
 <td>faramir-111</td>
 <td>ACTIVE</td>
-<td> </td>
+<td> </td>
 <td>2019-01-15T12:30:21.267Z</td>
 </tr>
 </tbody>

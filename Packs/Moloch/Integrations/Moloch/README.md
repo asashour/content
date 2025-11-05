@@ -3,13 +3,13 @@
 <hr>
 <p>Use the Moloch integration to store and index network traffic in standard PCAP format.</p>
 <p>This integration was integrated and tested with Moloch v1.5.1.</p>
-<p> </p>
+<p> </p>
 <h2>Configure Moloch on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Moloch.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -18,9 +18,9 @@
 <li><strong>Trust any certificate (not secure)</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
-<p> </p>
+<p> </p>
 <h2>Commands</h2>
 <hr>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook.<br>After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -35,7 +35,7 @@
 <li><a href="#h_7273295005831534849837430">Retrieve Spiview data in JSON: moloch_spiview_json</a></li>
 <li><a href="#h_5058951916611534849845170">Retrieve unique data for a field in JSON: moloch_unique_json</a></li>
 </ol>
-<p> </p>
+<p> </p>
 <h3 id="h_69960582341534849781507">1. Retrieve connections data in JSON</h3>
 <hr>
 <p>Retrieve the connections data in JSON format.</p>
@@ -93,12 +93,12 @@
 </tr>
 <tr>
 <td style="width: 152px;">startTime</td>
-<td style="width: 485px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 485px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 152px;">stopTime</td>
-<td style="width: 485px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 485px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -113,7 +113,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -191,7 +191,7 @@
     "recordsFiltered": 145724
 }
 </pre>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_904296321891534849786929">2. Retrieve connections data in CSV: moloch_connections_csv</h3>
 <hr>
 <p>Retrieve the connections data in CSV format.</p>
@@ -249,12 +249,12 @@
 </tr>
 <tr>
 <td style="width: 131px;">startTime</td>
-<td style="width: 506px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 506px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 131px;">stopTime</td>
-<td style="width: 506px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 506px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -269,7 +269,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -277,7 +277,7 @@
 </code></p>
 <h5>Human Readable Output</h5>
 <p><a href="https://user-images.githubusercontent.com/37589583/44390423-e6dea200-a535-11e8-9c05-2758da9b568b.png" target="_blank" rel="noopener noreferrer"><img src="https://user-images.githubusercontent.com/37589583/44390423-e6dea200-a535-11e8-9c05-2758da9b568b.png" alt="screen shot 2018-08-21 at 11 32 06" width="749" height="77"></a></p>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_5776399291731534849792667">3. Return a list of files</h3>
 <hr>
 <p>Return a list of files in the Moloch database.</p>
@@ -315,7 +315,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -347,7 +347,7 @@
     "recordsTotal": 434
 }
 </pre>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_2349818532561534849799003">4. Retrieve session data in JSON</h3>
 <hr>
 <p>Retrieve the session data in JSON format.</p>
@@ -400,12 +400,12 @@
 </tr>
 <tr>
 <td style="width: 137px;">startTime</td>
-<td style="width: 500px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 500px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 137px;">stopTime</td>
-<td style="width: 500px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 500px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -420,7 +420,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -428,7 +428,7 @@
 </code></p>
 <h5>Human Readable Output</h5>
 <p><a href="https://user-images.githubusercontent.com/37589583/44390893-1215c100-a537-11e8-9b55-387330049a5e.png" target="_blank" rel="noopener noreferrer"><img src="https://user-images.githubusercontent.com/37589583/44390893-1215c100-a537-11e8-9b55-387330049a5e.png" alt="image" width="747" height="313"></a></p>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_8715631133381534849806087">5. Retrieve session data in CSV</h3>
 <hr>
 <p>Retrieve the session data in CSV format.</p>
@@ -481,12 +481,12 @@
 </tr>
 <tr>
 <td style="width: 134px;">startTime</td>
-<td style="width: 503px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 503px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 134px;">stopTime</td>
-<td style="width: 503px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 503px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -501,16 +501,16 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
 <p><code>!moloch_sessions_csv
 </code></p>
-<h5> </h5>
+<h5> </h5>
 <h5>Human Readable Output</h5>
 <p><a href="https://user-images.githubusercontent.com/37589583/44390942-35d90700-a537-11e8-8599-91969b2e8afd.png" target="_blank" rel="noopener noreferrer"><img src="https://user-images.githubusercontent.com/37589583/44390942-35d90700-a537-11e8-8599-91969b2e8afd.png" alt="image" width="748" height="70"></a></p>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_9944458354201534849812715">6. Retrieve raw session data in PCAP</h3>
 <hr>
 <p>Retrieve the raw session data in PCAP format.</p>
@@ -568,12 +568,12 @@
 </tr>
 <tr>
 <td style="width: 133px;">startTime</td>
-<td style="width: 504px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 504px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 133px;">stopTime</td>
-<td style="width: 504px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 504px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -588,17 +588,17 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!moloch_sessions_pcap startTime="1520542248" stopTime="1533329500"
 </code></p>
-<h5> </h5>
+<h5> </h5>
 <h5>Human Readable Output</h5>
 <p><a href="https://user-images.githubusercontent.com/37589583/44391036-76388500-a537-11e8-93c7-746d9a00a6b1.png" target="_blank" rel="noopener noreferrer"><img src="https://user-images.githubusercontent.com/37589583/44391036-76388500-a537-11e8-93c7-746d9a00a6b1.png" alt="image" width="752" height="66"></a></p>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_6574066535021534849825151">7. Retrieve Spigraph data in JSON</h3>
 <hr>
 <p>Retrieve the Spigraph data in JSON format.</p>
@@ -636,12 +636,12 @@
 </tr>
 <tr>
 <td style="width: 138px;">startTime</td>
-<td style="width: 499px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 499px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 138px;">stopTime</td>
-<td style="width: 499px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 499px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -656,17 +656,17 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <p><code>!moloch_spigraph_json startTime=1520542248 stopTime=1533329500
 </code></p>
-<h5> </h5>
+<h5> </h5>
 <h5>Human Readable Output</h5>
 <p><a href="https://user-images.githubusercontent.com/37589583/44391124-b435a900-a537-11e8-9ff7-8ed23760e886.png" target="_blank" rel="noopener noreferrer"><img src="https://user-images.githubusercontent.com/37589583/44391124-b435a900-a537-11e8-9ff7-8ed23760e886.png" alt="image" width="752" height="63"></a><br><a href="https://user-images.githubusercontent.com/37589583/44391182-d92a1c00-a537-11e8-835f-ad2df937caf3.png" target="_blank" rel="noopener noreferrer"><img src="https://user-images.githubusercontent.com/37589583/44391182-d92a1c00-a537-11e8-835f-ad2df937caf3.png" alt="image"></a></p>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_7273295005831534849837430">8. Retrieve Spiview data in JSON</h3>
 <hr>
 <p>Retrieve the Spiview data in JSON format.</p>
@@ -699,12 +699,12 @@
 </tr>
 <tr>
 <td style="width: 134px;">startTime</td>
-<td style="width: 503px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 503px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 134px;">stopTime</td>
-<td style="width: 503px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 503px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -719,7 +719,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -727,7 +727,7 @@
 </code></p>
 <h5>Human Readable Output</h5>
 <p><a href="https://user-images.githubusercontent.com/37589583/44391263-04147000-a538-11e8-92e1-da62736c0494.png" target="_blank" rel="noopener noreferrer"><img src="https://user-images.githubusercontent.com/37589583/44391263-04147000-a538-11e8-92e1-da62736c0494.png" alt="image" width="751" height="129"></a></p>
-<h3> </h3>
+<h3> </h3>
 <h3 id="h_5058951916611534849845170">9. Retrieve unique data for a field in JSON</h3>
 <hr>
 <p>Retrieve unique data for a specified field in JSON format.</p>
@@ -760,12 +760,12 @@
 </tr>
 <tr>
 <td style="width: 142px;">startTime</td>
-<td style="width: 495px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 495px;">If the date parameter is not set, this is the start time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
 <td style="width: 142px;">stopTime</td>
-<td style="width: 495px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
+<td style="width: 495px;">If the date parameter is not set, this is the stop time of the date to return. If an integer is used (the number of seconds since Unix EPOC), otherwise parsed using JavaScript Date parser. Usage example: <code>!moloch_sessions_json startTime="2014/02/26 10:27:57"</code>. For more  examples see <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/parse" target="_blank" rel="noopener">here</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -780,7 +780,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>

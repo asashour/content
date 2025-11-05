@@ -126,7 +126,7 @@ Gets the DBot score for the given email address using the EmailRepIO reputation.
 ### emailrepio-email-address-report
 
 ***
-Reports a malicious email address to EmailRepIO.  You tag the type of malicious activity associated with the email address. The date of the malicious activity defaults to the current time unless otherwise specified.
+Reports a malicious email address to EmailRepIO.  You tag the type of malicious activity associated with the email address. The date of the malicious activity defaults to the current time unless otherwise specified.
 
 #### Base Command
 

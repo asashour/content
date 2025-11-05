@@ -8,14 +8,14 @@
 <li>Get, update, create, delete records from any ServiceNow table.</li>
 </ol>
 <h2>Wrapper Scripts</h2>
-<p>There are 3 scripts that serve as examples for wrapping the following generic commands:<br><code>servicenow-query-table</code> - <code>ServiceNowQueryIncident</code><br><code>servicenow-create-record</code> - <code>ServiceNowCreateIncident</code><br><code>servicenow-update-record</code> - <code>ServiceNowUpdateIncident</code></p>
-<p>You can use these scripts if you want to wrap these commands around a ServiceNow table of your choice. These scripts are wrapped around the <code>incident</code> table, so to wrap them around another table simply copy the scripts and edit the code, arguments and outputs accordingly.</p>
+<p>There are 3 scripts that serve as examples for wrapping the following generic commands:<br><code>servicenow-query-table</code> - <code>ServiceNowQueryIncident</code><br><code>servicenow-create-record</code> - <code>ServiceNowCreateIncident</code><br><code>servicenow-update-record</code> - <code>ServiceNowUpdateIncident</code></p>
+<p>You can use these scripts if you want to wrap these commands around a ServiceNow table of your choice. These scripts are wrapped around the <code>incident</code> table, so to wrap them around another table simply copy the scripts and edit the code, arguments and outputs accordingly.</p>
 <h2>Configure ServiceNow on Cortex XSOAR</h2>
 <p>To use ServiceNow on Cortex XSOAR, ensure your user account has the rest_api_explorer and web_service_admin roles. These roles are required to make API calls. However, they may not suffice for viewing records in some tables. Please make sure you have the correct role so you have permissions to work with the relevant table.</p>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers `&` Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers `&` Services</strong>.</li>
 <li>Search for ServiceNow.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -33,11 +33,11 @@
 <li><strong>Get incident attachments</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
 <p><strong>Cortex XSOAR engine</strong>: If relevant, select the engine that acts as a proxy to the IMAP server.<br>Engines are used when you need to access a remote network segments and there are network devices such as proxies, firewalls, etc. that prevent the Cortex XSOAR server from accessing the remote networks. For more information, see:<br><a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/6.13/Cortex-XSOAR-Administrator-Guide/Engines">Cortex XSOAR 6.13 - Engines</a><br> <a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/8/Cortex-XSOAR-Cloud-Documentation/Engines">Cortex XSOAR 8 Cloud- Engines</a><br> <a href="https://docs-cortex.paloaltonetworks.com/r/Cortex-XSOAR/8.7/Cortex-XSOAR-On-prem-Documentation/Engines">Cortex XSOAR 8.7 On-prem - Engines</a>.</p>
 <h2>Fetched Incidents Data</h2>
-<p>The integration fetches newly created tickets according to the following parameters, which you define in the instance configuration: <em><strong>ticket_type</strong></em>, <em><strong>query</strong></em>, and <em><strong>limit</strong></em>. For the first fetch, the integration will fetch incidents that were created 10 minutes earlier. After that, it will fetch incidents that were created after the timestamp of the last fetch.</p>
+<p>The integration fetches newly created tickets according to the following parameters, which you define in the instance configuration: <em><strong>ticket_type</strong></em>, <em><strong>query</strong></em>, and <em><strong>limit</strong></em>. For the first fetch, the integration will fetch incidents that were created 10 minutes earlier. After that, it will fetch incidents that were created after the timestamp of the last fetch.</p>
 <p>Data:</p>
 <pre>{
     "result": [
@@ -330,7 +330,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -448,7 +448,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-get-ticket number=INC0010052</code></p>
 <h5>Context Example</h5>
@@ -821,7 +821,7 @@
 </tr>
 <tr>
 <td style="width: 194px;">state</td>
-<td style="width: 443px;">State of the ticket, e.g., "Closed" or "7" or "7 - Closed</td>
+<td style="width: 443px;">State of the ticket, e.g., "Closed" or "7" or "7 - Closed</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -831,7 +831,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -909,7 +909,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-create short_description="This is a new ticket" ticket_type="incident" type="normal"</code></p>
 <h5>Context Example</h5>
@@ -1283,12 +1283,12 @@
 </tr>
 <tr>
 <td style="width: 190px;">state</td>
-<td style="width: 447px;">State of the ticket, e.g., "Closed" or "7" or "7 - Closed</td>
+<td style="width: 447px;">State of the ticket, e.g., "Closed" or "7" or "7 - Closed</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1366,7 +1366,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-update ticket_type="incident" impact="2" id="c34852514fc2230021ae045e9310c7ab"</code></p>
 <h5>Context Example</h5>
@@ -1414,7 +1414,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1448,7 +1448,7 @@
 </tr>
 <tr>
 <td style="width: 130px;">link</td>
-<td style="width: 507px;">The actual link to publish in ServiceNow ticket, valid url format, like <a href="http://www.demisto.com/" rel="nofollow">http://www.demisto.com</a>
+<td style="width: 507px;">The actual link to publish in ServiceNow ticket, valid url format, like <a href="http://www.demisto.com/" rel="nofollow">http://www.demisto.com</a>
 </td>
 <td style="width: 71px;">Required</td>
 </tr>
@@ -1464,7 +1464,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1508,7 +1508,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1542,7 +1542,7 @@
 </tr>
 <tr>
 <td style="width: 135px;">query</td>
-<td style="width: 502px;">The query to run. To learn about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">the ServiceNow documentation</a>.</td>
+<td style="width: 502px;">The query to run. To learn about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">the ServiceNow documentation</a>.</td>
 <td style="width: 71px;">Optional</td>
 </tr>
 <tr>
@@ -1552,7 +1552,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1625,7 +1625,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-query-tickets limit="10" query="impact&lt;2^short_descriptionISNOTEMPTY" ticket_type="incident"</code></p>
 <h5>Context Example</h5>
@@ -1809,7 +1809,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1837,7 +1837,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-upload-file file_id=8781@cc00e449-9e7b-4609-8a68-1c8c01114562 id=bd5d42994f82230021ae045e9310c7bd</code></p>
 <h5>Context Example</h5>
@@ -1900,7 +1900,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1938,7 +1938,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-get-record table_name=alm_asset id=00a96c0d3790200044e0bfc8bcbe5dc3 fields=asset_tag,sys_updated_by,display_name</code></p>
 <h5>Context Example</h5>
@@ -1981,7 +1981,7 @@
 </tr>
 <tr>
 <td style="width: 145px;">query</td>
-<td style="width: 492px;">The query to run. For more information about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">the ServiceNow documentation.</a>
+<td style="width: 492px;">The query to run. For more information about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">the ServiceNow documentation.</a>
 </td>
 <td style="width: 71px;">Optional</td>
 </tr>
@@ -1997,7 +1997,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2035,7 +2035,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre><code>!servicenow-query-table table_name=alm_asset fields=asset_tag,sys_updated_by,display_name query=display_nameCONTAINSMacBook</code></pre>
 <h5>Context Example</h5>
@@ -2145,7 +2145,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -2183,7 +2183,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre><code>!servicenow-create-record table_name=incident fields="short_description=My description;assigned_to=my user"
 </code></pre>
@@ -2239,7 +2239,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2277,7 +2277,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-update-record table_name=incident id=748692114fc2230021ae045e9310c7ff fields="short_description=new desc;assigned_to=new user"</code></p>
 <h5>Context Example</h5>
@@ -2322,7 +2322,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -2351,7 +2351,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2369,7 +2369,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre><code>!servicenow-list-table-fields table_name=alm_asset</code></pre>
 <h5>Context Example</h5>
@@ -2613,7 +2613,7 @@
 </tr>
 <tr>
 <td style="width: 132px;">query</td>
-<td style="width: 505px;">Query by specified query, for more information about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html</a>
+<td style="width: 505px;">Query by specified query, for more information about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html</a>
 </td>
 <td style="width: 71px;">Optional</td>
 </tr>
@@ -2634,7 +2634,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2702,7 +2702,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-query-computers</code></p>
 <h5>Context Example</h5>
@@ -2852,7 +2852,7 @@
 </tr>
 <tr>
 <td style="width: 135px;">query</td>
-<td style="width: 502px;">Query by specified query, for more information about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">the ServiceNow documentation.</a>
+<td style="width: 502px;">Query by specified query, for more information about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">the ServiceNow documentation.</a>
 </td>
 <td style="width: 71px;">Optional</td>
 </tr>
@@ -2868,7 +2868,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2906,7 +2906,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-query-groups group_name=test1</code></p>
 <h5>Context Example</h5>
@@ -2951,7 +2951,7 @@
 </tr>
 <tr>
 <td style="width: 130px;">query</td>
-<td style="width: 507px;">Query by specified query, for more information about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">the ServiceNow documentation.</a>
+<td style="width: 507px;">Query by specified query, for more information about querying in ServiceNow, see <a href="https://docs.servicenow.com/bundle/istanbul-servicenow-platform/page/use/common-ui-elements/reference/r_OpAvailableFiltersQueries.html" rel="nofollow">the ServiceNow documentation.</a>
 </td>
 <td style="width: 71px;">Optional</td>
 </tr>
@@ -2967,7 +2967,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -3010,7 +3010,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre><code>!servicenow-query-users user_name=sean.bonnet</code></pre>
 <h5>Context Example</h5>
@@ -3061,7 +3061,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -3089,7 +3089,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre><code>!servicenow-get-table-name label=Asset</code></pre>
 <h5>Context Example</h5>
@@ -3137,7 +3137,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 749px;">
 <thead>
@@ -3175,7 +3175,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <p><code>!servicenow-get-ticket-notes id=9c573169c611228700193229fff72400</code></p>
 <h5>Context Example</h5>
@@ -3202,11 +3202,11 @@
 </pre>
 <h5>Human Readable Output</h5>
 <p><a href="../../doc_files/52177960-28f05d00-27d1-11e9-8628-9e46a3916f61.png" target="_blank" rel="noopener noreferrer"><img src="../../doc_files/52177960-28f05d00-27d1-11e9-8628-9e46a3916f61.png" alt="image"></a></p>
-<p> </p>
+<p> </p>
 <h2>Additional Information</h2>
 <p>The tables and fields in the ServiceNow UI are different than those in the API. Each table and field name in the UI have their representation in the API.</p>
-<p>The integration allows viewing the API table name with the <code>servicenow-get-table</code> command and the API fields(columns) for each table using the <code>servicenow-list-fields</code> command, given the table has records.</p>
-<p>In the API, fields that are linked to records in a table (e.g., user) return as an object of <code>link</code> and <code>value</code> as the <code>link</code> refers to the link to that record in the API and the <code>value</code> refers to the system ID of the record. By default, the integration retrieves the value of the object - which means its system ID.</p>
+<p>The integration allows viewing the API table name with the <code>servicenow-get-table</code> command and the API fields(columns) for each table using the <code>servicenow-list-fields</code> command, given the table has records.</p>
+<p>In the API, fields that are linked to records in a table (e.g., user) return as an object of <code>link</code> and <code>value</code> as the <code>link</code> refers to the link to that record in the API and the <code>value</code> refers to the system ID of the record. By default, the integration retrieves the value of the object - which means its system ID.</p>
 <h2>Troubleshooting</h2>
-<p>If there is an error within ServiceNow, the message is usually indicative, e.g., <code>User Not Authenticated, details: Required to provide Auth information </code>, <code>Invalid table</code> or <code>No Record found, details: Record doesn't exist or ACL restricts the record retrieval</code>.</p>
+<p>If there is an error within ServiceNow, the message is usually indicative, e.g., <code>User Not Authenticated, details: Required to provide Auth information </code>, <code>Invalid table</code> or <code>No Record found, details: Record doesn't exist or ACL restricts the record retrieval</code>.</p>
 <p>However there may be connection issues, e.g., when the ServiceNow server URL is incorrect or is unreachable.</p>

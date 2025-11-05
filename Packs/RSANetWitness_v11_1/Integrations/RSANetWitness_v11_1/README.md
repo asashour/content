@@ -1,5 +1,5 @@
 <!-- HTML_DOC -->
-<p>Use the RSA NetWitness integration for systems Logs, Network, and endpoint visibility for real-time collection, detection, and automated response on Cortex XSOAR.</p>
+<p>Use the RSA NetWitness integration for systems Logs, Network, and endpoint visibility for real-time collection, detection, and automated response on Cortex XSOAR.</p>
 <p>Providing full session analysis, customers can extract critical data and effectively operate security operations automated playbook.</p>
 <h2>Use Cases</h2>
 <hr>
@@ -20,9 +20,9 @@
 <h2>Configure RSA Netwitness on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for RSA netwitness.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: A textual name for the integration instance.</li>
@@ -33,18 +33,18 @@
 <li>
 <strong>Password</strong>: Your personal account password.</li>
 <li>
-<strong>Fetched incidents data</strong>: The integration imports NetWitness incident, and all alerts related, as Cortex XSOAR incident. All incidents created 24 hours prior to the configuration of ‘Fetch-incidents’  and up to current time will be imported.</li>
+<strong>Fetched incidents data</strong>: The integration imports NetWitness incident, and all alerts related, as Cortex XSOAR incident. All incidents created 24 hours prior to the configuration of ‘Fetch-incidents’  and up to current time will be imported.</li>
 <li>
 <strong>On Fetch incidents, import all alerts related to the incident</strong>.</li>
 <li>
-<strong>Fetch time: </strong>First fetch timestamp.</li>
+<strong>Fetch time: </strong>First fetch timestamp.</li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and token.</li>
+<li>Click <strong>Test</strong> to validate the URLs and token.</li>
 </ol>
 <h2>Fetched Incidents Data</h2>
 <hr>
-<p>To use Fetch incidents, select the <strong>Fetch Incidents</strong> checkbox when configuring a new integration instance.</p>
+<p>To use Fetch incidents, select the <strong>Fetch Incidents</strong> checkbox when configuring a new integration instance.</p>
 <p>By default, the integration will import NetWitness incidents data as Cortex XSOAR incidents.</p>
 <p>To import related alerts data in addition to the incidents data, select the relevant checkbox in the instance settings.</p>
 <p>All incidents created 24 hours prior to the configuration of <strong>Fetch Incidents</strong> and up to current time will be imported.</p>
@@ -81,7 +81,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 744px;" border="2" cellpadding="6">
 <thead>
@@ -325,7 +325,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!NetWitness -get-incident incidentId="INC-1"</pre>
 <h5>Context Example</h5>
@@ -437,7 +437,7 @@
 <tr>
 <td>5aaaa1b69a95133336911c93</td>
 <td>Network Alert1</td>
-<td> </td>
+<td> </td>
 <td>2018-03-15T16:39:18.777Z</td>
 <td>NetWitness Investigate</td>
 <td>50</td>
@@ -446,9 +446,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Event Details</h3>
-<p><em>Domain:</em> None<br> <em>Source:</em> None<br> <em>ID:</em> 7</p>
+<p><em>Domain:</em> None<br> <em>Source:</em> None<br> <em>ID:</em> 7</p>
 <h3>Source</h3>
 <table style="width: 748px;" border="2">
 <thead>
@@ -468,7 +468,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Destination</h3>
 <table style="width: 748px;" border="2">
 <thead>
@@ -488,7 +488,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_c527c29d-dbad-48a5-a47d-2285b7eadfc0">2. Get a list of incidents</h3>
 <hr>
 <p>Get a list of incidents in a specific time frame. All arguments are optional, but you need to specify at least one argument for the command to execute successfully.</p>
@@ -526,7 +526,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -666,10 +666,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Examples</h5>
 <pre>!NetWitness -get-incidents since=2018-01-01T14:00:00.000Z limit=200</pre>
-<p> </p>
+<p> </p>
 <pre>!NetWitness -get-incidents lastDays=4</pre>
 <h5>Context Example</h5>
 <div class="highlight highlight-source-json">
@@ -779,9 +779,9 @@
 <td>1</td>
 <td>2018-03-29T13:55:55.644Z</td>
 <td>2018-03-29T13:55:55.644Z</td>
-<td> </td>
+<td> </td>
 <td>NetWitness Investigate</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>INC-22</td>
@@ -799,84 +799,84 @@
 <tr>
 <td>INC-21</td>
 <td>User Behavior for test_user</td>
-<td> </td>
+<td> </td>
 <td>30</td>
 <td>New</td>
 <td>1</td>
 <td>2018-03-28T19:27:48.521Z</td>
 <td>2018-03-28T19:27:48.521Z</td>
-<td> </td>
+<td> </td>
 <td>Event Stream Analysis</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>INC-20</td>
 <td>ttyyy</td>
-<td> </td>
+<td> </td>
 <td>50</td>
 <td>New</td>
 <td>1</td>
 <td>2018-03-27T16:16:01.899Z</td>
 <td>2018-03-27T16:16:01.899Z</td>
-<td> </td>
+<td> </td>
 <td>NetWitness Investigate</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>INC-19</td>
 <td>test</td>
-<td> </td>
+<td> </td>
 <td>50</td>
 <td>New</td>
 <td>1</td>
 <td>2018-03-27T16:15:50.027Z</td>
 <td>2018-03-27T16:15:50.027Z</td>
-<td> </td>
+<td> </td>
 <td>NetWitness Investigate</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>INC-18</td>
 <td>log3</td>
-<td> </td>
+<td> </td>
 <td>50</td>
 <td>New</td>
 <td>1</td>
 <td>2018-03-27T16:08:10.565Z</td>
 <td>2018-03-27T16:08:10.565Z</td>
-<td> </td>
+<td> </td>
 <td>NetWitness Investigate</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>INC-17</td>
 <td>log4</td>
-<td> </td>
+<td> </td>
 <td>50</td>
 <td>New</td>
 <td>1</td>
 <td>2018-03-27T16:07:55.403Z</td>
 <td>2018-03-27T16:07:55.403Z</td>
-<td> </td>
+<td> </td>
 <td>NetWitness Investigate</td>
-<td> </td>
+<td> </td>
 </tr>
 <tr>
 <td>INC-16</td>
 <td>log2</td>
-<td> </td>
+<td> </td>
 <td>50</td>
 <td>New</td>
 <td>1</td>
 <td>2018-03-27T16:07:43.418Z</td>
 <td>2018-03-27T16:07:43.418Z</td>
-<td> </td>
+<td> </td>
 <td>NetWitness Investigate</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_2b24155b-c035-4450-9601-928a4778bbe9">3. Update an incident</h3>
 <hr>
 <p>Update a specific incident. Currently, an incident’s status and assignee may be modified</p>
@@ -909,7 +909,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1049,7 +1049,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!netwitness-update-incident incidentId=INC-12 status=InProgress</pre>
 <h5>Context Example</h5>
@@ -1117,19 +1117,19 @@
 <tr>
 <td>INC-12</td>
 <td>Network Alert1</td>
-<td> </td>
+<td> </td>
 <td>50</td>
 <td>InProgress</td>
 <td>1</td>
 <td>2018-03-15T16:39:18.802Z</td>
 <td>2018-08-28T16:18:20.858Z</td>
-<td> </td>
+<td> </td>
 <td>NetWitness Investigate</td>
-<td> </td>
+<td> </td>
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3 id="h_42f04935-4255-4322-afa7-1d8486afb65c">4. Delete an incident</h3>
 <hr>
 <p>Delete a specific incident, according to the incident ID.</p>
@@ -1152,7 +1152,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There is no context output for this command.</p>
 <h5>Command Example</h5>
@@ -1179,7 +1179,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1267,7 +1267,7 @@
 </tr>
 <tr>
 <td style="width: 404.667px;">NetWitness.Alerts.events.destination.device.macAddress</td>
-<td style="width: 315.333px;">The destination Ethernet MAC address </td>
+<td style="width: 315.333px;">The destination Ethernet MAC address </td>
 </tr>
 <tr>
 <td style="width: 404.667px;">NetWitness.Alerts.events.destination.device.dnsHostname</td>
@@ -1295,7 +1295,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!netwitness-get-alerts incidentId="INC-12"</pre>
 <h5>Context Example</h5>
@@ -1372,7 +1372,7 @@
 <tr>
 <td>5aaaa1b69a95133336911c93</td>
 <td>Network Alert1</td>
-<td> </td>
+<td> </td>
 <td>2018-03-15T16:39:18.777Z</td>
 <td>NetWitness Investigate</td>
 <td>50</td>
@@ -1381,9 +1381,9 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Event Details</h3>
-<p><em>Domain:</em> None<br> <em>Source:</em> None<br> <em>ID:</em> 7</p>
+<p><em>Domain:</em> None<br> <em>Source:</em> None<br> <em>ID:</em> 7</p>
 <h3>Source</h3>
 <table style="width: 748px;" border="2">
 <thead>
@@ -1403,7 +1403,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h3>Destination</h3>
 <table style="width: 748px;" border="2">
 <thead>
@@ -1423,11 +1423,11 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h2>Additional Information</h2>
 <hr>
 <h4>Incidents query with time frame restriction</h4>
-<p>The time frame can be restricted on only one end, specifying <em>since</em> or <em>until</em> arguments, or restricted on both ends, specifying both arguments.</p>
+<p>The time frame can be restricted on only one end, specifying <em>since</em> or <em>until</em> arguments, or restricted on both ends, specifying both arguments.</p>
 <p>Both arguments should be passed in ISO 8601 format:</p>
 <p>!NetWitness-get-incidents since=2018-01-01T14:00:00.000Z<br> until=2018-01-01T16:30:00.000Z</p>
 <p>In this example, all incidents created between 2:00 PM on January 1, 2018 and 2:30 PM<br> the same day will be fetched.</p>
@@ -1444,7 +1444,7 @@
 <hr>
 <ul>
 <li>
-<p><strong>‘Request failed with status: 400..’</strong> error when running a NetWitness command<br> If this error raises, it indicates one of the arguments passed is not a valid value.<br> For example:</p>
+<p><strong>‘Request failed with status: 400..’</strong> error when running a NetWitness command<br> If this error raises, it indicates one of the arguments passed is not a valid value.<br> For example:</p>
 <ul>
 <li>Passing non-existing incident id to ‘get-incidents’ will cause this type of error.</li>
 <li>Passing invalid timestamp to ‘NetWitness-get-incidents’ will cause this type of error.<br> The error message provides a short description of the problem.</li>
@@ -1452,10 +1452,10 @@
 <p>Error snap-shot</p>
 </li>
 <li>
-<p><strong>‘Login failed with status: 401..’</strong> when testing instance configuration<br> This error indicates bad credentials are configured in the instance settings.<br> Make sure correct credentials and password is configured in the instance settings.</p>
+<p><strong>‘Login failed with status: 401..’</strong> when testing instance configuration<br> This error indicates bad credentials are configured in the instance settings.<br> Make sure correct credentials and password is configured in the instance settings.</p>
 <p>Error snap-shot</p>
 </li>
 <li>
-<p><strong>‘…CERTIFICATE_VERIFY_FAILED...’</strong> error when testing instance configuration<br> This error may indicate that server certificate is missing/cannot be validated.<br> It is possible to bypass certificate validation by checking ‘Do not validate server certificate’ in the instance settings.</p>
+<p><strong>‘…CERTIFICATE_VERIFY_FAILED...’</strong> error when testing instance configuration<br> This error may indicate that server certificate is missing/cannot be validated.<br> It is possible to bypass certificate validation by checking ‘Do not validate server certificate’ in the instance settings.</p>
 </li>
 </ul>

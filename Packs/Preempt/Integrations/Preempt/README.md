@@ -30,7 +30,7 @@
 <ol>
 <li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Preempt.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -44,7 +44,7 @@
 <li><strong>Refresh Token</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs and connection.</li>
 </ol>
 <hr>
 <h2>Commands</h2>
@@ -60,14 +60,14 @@
 <h3 id="h_57680759771526892358096">Add an account to the watch list: preempt-add-to-watch-list</h3>
 <p>Add a user account to the Preempt watch list.</p>
 <h4>Input</h4>
-<p> accountObjectGuid: preempt-get-activities</p>
+<p> accountObjectGuid: preempt-get-activities</p>
 <h4>Ouput</h4>
 <p>There is no output for this command.</p>
 <hr>
 <h3 id="h_326567481411526892365995">Remove an account from the watch list: preempt-add-to-watch-list</h3>
 <p>Remove a user account from the Preempt watch list.</p>
 <h4>Input</h4>
-<p> accountObjectGuid: preempt-get-activities</p>
+<p> accountObjectGuid: preempt-get-activities</p>
 <h4>Ouput</h4>
 <p>There is no output for this command.</p>
 <hr>
@@ -100,7 +100,7 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Context Output</h4>
 <table style="height: 117px; width: 655px;" border="2" cellpadding="6">
 <tbody>
@@ -130,10 +130,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h4>Human Readable Output</h4>
 <p><img src="https://user-images.githubusercontent.com/37335599/40068766-0c22749e-5872-11e8-89a2-2327746f3c40.png" width="648" height="250"></p>
-<p> </p>
+<p> </p>
 <h4>Raw Output</h4>
 <pre>{  
    "Preeempt":{  
@@ -163,7 +163,7 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Context Output</h4>
 <table style="height: 117px; width: 655px;" border="2" cellpadding="6">
 <tbody>
@@ -197,7 +197,7 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Raw Output</h4>
 <pre>{  
    "Preempt":{  
@@ -238,7 +238,7 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Context Output</h4>
 <table style="height: 117px; width: 655px;" border="2" cellpadding="6">
 <tbody>
@@ -272,10 +272,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h4>Human Readable Output</h4>
 <p><img src="https://user-images.githubusercontent.com/37335599/40178946-a3180b50-59eb-11e8-84b8-0b2bbf220da1.png" width="665" height="286"></p>
-<p> </p>
+<p> </p>
 <h4>Raw Output</h4>
 <pre>{  
    "Alerts":[  

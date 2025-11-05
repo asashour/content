@@ -3,9 +3,9 @@
 <p>This integration was integrated and tested with API versions 4 and 5 of ThreatQ.</p>
 <h2>Configure ThreatQ v2 on Cortex XSOAR</h2>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong>  &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for ThreatQ v2.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -17,7 +17,7 @@
 <li><strong>Use system proxy settings</strong></li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the new instance.</li>
+<li>Click <strong>Test</strong> to validate the new instance.</li>
 </ol>
 <h2>Commands</h2>
 <p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
@@ -25,35 +25,35 @@
 <li><a href="#h_3a7d7db8-675d-4bc0-bf4a-8c618f603caf" target="_self">threatq-search-by-name: threatq-search-by-name</a></li>
 <li><a href="#h_5c96228f-eae9-4b47-81e4-c20a53bf1abb" target="_self">Check an IP address: ip</a></li>
 <li>
-<a href="#h_7f270f17-e535-4e39-b67c-fb5d1edd2f14" target="_self">Check a URL: url</a> </li>
+<a href="#h_7f270f17-e535-4e39-b67c-fb5d1edd2f14" target="_self">Check a URL: url</a> </li>
 <li><a href="#h_5b5547cf-b3da-4260-9a6c-bae7fca952f9" target="_self">Check a file: file</a></li>
 <li><a href="#h_5e78e31d-2bf9-4abe-8e27-ee85872ad1fc" target="_self">Check an email: email</a></li>
 <li><a href="#h_e60fe097-2ce1-4ec1-87da-d54bb142782f" target="_self">Check a domain: domain</a></li>
 <li><a href="#h_c11d4407-2ffd-4a6b-8a33-8314dfd9bec8" target="_self">Create an indicator: threatq-create-indicator</a></li>
-<li><a href="#h_cf2edcaf-a119-4fb5-b3f3-5086677de3f6" target="_self">Add an attribute: threatq-add-attribute </a></li>
-<li><a href="#h_5a4ccc85-fdae-4228-9303-a4c138330cde" target="_self">Modify an attribute: threatq-modify-attribute</a></li>
-<li><a href="#h_bb1fc6e4-bfff-4a16-8e14-16e1d2afe03c" target="_self">Link two objects: threatq-link-objects</a></li>
-<li><a href="#h_b1e1201d-47ed-484d-b83f-a400214bd380" target="_self">Create an adversary: threatq-create-adversary</a></li>
-<li><a href="#h_0b6f091e-b262-4b33-8e96-d287830fc660" target="_self">Create an event: threatq-create-event</a></li>
+<li><a href="#h_cf2edcaf-a119-4fb5-b3f3-5086677de3f6" target="_self">Add an attribute: threatq-add-attribute </a></li>
+<li><a href="#h_5a4ccc85-fdae-4228-9303-a4c138330cde" target="_self">Modify an attribute: threatq-modify-attribute</a></li>
+<li><a href="#h_bb1fc6e4-bfff-4a16-8e14-16e1d2afe03c" target="_self">Link two objects: threatq-link-objects</a></li>
+<li><a href="#h_b1e1201d-47ed-484d-b83f-a400214bd380" target="_self">Create an adversary: threatq-create-adversary</a></li>
+<li><a href="#h_0b6f091e-b262-4b33-8e96-d287830fc660" target="_self">Create an event: threatq-create-event</a></li>
 <li><a href="#h_2698ff3c-e47d-4f00-bd0c-76e92a7211de" target="_self">Get related indicators: threatq-get-related-indicators</a></li>
-<li><a href="#h_132eb50e-014e-46e5-88a6-d21e6d5e9554" target="_self">Update an indicator status: threatq-update-status</a></li>
-<li><a href="#h_8da98151-77a4-4f98-8e4e-6993182c9a75" target="_self">Get related events: threatq-get-related-events</a></li>
-<li><a href="#h_65255efc-6d1e-4d5d-a94a-b92106b7e614" target="_self">Get related adversaries: threatq-get-related-adversaries</a></li>
-<li><a href="#h_954537b3-b7ea-466b-b51e-752d67fe4281" target="_self">Upload a file: threatq-upload-file</a></li>
-<li><a href="#h_3a356804-dbae-46a8-9185-2e7e74e1a81e" target="_self">Search by Object type and ID: threatq-search-by-id</a></li>
-<li><a href="#h_58713dca-ce21-473b-9777-42ae33761cb5" target="_self">Unlink two objects: threatq-unlink-objects</a></li>
-<li><a href="#h_f73a0c2a-eb69-42c2-992e-17a5dc6a5906" target="_self">Delete an object: threatq-delete-object</a></li>
-<li><a href="#h_d51d027d-646e-4e39-a880-fe38347bce70" target="_self">Add a source to an object: threatq-add-source</a></li>
-<li><a href="#h_85f58464-1e5c-4d3c-b735-77103ccf63a7" target="_self">Delete a source from an object: threatq-delete-source</a></li>
-<li><a href="#h_f2e5a3eb-79bd-4d1d-ac57-9fd32dcb9866" target="_self">Delete an attribute: threatq-delete-attribute</a></li>
-<li><a href="#h_ff4038d6-4c8b-4e89-a586-1d4a8c1168d6" target="_self">Edit an adversary: threatq-edit-adversary</a></li>
-<li><a href="#h_49ca05ae-876c-486b-ac66-4fafc8411cd9" target="_self">Edit an indicator: threatq-edit-indicator</a></li>
-<li><a href="#h_d4a85aa5-245f-4b06-bffc-632140561a98" target="_self">Edit an event: threatq-edit-event</a></li>
-<li><a href="#h_7ed2b520-8db0-44e1-9e90-8f30463bd743" target="_self">Update a score of an indictor: threatq-update-score</a></li>
-<li><a href="#h_eeb24165-a887-4df8-8b01-43a054abcedf" target="_self">Download a file to Cortex XSOAR: threatq-download-file</a></li>
-<li><a href="#h_6b58f4f4-da5f-4f94-b9b6-2d4acf482aed" target="_self">Get all indicators: threatq-get-all-indicators:</a></li>
-<li><a href="#h_4b89672e-4c43-4ebc-bd2b-c0ee3450df54" target="_self">Get a list of events: threatq-get-all-events</a></li>
-<li><a href="#h_940ef125-9750-463d-8b8b-3a057eac841b" target="_self">Get a list of all adversaries: threatq-get-all-adversaries</a></li>
+<li><a href="#h_132eb50e-014e-46e5-88a6-d21e6d5e9554" target="_self">Update an indicator status: threatq-update-status</a></li>
+<li><a href="#h_8da98151-77a4-4f98-8e4e-6993182c9a75" target="_self">Get related events: threatq-get-related-events</a></li>
+<li><a href="#h_65255efc-6d1e-4d5d-a94a-b92106b7e614" target="_self">Get related adversaries: threatq-get-related-adversaries</a></li>
+<li><a href="#h_954537b3-b7ea-466b-b51e-752d67fe4281" target="_self">Upload a file: threatq-upload-file</a></li>
+<li><a href="#h_3a356804-dbae-46a8-9185-2e7e74e1a81e" target="_self">Search by Object type and ID: threatq-search-by-id</a></li>
+<li><a href="#h_58713dca-ce21-473b-9777-42ae33761cb5" target="_self">Unlink two objects: threatq-unlink-objects</a></li>
+<li><a href="#h_f73a0c2a-eb69-42c2-992e-17a5dc6a5906" target="_self">Delete an object: threatq-delete-object</a></li>
+<li><a href="#h_d51d027d-646e-4e39-a880-fe38347bce70" target="_self">Add a source to an object: threatq-add-source</a></li>
+<li><a href="#h_85f58464-1e5c-4d3c-b735-77103ccf63a7" target="_self">Delete a source from an object: threatq-delete-source</a></li>
+<li><a href="#h_f2e5a3eb-79bd-4d1d-ac57-9fd32dcb9866" target="_self">Delete an attribute: threatq-delete-attribute</a></li>
+<li><a href="#h_ff4038d6-4c8b-4e89-a586-1d4a8c1168d6" target="_self">Edit an adversary: threatq-edit-adversary</a></li>
+<li><a href="#h_49ca05ae-876c-486b-ac66-4fafc8411cd9" target="_self">Edit an indicator: threatq-edit-indicator</a></li>
+<li><a href="#h_d4a85aa5-245f-4b06-bffc-632140561a98" target="_self">Edit an event: threatq-edit-event</a></li>
+<li><a href="#h_7ed2b520-8db0-44e1-9e90-8f30463bd743" target="_self">Update a score of an indictor: threatq-update-score</a></li>
+<li><a href="#h_eeb24165-a887-4df8-8b01-43a054abcedf" target="_self">Download a file to Cortex XSOAR: threatq-download-file</a></li>
+<li><a href="#h_6b58f4f4-da5f-4f94-b9b6-2d4acf482aed" target="_self">Get all indicators: threatq-get-all-indicators:</a></li>
+<li><a href="#h_4b89672e-4c43-4ebc-bd2b-c0ee3450df54" target="_self">Get a list of events: threatq-get-all-events</a></li>
+<li><a href="#h_940ef125-9750-463d-8b8b-3a057eac841b" target="_self">Get a list of all adversaries: threatq-get-all-adversaries</a></li>
 </ol>
 <h3 id="h_3a7d7db8-675d-4bc0-bf4a-8c618f603caf">1. Search for object by name</h3>
 <hr>
@@ -82,7 +82,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -125,7 +125,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-search-by-name name=test limit=6</pre>
 <h5>Human Readable Output</h5>
@@ -152,7 +152,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -265,7 +265,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !ip ip=91.140.64.113
 </pre>
@@ -294,7 +294,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -407,7 +407,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !url url=https://www.paloaltonetworks.com/
 </pre>
@@ -435,7 +435,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -573,7 +573,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !file file=a94a8fe5ccb19ba61c4c0873d391e987982fbbd3
 </pre>
@@ -601,7 +601,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -714,7 +714,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !email email=example.gmail.com</pre>
 <h5>Human Readable Output</h5>
@@ -742,7 +742,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -855,7 +855,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>!domain domain=www.testdomain.com</pre>
 <h5>Human Readable Output</h5>
@@ -907,7 +907,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -985,13 +985,13 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-create-indicator value=232.12.34.135 status=Review type="IP Address" attributes_names=TestAttr1,TestAttr2 attributes_values=Val1,Val2 sources=arian@demisto.com
 </pre>
 <h5>Human Readable Output</h5>
 <p><img src="../../doc_files/create-indicator.png" alt="create-indicator.png"></p>
-<h3 id="h_cf2edcaf-a119-4fb5-b3f3-5086677de3f6">8. Add an attribute </h3>
+<h3 id="h_cf2edcaf-a119-4fb5-b3f3-5086677de3f6">8. Add an attribute </h3>
 <hr>
 <p>Adds an attribute to an object in ThreatQ.</p>
 <h5>Base Command</h5>
@@ -1028,10 +1028,10 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <p>There are no context output for this command.</p>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-add-attribute obj_type=indicator obj_id=173317 name=TestAttr3 value=Val3
 </pre>
@@ -1074,7 +1074,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-modify-attribute attribute_id=996895 attribute_value=NewVal obj_id=173317 obj_type=indicator
 </pre>
@@ -1117,7 +1117,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-link-objects obj1_id=173317 obj1_type=indicator obj2_id=1 obj2_type=adversary
 </pre>
@@ -1160,7 +1160,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1218,7 +1218,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-create-adversary name="Reut Shalem"
 </pre>
@@ -1271,7 +1271,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1344,7 +1344,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-create-event date="2019-09-30 20:00:00" title="Offra Alta" type=Incident</pre>
 <h5>Human Readable Output</h5>
@@ -1376,7 +1376,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1599,7 +1599,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-get-related-indicators obj_id=1 obj_type=adversary</pre>
 <h5>Human Readable Output</h5>
@@ -1631,7 +1631,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1654,7 +1654,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-update-status id=173317 status=Whitelisted
 </pre>
@@ -1687,7 +1687,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -1895,7 +1895,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-get-related-events obj_id=1 obj_type=adversary</pre>
 <h5>Human Readable Output</h5>
@@ -1927,7 +1927,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2090,7 +2090,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-get-related-adversaries obj_id=1 obj_type=adversary
 </pre>
@@ -2133,7 +2133,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2221,7 +2221,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-upload-file entry_id=5379@9da8d636-cf30-42c2-8263-d09f5268be8a file_category="Generic Text" title="File Title"
 </pre>
@@ -2229,7 +2229,7 @@
 <p><img src="../../doc_files/upload-file.png" alt="upload-file.png"></p>
 <h3 id="h_3a356804-dbae-46a8-9185-2e7e74e1a81e">18. Search by Object type and ID</h3>
 <hr>
-<p>Searches for an object by object type and ID. </p>
+<p>Searches for an object by object type and ID. </p>
 <h5>Base Command</h5>
 <p><code>threatq-search-by-id</code></p>
 <h5>Input</h5>
@@ -2254,7 +2254,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2512,7 +2512,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-search-by-id obj_id=173317 obj_type=indicator
 </pre>
@@ -2555,7 +2555,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-unlink-objects obj1_id=173317 obj1_type=indicator obj2_id=1 obj2_type=adversary
 </pre>
@@ -2588,7 +2588,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-delete-object obj_id=104 obj_type=event
 </pre>
@@ -2626,7 +2626,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-add-source obj_id=173317 obj_type=indicator source="AlienVault OTX"
 </pre>
@@ -2664,7 +2664,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-delete-source obj_id=173317 obj_type=indicator source_id=3333819
 </pre>
@@ -2702,7 +2702,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-delete-attribute attribute_id=996896 obj_id=173317 obj_type=indicator
 </pre>
@@ -2735,7 +2735,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2793,7 +2793,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-edit-adversary id=23 name="New Adversary Name"
 </pre>
@@ -2836,7 +2836,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -2914,7 +2914,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-edit-indicator id=173317 description="This is a new description" type="Email Address" value=goo@test.com
 </pre>
@@ -2962,7 +2962,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -3035,7 +3035,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-edit-event id=1 date="2019-09-30 21:00:00" description="The event will take place in Expo Tel Aviv" type="Command and Control"
 </pre>
@@ -3068,7 +3068,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -3146,7 +3146,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-update-score id=173317 score=2
 </pre>
@@ -3174,7 +3174,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-download-file id=88
 </pre>
@@ -3207,7 +3207,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -3285,7 +3285,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  
   !threatq-get-all-indicators limit=30 page=10
@@ -3319,7 +3319,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 746px;" border="2" cellpadding="6">
 <thead>
@@ -3392,7 +3392,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-get-all-events limit=30 page=10
 </pre>
@@ -3425,7 +3425,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -3483,7 +3483,7 @@
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h5>Command Example</h5>
 <pre>  !threatq-get-all-events limit=30 page=10
 </pre>

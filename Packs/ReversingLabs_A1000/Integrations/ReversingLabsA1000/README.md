@@ -20,9 +20,9 @@
 <h3><strong>Get Your ReversingLabs A1000 Authentication Token</strong></h3>
 <ol>
 <li>Log in to the ReversingLabs A1000 platform.</li>
-<li>Navigate to <strong>Administration</strong> and click the <strong>Tokens</strong> icon.</li>
+<li>Navigate to <strong>Administration</strong> and click the <strong>Tokens</strong> icon.</li>
 <li>On the Authentication Tokens page, click the red plus button to create a new token key.</li>
-<li>Select the necessary user, and click the <strong>Save</strong> button.<br> The new key is listed on the token table.</li>
+<li>Select the necessary user, and click the <strong>Save</strong> button.<br> The new key is listed on the token table.</li>
 <li>Copy the key (authentication token), which you will paste when you configure the integration on Cortex XSOAR.</li>
 </ol>
 <hr>
@@ -57,7 +57,7 @@
 </ul>
 <hr>
 <h3 id="h_912555453321527505457054">Upload a sample to A1000 for analysis : reversinglabs-upload</h3>
-<p>Upload a sample to A1000 for analysis. </p>
+<p>Upload a sample to A1000 for analysis. </p>
 <h4>Command Example</h4>
 <p><code>!reversinglabs-upload entryId="<em>126@331388d4-d045-4e89-843f-28569f05556e</em>" cloud_analyze="<em>true</em>"</code></p>
 <h4>Input</h4>
@@ -109,29 +109,29 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Human Readable Output</h4>
-<h4> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip0.png">
+<h4> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip0.png">
 </h4>
 <h4>Raw Output</h4>
 <pre>{
 "code": 201,
- "message": "Done.",
- "detail": {
-     "id": 604883,
-     "sha1": "2fb56606463867310bbe853501d662cc21a7f6d9",
-     "user": 585,
-     "created": "2018-05-27T22:32:06.830474Z",
-     "filename": "2018-05-24-Trickbot-malspam-1140-UTC.eml",
-     "href": "/?q=2fb56606463867310bbe853501d662cc21a7f6d9"
- }
+ "message": "Done.",
+ "detail": {
+     "id": 604883,
+     "sha1": "2fb56606463867310bbe853501d662cc21a7f6d9",
+     "user": 585,
+     "created": "2018-05-27T22:32:06.830474Z",
+     "filename": "2018-05-24-Trickbot-malspam-1140-UTC.eml",
+     "href": "/?q=2fb56606463867310bbe853501d662cc21a7f6d9"
+ }
 }</pre>
 <hr>
 <h3 id="h_647371130511527506262720">Reanalyze sample set: reversinglabs-analyze</h3>
 <p>Schedule a set of samples that were previously updated to the A1000 appliance to be reanalyzed.</p>
 <h4>Command Example</h4>
 <p><code>!reversinglabs-analyze hash="<em>2fb56606463867310bbe853501d662cc21a7f6d9</em>"</code></p>
-<h4> Input</h4>
+<h4> Input</h4>
 <table style="width: 623px;" border="2" cellpadding="6">
 <tbody>
 <tr>
@@ -152,18 +152,18 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Human Readable Output</h4>
-<pre> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip1.png"></pre>
+<pre> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip1.png"></pre>
 <h4>Raw Output</h4>
 <pre>{
-     "code": 200,
-     "message": "Sample is already queued for analysis.",
-     "detail": {
-     "sha1": "f3be1fe7a01b73f0a6eaef9b62945433fcf53d3c",
-     "Sha256": "f474543f4dace1e830df2dcbed83aecd89a24069c99952f5d24cf0379c116195",
-     "md5": "fdd22060f2680b46f2783b3b579e82d5"
-     }
+     "code": 200,
+     "message": "Sample is already queued for analysis.",
+     "detail": {
+     "sha1": "f3be1fe7a01b73f0a6eaef9b62945433fcf53d3c",
+     "Sha256": "f474543f4dace1e830df2dcbed83aecd89a24069c99952f5d24cf0379c116195",
+     "md5": "fdd22060f2680b46f2783b3b579e82d5"
+     }
 }</pre>
 <hr>
 <h3 id="h_647658906741527506634366">Download a sample to the investigation: reversinglabs-download</h3>
@@ -191,9 +191,9 @@
 </tr>
 </tbody>
 </table>
-<h4>  </h4>
+<h4>  </h4>
 <h4>Human Readable Output</h4>
-<p> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip2.png"></p>
+<p> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip2.png"></p>
 <h4>Raw Output</h4>
 <p>There is no raw output for this command.</p>
 <p>When the command runs successfully, you get a downloadable file.</p>
@@ -206,7 +206,7 @@
 </ul>
 <hr>
 <h3 id="h_8906442831021527506843583">Download samples obtained through the unpacking process : reversinglabs-download-unpacked</h3>
-<p>Download samples obtained through the unpacking process. </p>
+<p>Download samples obtained through the unpacking process. </p>
 <h4>Command Example</h4>
 <p><code>!reversinglabs-download-unpacked hash="<em>6bb767e20c25e4d37e73fc0733c7ef2fce4ac8c6</em>"</code></p>
 <h4>Input</h4>
@@ -230,9 +230,9 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Human Readable Output</h4>
-<h4> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip3.png">
+<h4> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip3.png">
 </h4>
 <h4>Raw Output</h4>
 <p>There is no raw output for this command.</p>
@@ -270,71 +270,71 @@
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Human Readable Output</h4>
-<p> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip4.png"></p>
+<p> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip4.png"></p>
 <h4>Raw Output</h4>
 <pre>{
- "count": 5,
- "next": null,
- "previous": null,
- "results": [
-   {
-     "id": 197,
-     "parent_relationship": null,
-     "sample": {
-     "id": 192,
-     "sha1": "e906fa3d51e86a61741b3499145a114e9bfb7c56",
-     "type_display": "PE/Exe",
-     "category": "application",
-     "file_type": "PE",
-     "file_subtype": "Exe",
-     "identification_name": "",
-     "identification_version": "",
-     "file_size": 267278,
-     "extracted_file_count": 2,
-     "local_first_seen": "2016-05-05T09:57:50.910412Z",
-     "local_last_seen": "2016-05-05T13:43:21.282072Z",
-     "threat_status": "malicious",
-     "trust_factor": 5,
-     "threat_level": 5,
-     "threat_name": "Win32.Trojan.Bitman"
-   },
- "filename": "DeVuongHoi.exe",
- "path": "DeVuongHoi.exe"
+ "count": 5,
+ "next": null,
+ "previous": null,
+ "results": [
+   {
+     "id": 197,
+     "parent_relationship": null,
+     "sample": {
+     "id": 192,
+     "sha1": "e906fa3d51e86a61741b3499145a114e9bfb7c56",
+     "type_display": "PE/Exe",
+     "category": "application",
+     "file_type": "PE",
+     "file_subtype": "Exe",
+     "identification_name": "",
+     "identification_version": "",
+     "file_size": 267278,
+     "extracted_file_count": 2,
+     "local_first_seen": "2016-05-05T09:57:50.910412Z",
+     "local_last_seen": "2016-05-05T13:43:21.282072Z",
+     "threat_status": "malicious",
+     "trust_factor": 5,
+     "threat_level": 5,
+     "threat_name": "Win32.Trojan.Bitman"
+   },
+ "filename": "DeVuongHoi.exe",
+ "path": "DeVuongHoi.exe"
 },
 {
- "id": 198,
- "parent_relationship": null,
- "sample": {
-   "id": 198,
-   "sha1": "e654d39cd13414b5151e8cf0d8f5b166dddd45cb",
-   "type_display": "PE/Exe",
-   "category": "application",
-   "file_type": "PE",
-   "file_subtype": "Exe",
-   "identification_name": "",
-   "identification_version": "",
-   "file_size": 290816,
+ "id": 198,
+ "parent_relationship": null,
+ "sample": {
+   "id": 198,
+   "sha1": "e654d39cd13414b5151e8cf0d8f5b166dddd45cb",
+   "type_display": "PE/Exe",
+   "category": "application",
+   "file_type": "PE",
+   "file_subtype": "Exe",
+   "identification_name": "",
+   "identification_version": "",
+   "file_size": 290816,
 ReversingLabs
 123
-   "extracted_file_count": 1,
-   "local_first_seen": "2016-05-05T09:58:27.096525Z",
-   "local_last_seen": "2016-05-05T09:58:27.096525Z",
-   "threat_status": "malicious",
-   "trust_factor": 5,
-   "threat_level": 5,
-   "threat_name": "Win32.Malware.YARA"
- },
- "filename": "DieGroupv8.exe",
- "path": "DieGroupv8.exe"
+   "extracted_file_count": 1,
+   "local_first_seen": "2016-05-05T09:58:27.096525Z",
+   "local_last_seen": "2016-05-05T09:58:27.096525Z",
+   "threat_status": "malicious",
+   "trust_factor": 5,
+   "threat_level": 5,
+   "threat_name": "Win32.Malware.YARA"
+ },
+ "filename": "DieGroupv8.exe",
+ "path": "DieGroupv8.exe"
 },
 ...</pre>
 <hr>
 <h3 id="h_6346727131761527508201583">Delete an uploaded sample : reversinglabs-delete</h3>
 <p>Delete an uploaded sample for the specified hash value that resides A1000. All related data, including extracted samples and metadata, will be deleted.</p>
 <h4>Command Example</h4>
-<p>!reversinglabs-delete hash="<em>942d85abb2e94a4e5205eae7efdc5677ee6a0881</em>"<em> </em></p>
+<p>!reversinglabs-delete hash="<em>942d85abb2e94a4e5205eae7efdc5677ee6a0881</em>"<em> </em></p>
 <h4>Input</h4>
 <table border="2" width="624" cellpadding="6">
 <tbody>
@@ -356,26 +356,26 @@ ReversingLabs
 </tr>
 </tbody>
 </table>
-<h4>  </h4>
+<h4>  </h4>
 <h4>Human Readable Output</h4>
-<p> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip5.png"></p>
+<p> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip5.png"></p>
 <h4>Raw Output</h4>
 <pre>{
-     "code": 200,
-     "message": "Sample deleted successfully.",
-     "detail": {
-     "sha1": "f3be1fe7a01b73f0a6eaef9b62945433fcf53d3c",
-     "Sha256": "f474543f4dace1e830df2dcbed83aecd89a24069c99952f5d24cf0379c116195",
-     "Sha512": "68d32e15df33735173ac457c948ed411e2f5aac1dc0d48feaafe5e38f1cd86fe5d67053dca7de36206beed4c9c6274d605a9dfcb19a6c48c8ceb2ffb0bc530d5"
-     "md5": "fdd22060f2680b46f2783b3b579e82d5"
-     }
+     "code": 200,
+     "message": "Sample deleted successfully.",
+     "detail": {
+     "sha1": "f3be1fe7a01b73f0a6eaef9b62945433fcf53d3c",
+     "Sha256": "f474543f4dace1e830df2dcbed83aecd89a24069c99952f5d24cf0379c116195",
+     "Sha512": "68d32e15df33735173ac457c948ed411e2f5aac1dc0d48feaafe5e38f1cd86fe5d67053dca7de36206beed4c9c6274d605a9dfcb19a6c48c8ceb2ffb0bc530d5"
+     "md5": "fdd22060f2680b46f2783b3b579e82d5"
+     }
 }</pre>
 <hr>
 <h3 id="h_4283683432211527508631666">Retrieve file reputation data from an A1000 appliance : file</h3>
 <p>Retrieve file reputation data from an A1000 appliance.</p>
 <h4>Command Example</h4>
 <p><code>!file file="<em>8437682e44a764d0c0f610f6cb262a98</em>"</code></p>
-<h4> </h4>
+<h4> </h4>
 <h4>Input</h4>
 <table border="2" width="624" cellpadding="6">
 <tbody>
@@ -397,9 +397,9 @@ ReversingLabs
 </tr>
 </tbody>
 </table>
-<h4> </h4>
+<h4> </h4>
 <h4>Human Readable Output</h4>
-<p> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip6.png"></p>
+<p> <img src="../../doc_files/integration-ReversingLabs_A1000_mceclip6.png"></p>
 <h4>Context Output</h4>
 <table border="2" width="624" cellpadding="6">
 <tbody>
@@ -485,49 +485,49 @@ ReversingLabs
 </tr>
 </tbody>
 </table>
-<p> </p>
+<p> </p>
 <h4>Raw Output</h4>
 <pre>"results": [
 {
-          "category": "archive",
-          "aliases": {
-           "0": "2017-12-04-artifacts-from-Dridex-malspam-infection.zip"
-          },
-          "classification_origin":{
-                    "imphash": "33259202a22c25d002be697749eb957e",
-                    "md5": "dbf96ab40b728c12951d317642fbd9da",
-                    "sha1": "38687e06f4f66a6a661b94aaf4e73d0012dfb8e3",
-                    "sha256": "daab430bb5771eaa7af0fbd3417604e8af5f4693099a6393a4dc3b440863bced",
-                    "sha512": "a49cc96651d01da5d6cbb833df36b7987eafb4f09cc9c516c10d0d812002d06ae8edee4e7256c84e300dc2eadad90f7bb37c797bccdee4bad16fcaf88277b381"
-          }
-          "classification_reason": "cloud",
-          "extracted_file_count": 79,
-          "file_size": 1525222,
-          "file_subtype": "Archive",
-          "file_type": "Binary",
-          "identification_name": "ZIP",
-          "identification_version": "Generic",
-          "local_first_seen": "2018-05-27T22:50:27.414449Z",
-          "local_last_seen": "2018-05-27T22:50:27.414449Z",
-          "md5": "fdd22060f2680b46f2783b3b579e82d5",
-          "sha1": "f3be1fe7a01b73f0a6eaef9b62945433fcf53d3c",
-          "sha256": "f474543f4dace1e830df2dcbed83aecd89a24069c99952f5d24cf0379c116195",
-          "sha512": "68d32e15df33735173ac457c948ed411e2f5aac1dc0d48feaafe5e38f1cd86fe5d67053dca7de36206beed4c9c6274d605a9dcb19a6c48c8ceb2ffb0bc530d5",
-          "summary":{
-                    "id": 8306112,
-                    "indicators": []
-          }
-          "sha1": "f3be1fe7a01b73f0a6eaef9b62945433fcf53d3c",
-          "threat_level": 5,
-          "threat_name": Win32.Trojan.Dridex,
-          "threat_status": malicious,
-          "ticloud": {
-                    "first_seen": "2018-05-27T22:50:32Z",
-                    "last_seen": "2018-05-27T22:55:00Z",
-                    "threat_level": 0,
-                    "threat_name": null,
-                    "threat_status": "known",
-                    "trust_factor": 5,
-                    "Trust_factor" 5
-          }
+          "category": "archive",
+          "aliases": {
+           "0": "2017-12-04-artifacts-from-Dridex-malspam-infection.zip"
+          },
+          "classification_origin":{
+                    "imphash": "33259202a22c25d002be697749eb957e",
+                    "md5": "dbf96ab40b728c12951d317642fbd9da",
+                    "sha1": "38687e06f4f66a6a661b94aaf4e73d0012dfb8e3",
+                    "sha256": "daab430bb5771eaa7af0fbd3417604e8af5f4693099a6393a4dc3b440863bced",
+                    "sha512": "a49cc96651d01da5d6cbb833df36b7987eafb4f09cc9c516c10d0d812002d06ae8edee4e7256c84e300dc2eadad90f7bb37c797bccdee4bad16fcaf88277b381"
+          }
+          "classification_reason": "cloud",
+          "extracted_file_count": 79,
+          "file_size": 1525222,
+          "file_subtype": "Archive",
+          "file_type": "Binary",
+          "identification_name": "ZIP",
+          "identification_version": "Generic",
+          "local_first_seen": "2018-05-27T22:50:27.414449Z",
+          "local_last_seen": "2018-05-27T22:50:27.414449Z",
+          "md5": "fdd22060f2680b46f2783b3b579e82d5",
+          "sha1": "f3be1fe7a01b73f0a6eaef9b62945433fcf53d3c",
+          "sha256": "f474543f4dace1e830df2dcbed83aecd89a24069c99952f5d24cf0379c116195",
+          "sha512": "68d32e15df33735173ac457c948ed411e2f5aac1dc0d48feaafe5e38f1cd86fe5d67053dca7de36206beed4c9c6274d605a9dcb19a6c48c8ceb2ffb0bc530d5",
+          "summary":{
+                    "id": 8306112,
+                    "indicators": []
+          }
+          "sha1": "f3be1fe7a01b73f0a6eaef9b62945433fcf53d3c",
+          "threat_level": 5,
+          "threat_name": Win32.Trojan.Dridex,
+          "threat_status": malicious,
+          "ticloud": {
+                    "first_seen": "2018-05-27T22:50:32Z",
+                    "last_seen": "2018-05-27T22:55:00Z",
+                    "threat_level": 0,
+                    "threat_name": null,
+                    "threat_status": "known",
+                    "trust_factor": 5,
+                    "Trust_factor" 5
+          }
 } </pre>

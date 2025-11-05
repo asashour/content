@@ -4,13 +4,13 @@
 <p>Use the Cyber Triage integration to collect and analyze endpoint data</p>
 <p>This integration requires Team version of Cyber Triage (not the Standalone desktop version).</p>
 <p>This integration was integrated and tested with Cyber Triage v2.4.0.</p>
-<p> </p>
+<p> </p>
 <h2>Configure Cyber Triage on Cortex XSOAR</h2>
 <hr>
 <ol>
-<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
+<li>Navigate to <strong>Settings</strong> &gt; <strong>Integrations</strong> &gt; <strong>Servers &amp; Services</strong>.</li>
 <li>Search for Cyber Triage.</li>
-<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
+<li>Click <strong>Add instance</strong> to create and configure a new integration instance.<br>
 <ul>
 <li>
 <strong>Name</strong>: a textual name for the integration instance.</li>
@@ -26,12 +26,12 @@
 <strong>Use proxy</strong> : select if you have a proxy setup in your environment and need to use it to reach the Cyber Triage server.</li>
 </ul>
 </li>
-<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
+<li>Click <strong>Test</strong> to validate the URLs, token, and connection.</li>
 </ol>
-<h2> </h2>
+<h2> </h2>
 <h2>Commands</h2>
 <hr>
-<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
+<p>You can execute these commands from the Cortex XSOAR CLI, as part of an automation, or in a playbook. After you successfully execute a command, a DBot message appears in the War Room with the command details.</p>
 <ol>
 <li><a href="#h_62899400271539496080241">Initiate a collection on an endpoint: ct-triage-endpoint</a></li>
 </ol>
@@ -72,7 +72,7 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Context Output</h5>
 <table style="width: 748px;" border="2" cellpadding="6">
 <thead>
@@ -100,11 +100,11 @@
 </tr>
 </tbody>
 </table>
-<h5> </h5>
+<h5> </h5>
 <h5>Command Example</h5>
 <pre>!ct-triage-endpoint endpoint=ct-win10-01 full_scan=no</pre>
 <h5>Context Example</h5>
 <p>CyberTriage.SessionID: ct-win10-01|1538074422288<br>CyberTriage.Hostname: ct-win10-01</p>
 <h5>Human Readable Output</h5>
 <p>A collection has been scheduled for ct-win10-01</p>
-<p> </p>
+<p> </p>
